@@ -1,0 +1,23 @@
+{
+  "name": "p-kanom-pang-software-testing-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/660710589/P-Kanom-Pang-Software-Testing-Project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/660710589/P-Kanom-Pang-Software-Testing-Project/issues"
+  },
+  "homepage": "https://github.com/660710589/P-Kanom-Pang-Software-Testing-Project#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0"
+  }
+}
