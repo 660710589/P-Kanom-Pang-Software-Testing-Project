@@ -1,4230 +1,0 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ZAP by Checkmarx Scanning Report</title>
-<link
-	href="2026-04-17-ZAP-Report-admin-/normalize/normalize.css" rel="stylesheet">
-<link
-	href="2026-04-17-ZAP-Report-admin-/themes/original/main.css" rel="stylesheet">
-<link
-	href="2026-04-17-ZAP-Report-admin-/themes/original/colors.css" rel="stylesheet">
-</head>
-<body>
-	<header>
-		<h1>ZAP by Checkmarx Scanning Report</h1>
-		<p>
-			<span>Generated with</span> <a href="https://zaproxy.org"><img
-				src="2026-04-17-ZAP-Report-admin-/zap32x32.png" alt="The ZAP logo" class="zap-logo">ZAP</a>
-			<span>on Fri 17 Apr 2026, at 12:15:19</span>
-		</p>
-		<p>ZAP Version: 2.17.0</p>
-		<p>
-			ZAP by <a href="https://checkmarx.com/">Checkmarx</a>
-		</p>
-	</header>
-
-	<main>
-
-		<section id="contents" class="contents">
-			<h2>Contents</h2>
-			<nav>
-				<ol>
-					<li><a
-						href="#about-this-report">About This Report</a>
-						<ol>
-							
-							<li><a
-								href="#report-parameters">Report Parameters</a></li>
-						</ol></li>
-					<data-th-block>
-					<li><a
-						href="#summaries">Summaries</a>
-						<ol>
-							<li><a
-								href="#risk-confidence-counts">Alert Counts by Risk and Confidence</a></li>
-							<li><a
-								href="#site-risk-counts">Alert Counts by Site and Risk</a></li>
-							<li><a
-								href="#alert-type-counts">Alert Counts by Alert Type</a></li>
-							<li><a
-								href="#insights">Insights</a></li>
-						</ol></li>
-					<li><a
-						href="#alerts">Alerts</a>
-						<ol>
-							
-							 
-							
-							
-							
-							
-							<li><a
-								href="#alerts--risk-2-confidence-3"><span>Risk</span>=<span
-									class="risk-level">Medium</span>, <span>Confidence</span>=<span
-									class="confidence-level">High</span> <span>(3)</span></a></li>
-							
-							<li><a
-								href="#alerts--risk-2-confidence-2"><span>Risk</span>=<span
-									class="risk-level">Medium</span>, <span>Confidence</span>=<span
-									class="confidence-level">Medium</span> <span>(4)</span></a></li>
-							
-							
-							  
-							
-							
-							
-							
-							<li><a
-								href="#alerts--risk-1-confidence-3"><span>Risk</span>=<span
-									class="risk-level">Low</span>, <span>Confidence</span>=<span
-									class="confidence-level">High</span> <span>(2)</span></a></li>
-							
-							<li><a
-								href="#alerts--risk-1-confidence-2"><span>Risk</span>=<span
-									class="risk-level">Low</span>, <span>Confidence</span>=<span
-									class="confidence-level">Medium</span> <span>(1)</span></a></li>
-							
-							
-							  
-							
-							
-							
-							
-							<li><a
-								href="#alerts--risk-0-confidence-3"><span>Risk</span>=<span
-									class="risk-level">Informational</span>, <span>Confidence</span>=<span
-									class="confidence-level">High</span> <span>(2)</span></a></li>
-							
-							<li><a
-								href="#alerts--risk-0-confidence-2"><span>Risk</span>=<span
-									class="risk-level">Informational</span>, <span>Confidence</span>=<span
-									class="confidence-level">Medium</span> <span>(4)</span></a></li>
-							
-							
-							  
-						</ol></li>
-					<li><a
-						href="#appendix">Appendix</a>
-						<ol>
-							<li><a
-								href="#alert-types">Alert Types</a></li>
-						</ol></li>
-					</data-th-block>
-				</ol>
-			</nav>
-		</section>
-
-		<section
-			id="about-this-report" class="about-this-report">
-			<h2>About This Report</h2>
-
-			
-
-			<section
-				id="report-parameters">
-				<h3>Report Parameters</h3>
-				<div class="report-parameters--container">
-					<h4>Contexts</h4>
-					
-					
-					<p>No contexts were selected, so all contexts were included by default.</p>
-					  
-
-					<h4>Sites</h4>
-					
-					<p>The following sites were included:</p>
-					<ul class="sites-list">
-						<li><span class="site">https://147.50.253.136</span></li>
-						<li><span class="site">https://dphsoisjnbaidpkwzefg.supabase.co</span></li>
-						<li><span class="site">https://archive.mozilla.org</span></li>
-						<li><span class="site">https://fonts.gstatic.com</span></li>
-						<li><span class="site">https://fonts.googleapis.com</span></li>
-						<li><span class="site">http://147.50.253.136</span></li>
-					</ul>
-					
-					<p>(If no sites were selected, all sites were included by default.)</p>
-					<p>An included site must also be within one of the included contexts for its data to be included in the report.</p>
-
-					<h4>Risk levels</h4>
-					<p>
-						<span>Included</span>:
-						 
-						<span class="included-risk-codes"><span class="risk-level">High</span>, <span class="risk-level">Medium</span>, <span class="risk-level">Low</span>, <span class="risk-level">Informational</span></span>
-					</p>
-					<p>
-						<span>Excluded</span>:
-						 <span>None</span>
-						
-					</p>
-
-					<h4>Confidence levels</h4>
-					<p>
-						<span>Included</span>:
-						
-						
-						<span class="included-confidence-codes"><span class="confidence-level">User Confirmed</span>, <span class="confidence-level">High</span>, <span class="confidence-level">Medium</span>, <span class="confidence-level">Low</span></span>
-					</p>
-					<p>
-						<span>Excluded</span>:
-						
-						
-						<span class="included-confidence-codes"> <span class="confidence-level">User Confirmed</span>, <span class="confidence-level">High</span>, <span class="confidence-level">Medium</span>, <span class="confidence-level">Low</span>, <span class="confidence-level">False Positive</span></span>
-					</p>
-				</div>
-			</section>
-		</section>
-
-		
-		<section>
-			
-		</section>
-		
-		<section id="summaries" class="summaries">
-			<h2>Summaries</h2>
-
-			<section
-				id="risk-confidence-counts">
-				<h3>Alert Counts by Risk and Confidence</h3>
-				<table class="risk-confidence-counts-table">
-					<caption>
-						<p>This table shows the number of alerts for each level of risk and confidence included in the report.</p>
-						<p>(The percentages in brackets represent the count as a percentage of the total number of alerts included in the report, rounded to one decimal place.)</p>
-					</caption>
-					<colgroup>
-						<col>
-						<col>
-					</colgroup>
-					<colgroup>
-						<col
-							style="width: 14.0%"><col
-							style="width: 14.0%"><col
-							style="width: 14.0%"><col
-							style="width: 14.0%">
-						<col style="width: 14.0%">
-					</colgroup>
-					<thead>
-						<tr>
-							<td colspan="2" rowspan="2"></td>
-							<th scope="colgroup"
-								colspan="5">Confidence</th>
-						</tr>
-						<tr>
-							<th scope="col">User Confirmed</th>
-							<th scope="col">High</th>
-							<th scope="col">Medium</th>
-							<th scope="col">Low</th>
-							<th scope="col">Total</th>
-						</tr>
-					</thead>
-					<tbody>
-						<tr>
-							<th scope="rowgroup"
-								rowspan="5">Risk</th>
-							<th scope="row">High</th>
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(0.0%)</span></td>
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(0.0%)</span></td>
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(0.0%)</span></td>
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(0.0%)</span></td>
-							<td><span>0</span><br> <span class="additional-info-percentages">(0.0%)</span></td>
-						</tr>
-						<tr>
-							
-							<th scope="row">Medium</th>
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(0.0%)</span></td>
-							<td><span>3</span><br> <span
-								class="additional-info-percentages">(18.8%)</span></td>
-							<td><span>4</span><br> <span
-								class="additional-info-percentages">(25.0%)</span></td>
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(0.0%)</span></td>
-							<td><span>7</span><br> <span class="additional-info-percentages">(43.8%)</span></td>
-						</tr>
-						<tr>
-							
-							<th scope="row">Low</th>
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(0.0%)</span></td>
-							<td><span>2</span><br> <span
-								class="additional-info-percentages">(12.5%)</span></td>
-							<td><span>1</span><br> <span
-								class="additional-info-percentages">(6.2%)</span></td>
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(0.0%)</span></td>
-							<td><span>3</span><br> <span class="additional-info-percentages">(18.8%)</span></td>
-						</tr>
-						<tr>
-							
-							<th scope="row">Informational</th>
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(0.0%)</span></td>
-							<td><span>2</span><br> <span
-								class="additional-info-percentages">(12.5%)</span></td>
-							<td><span>4</span><br> <span
-								class="additional-info-percentages">(25.0%)</span></td>
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(0.0%)</span></td>
-							<td><span>6</span><br> <span class="additional-info-percentages">(37.5%)</span></td>
-						</tr>
-						<tr>
-							<th scope="row">Total</th>
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(0.0%)</span></td>
-							<td><span>7</span><br> <span
-								class="additional-info-percentages">(43.8%)</span></td>
-							<td><span>9</span><br> <span
-								class="additional-info-percentages">(56.2%)</span></td>
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(0.0%)</span></td>
-							<td><span>16</span><br> <span
-								class="additional-info-percentages">(100%)</span></td>
-						</tr>
-					</tbody>
-				</table>
-			</section>
-
-			<section
-				id="site-risk-counts">
-				<h3>Alert Counts by Site and Risk</h3>
-				<table class="site-risk-counts-table">
-					<caption>
-						<p>This table shows, for each site for which one or more alerts were raised, the number of alerts raised at each risk level.</p>
-						<p>Alerts with a confidence level of &quot;False Positive&quot; have been excluded from these counts.</p>
-						<p>(The numbers in brackets are the number of alerts raised for the site at or above that risk level.)</p>
-					</caption>
-					<colgroup>
-						<col>
-						<col>
-					</colgroup>
-					<colgroup>
-						<col
-							style="width: 16.25%"><col
-							style="width: 16.25%"><col
-							style="width: 16.25%"><col
-							style="width: 16.25%">
-					</colgroup>
-					<thead>
-						<tr>
-							<td colspan="2" rowspan="2"></td>
-							<th scope="colgroup" colspan="4">Risk</th>
-						</tr>
-						<tr>
-							<th scope="col">
-								<span>High</span><br>  <span
-									class="additional-info-percentages">(= High)</span>  
-							</th>
-							<th scope="col">
-								<span>Medium</span><br>   <span
-									class="additional-info-percentages">(&gt;= Medium)</span> 
-							</th>
-							<th scope="col">
-								<span>Low</span><br>   <span
-									class="additional-info-percentages">(&gt;= Low)</span> 
-							</th>
-							<th scope="col">
-								<span>Informational</span><br>   <span
-									class="additional-info-percentages">(&gt;= Informational)</span> 
-							</th>
-						</tr>
-					</thead>
-					<tbody>
-						<tr>
-							<th scope="rowgroup"
-								rowspan="4">Site</th>
-							<th scope="row">https://147.50.253.136</th>
-							
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(0)</span></td>
-							<td><span>1</span><br> <span
-								class="additional-info-percentages">(1)</span></td>
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(1)</span></td>
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(1)</span></td>
-							
-						</tr>
-						<tr>
-							
-							<th scope="row">https://fonts.gstatic.com</th>
-							
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(0)</span></td>
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(0)</span></td>
-							<td><span>1</span><br> <span
-								class="additional-info-percentages">(1)</span></td>
-							<td><span>1</span><br> <span
-								class="additional-info-percentages">(2)</span></td>
-							
-						</tr>
-						<tr>
-							
-							<th scope="row">https://fonts.googleapis.com</th>
-							
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(0)</span></td>
-							<td><span>1</span><br> <span
-								class="additional-info-percentages">(1)</span></td>
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(1)</span></td>
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(1)</span></td>
-							
-						</tr>
-						<tr>
-							
-							<th scope="row">http://147.50.253.136</th>
-							
-							<td><span>0</span><br> <span
-								class="additional-info-percentages">(0)</span></td>
-							<td><span>5</span><br> <span
-								class="additional-info-percentages">(5)</span></td>
-							<td><span>2</span><br> <span
-								class="additional-info-percentages">(7)</span></td>
-							<td><span>5</span><br> <span
-								class="additional-info-percentages">(12)</span></td>
-							
-						</tr>
-					</tbody>
-				</table>
-			</section>
-
-			<section
-				id="alert-type-counts">
-				<h3>Alert Counts by Alert Type</h3>
-				<table class="alert-type-counts-table">
-					<caption>
-						<p>This table shows the number of alerts of each alert type, together with the alert type&#39;s risk level.</p>
-						<p>(The percentages in brackets represent each count as a percentage, rounded to one decimal place, of the total number of alerts included in this report.)</p>
-					</caption>
-					<thead>
-						<tr>
-							<th scope="col">Alert type</th>
-							<th scope="col">Risk</th>
-							<th scope="col">Count</th>
-						</tr>
-					</thead>
-					<tbody>
-						<tr>
-							<th scope="row"><a
-								href="#alert-type-0">Content Security Policy (CSP) Header Not Set</a></th>
-							<td class="risk-level">Medium</td>
-							<td><span>1</span><br> <span
-								class="additional-info-percentages">(6.2%)</span></td>
-						</tr>
-						<tr>
-							<th scope="row"><a
-								href="#alert-type-1">Cross-Domain Misconfiguration</a></th>
-							<td class="risk-level">Medium</td>
-							<td><span>8</span><br> <span
-								class="additional-info-percentages">(50.0%)</span></td>
-						</tr>
-						<tr>
-							<th scope="row"><a
-								href="#alert-type-2">Format String Error</a></th>
-							<td class="risk-level">Medium</td>
-							<td><span>10</span><br> <span
-								class="additional-info-percentages">(62.5%)</span></td>
-						</tr>
-						<tr>
-							<th scope="row"><a
-								href="#alert-type-3">HTTP Only Site</a></th>
-							<td class="risk-level">Medium</td>
-							<td><span>1</span><br> <span
-								class="additional-info-percentages">(6.2%)</span></td>
-						</tr>
-						<tr>
-							<th scope="row"><a
-								href="#alert-type-4">Information Disclosure - JWT in Browser localStorage</a></th>
-							<td class="risk-level">Medium</td>
-							<td><span>1</span><br> <span
-								class="additional-info-percentages">(6.2%)</span></td>
-						</tr>
-						<tr>
-							<th scope="row"><a
-								href="#alert-type-5">Missing Anti-clickjacking Header</a></th>
-							<td class="risk-level">Medium</td>
-							<td><span>1</span><br> <span
-								class="additional-info-percentages">(6.2%)</span></td>
-						</tr>
-						<tr>
-							<th scope="row"><a
-								href="#alert-type-6">Sub Resource Integrity Attribute Missing</a></th>
-							<td class="risk-level">Medium</td>
-							<td><span>1</span><br> <span
-								class="additional-info-percentages">(6.2%)</span></td>
-						</tr>
-						<tr>
-							<th scope="row"><a
-								href="#alert-type-7">Server Leaks Version Information via &quot;Server&quot; HTTP Response Header Field</a></th>
-							<td class="risk-level">Low</td>
-							<td><span>5</span><br> <span
-								class="additional-info-percentages">(31.2%)</span></td>
-						</tr>
-						<tr>
-							<th scope="row"><a
-								href="#alert-type-8">Strict-Transport-Security Header Not Set</a></th>
-							<td class="risk-level">Low</td>
-							<td><span>2</span><br> <span
-								class="additional-info-percentages">(12.5%)</span></td>
-						</tr>
-						<tr>
-							<th scope="row"><a
-								href="#alert-type-9">X-Content-Type-Options Header Missing</a></th>
-							<td class="risk-level">Low</td>
-							<td><span>6</span><br> <span
-								class="additional-info-percentages">(37.5%)</span></td>
-						</tr>
-						<tr>
-							<th scope="row"><a
-								href="#alert-type-10">Authentication Request Identified</a></th>
-							<td class="risk-level">Informational</td>
-							<td><span>1</span><br> <span
-								class="additional-info-percentages">(6.2%)</span></td>
-						</tr>
-						<tr>
-							<th scope="row"><a
-								href="#alert-type-11">Information Disclosure - Information in Browser localStorage</a></th>
-							<td class="risk-level">Informational</td>
-							<td><span>2</span><br> <span
-								class="additional-info-percentages">(12.5%)</span></td>
-						</tr>
-						<tr>
-							<th scope="row"><a
-								href="#alert-type-12">Modern Web Application</a></th>
-							<td class="risk-level">Informational</td>
-							<td><span>1</span><br> <span
-								class="additional-info-percentages">(6.2%)</span></td>
-						</tr>
-						<tr>
-							<th scope="row"><a
-								href="#alert-type-13">Retrieved from Cache</a></th>
-							<td class="risk-level">Informational</td>
-							<td><span>3</span><br> <span
-								class="additional-info-percentages">(18.8%)</span></td>
-						</tr>
-						<tr>
-							<th scope="row"><a
-								href="#alert-type-14">Session Management Response Identified</a></th>
-							<td class="risk-level">Informational</td>
-							<td><span>1</span><br> <span
-								class="additional-info-percentages">(6.2%)</span></td>
-						</tr>
-						<tr>
-							<th scope="row"><a
-								href="#alert-type-15">User Agent Fuzzer</a></th>
-							<td class="risk-level">Informational</td>
-							<td><span>5</span><br> <span
-								class="additional-info-percentages">(31.2%)</span></td>
-						</tr>
-					</tbody>
-					<tfoot>
-						<tr>
-							<th scope="row">Total</th>
-							<td></td>
-							<td>16</td>
-						</tr>
-					</tfoot>
-				</table>
-			</section>
-			
-			<section
-				id="insights">
-				<h3 class="left-header">Insights</h3>
-				<table class="insights-table">
-						<caption>
-						<p>This table shows information that is likely to be very relevant to you, but which is not related to vulnerabilities, or potentially even related to the application in question.</p>
-					</caption>
-					<thead>
-					<tr>
-						<th scope="col">Level</th>
-						<th scope="col">Reason</th>
-						<th scope="col">Site</th>
-						<th scope="col">Description</th>
-						<th scope="col">Statistic</th>
-					</tr>
-					</thead>
-					<tbody>
-					
-						<tr>
-						<td class="risk-1">
-							<div>Low</div>
-						</td>
-						<td>
-							<div>Warning</div>
-						</td>
-						<td>
-							<div></div>
-						</td>
-						<td>
-							<div>ZAP warnings logged - see the zap.log file for details</div>
-						</td>
-						<td align="center">
-							<div>42   </div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-1">
-							<div>Low</div>
-						</td>
-						<td>
-							<div>Exceeded Low</div>
-						</td>
-						<td>
-							<div></div>
-						</td>
-						<td>
-							<div>Percentage of network failures</div>
-						</td>
-						<td align="center">
-							<div>4 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>http://147.50.253.136</div>
-						</td>
-						<td>
-							<div>Percentage of responses with status code 2xx</div>
-						</td>
-						<td align="center">
-							<div>77 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>http://147.50.253.136</div>
-						</td>
-						<td>
-							<div>Percentage of responses with status code 3xx</div>
-						</td>
-						<td align="center">
-							<div>1 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Exceeded Low</div>
-						</td>
-						<td>
-							<div>http://147.50.253.136</div>
-						</td>
-						<td>
-							<div>Percentage of responses with status code 4xx</div>
-						</td>
-						<td align="center">
-							<div>18 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>http://147.50.253.136</div>
-						</td>
-						<td>
-							<div>Percentage of responses with status code 5xx</div>
-						</td>
-						<td align="center">
-							<div>4 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>http://147.50.253.136</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with content type application/javascript</div>
-						</td>
-						<td align="center">
-							<div>4 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>http://147.50.253.136</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with content type application/json</div>
-						</td>
-						<td align="center">
-							<div>76 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>http://147.50.253.136</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with content type image/jpeg</div>
-						</td>
-						<td align="center">
-							<div>4 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>http://147.50.253.136</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with content type image/png</div>
-						</td>
-						<td align="center">
-							<div>4 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>http://147.50.253.136</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with content type image/x-icon</div>
-						</td>
-						<td align="center">
-							<div>4 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>http://147.50.253.136</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with content type text/css</div>
-						</td>
-						<td align="center">
-							<div>4 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>http://147.50.253.136</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with content type text/html</div>
-						</td>
-						<td align="center">
-							<div>4 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>http://147.50.253.136</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with method GET</div>
-						</td>
-						<td align="center">
-							<div>88 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>http://147.50.253.136</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with method POST</div>
-						</td>
-						<td align="center">
-							<div>8 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>http://147.50.253.136</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with method PUT</div>
-						</td>
-						<td align="center">
-							<div>4 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>http://147.50.253.136</div>
-						</td>
-						<td>
-							<div>Count of total endpoints</div>
-						</td>
-						<td align="center">
-							<div>25   </div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Exceeded Low</div>
-						</td>
-						<td>
-							<div>http://147.50.253.136</div>
-						</td>
-						<td>
-							<div>Percentage of slow responses</div>
-						</td>
-						<td align="center">
-							<div>12 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://147.50.253.136</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with method PUT</div>
-						</td>
-						<td align="center">
-							<div>100 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://147.50.253.136</div>
-						</td>
-						<td>
-							<div>Count of total endpoints</div>
-						</td>
-						<td align="center">
-							<div>1   </div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://archive.mozilla.org</div>
-						</td>
-						<td>
-							<div>Percentage of responses with status code 2xx</div>
-						</td>
-						<td align="center">
-							<div>100 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://archive.mozilla.org</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with content type application/x-xpinstall</div>
-						</td>
-						<td align="center">
-							<div>100 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://archive.mozilla.org</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with method GET</div>
-						</td>
-						<td align="center">
-							<div>100 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://archive.mozilla.org</div>
-						</td>
-						<td>
-							<div>Count of total endpoints</div>
-						</td>
-						<td align="center">
-							<div>1   </div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://archive.mozilla.org</div>
-						</td>
-						<td>
-							<div>Percentage of slow responses</div>
-						</td>
-						<td align="center">
-							<div>60 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://dphsoisjnbaidpkwzefg.supabase.co</div>
-						</td>
-						<td>
-							<div>Percentage of responses with status code 2xx</div>
-						</td>
-						<td align="center">
-							<div>100 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://dphsoisjnbaidpkwzefg.supabase.co</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with content type image/jpeg</div>
-						</td>
-						<td align="center">
-							<div>100 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://dphsoisjnbaidpkwzefg.supabase.co</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with method GET</div>
-						</td>
-						<td align="center">
-							<div>100 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://dphsoisjnbaidpkwzefg.supabase.co</div>
-						</td>
-						<td>
-							<div>Count of total endpoints</div>
-						</td>
-						<td align="center">
-							<div>2   </div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://dphsoisjnbaidpkwzefg.supabase.co</div>
-						</td>
-						<td>
-							<div>Percentage of slow responses</div>
-						</td>
-						<td align="center">
-							<div>100 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://fonts.googleapis.com</div>
-						</td>
-						<td>
-							<div>Percentage of responses with status code 2xx</div>
-						</td>
-						<td align="center">
-							<div>100 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://fonts.googleapis.com</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with content type text/css</div>
-						</td>
-						<td align="center">
-							<div>100 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://fonts.googleapis.com</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with method GET</div>
-						</td>
-						<td align="center">
-							<div>100 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://fonts.googleapis.com</div>
-						</td>
-						<td>
-							<div>Count of total endpoints</div>
-						</td>
-						<td align="center">
-							<div>1   </div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://fonts.googleapis.com</div>
-						</td>
-						<td>
-							<div>Percentage of slow responses</div>
-						</td>
-						<td align="center">
-							<div>100 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://fonts.gstatic.com</div>
-						</td>
-						<td>
-							<div>Percentage of responses with status code 2xx</div>
-						</td>
-						<td align="center">
-							<div>100 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://fonts.gstatic.com</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with content type font/woff2</div>
-						</td>
-						<td align="center">
-							<div>100 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://fonts.gstatic.com</div>
-						</td>
-						<td>
-							<div>Percentage of endpoints with method GET</div>
-						</td>
-						<td align="center">
-							<div>100 %</div>
-						</td>
-						</tr>
-					
-						<tr>
-						<td class="risk-0">
-							<div>Info</div>
-						</td>
-						<td>
-							<div>Informational</div>
-						</td>
-						<td>
-							<div>https://fonts.gstatic.com</div>
-						</td>
-						<td>
-							<div>Count of total endpoints</div>
-						</td>
-						<td align="center">
-							<div>2   </div>
-						</td>
-						</tr>
-					
-					</tbody>
-				</table>
-			</section>
-		</section>
-
-		<section id="alerts" class="alerts">
-			<h2>Alerts</h2>
-			<ol>
-				
-				 
-				 
-				
-				
-				<li id="alerts--risk-2-confidence-3">
-					<h3>
-						<span>Risk</span>=<span
-							class="risk-level">Medium</span>, <span>Confidence</span>=<span
-							class="confidence-level">High</span> <span>(3)</span>
-					</h3>
-					<ol>
-						
-						
-						
-						
-						
-						
-						
-						<li class="alerts--site-li">
-							<h4>
-								<span class="site">http://147.50.253.136</span> <span>(3)</span>
-							</h4>
-							<ol>
-								
-								<li>
-									<h5>
-										<a
-											href="#alert-type-0">Content Security Policy (CSP) Header Not Set</a> <span>(1)</span>
-									</h5>
-									<ol>
-										<li><details>
-												<summary>
-													<span class="request-method-n-url">GET http://147.50.253.136/</span>
-												</summary>
-												
-<table class="alerts-table">
-	<tr>
-		<th scope="row">Alert tags</th>
-		<td>
-			<ul class="alert-tags-list">
-				<li>
-					<span><a href="https://owasp.org/Top10/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
-				</li>
-				<li>
-					 <span>POLICY_QA_STD = </span>
-				</li>
-				<li>
-					 <span>POLICY_PENTEST = </span>
-				</li>
-				<li>
-					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
-				</li>
-				<li>
-					<span><a href="https://cwe.mitre.org/data/definitions/693.html">CWE-693</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
-				</li>
-			</ul>
-		</td>
-	</tr>
-	<tr>
-		<th scope="row">Alert description</th>
-		<td> 
-<p>Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks, including Cross Site Scripting (XSS) and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page — covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.</p>
- </td>
-	</tr>
-	
-	<tr>
-		<th scope="row">Request</th>
-		<td><details open="open">
-				<summary>Request line and header section (342 bytes)</summary>
-				
-				<pre><code>GET http://147.50.253.136/ HTTP/1.1
-host: 147.50.253.136
-User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:149.0) Gecko/20100101 Firefox/149.0
-Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
-Accept-Language: th,en-US;q=0.9,en;q=0.8
-Connection: keep-alive
-Upgrade-Insecure-Requests: 1
-Priority: u=0, i
-
-</code></pre>
-				
-				
-			</details> <details class="request-body" open="open">
-				<summary>Request body (0 bytes)</summary>
-				
-				<pre><code></code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Response</th>
-		<td><details open="open">
-				<summary>Status line and header section (310 bytes)</summary>
-				
-				<pre><code>HTTP/1.1 200 OK
-Server: nginx/1.29.5
-Date: Fri, 17 Apr 2026 03:18:58 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 893
-Connection: keep-alive
-Content-Disposition: inline; filename=&quot;index.html&quot;
-Accept-Ranges: bytes
-ETag: &quot;b057c4e31d722732350f1eac21bc416fe0702881&quot;
-Vary: Accept-Encoding
-
-</code></pre>
-				
-				
-			</details> <details class="response-body" open="open">
-				<summary>Response body (893 bytes)</summary>
-				
-				<pre><code>&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;/&gt;&lt;link rel=&quot;icon&quot; href=&quot;/favicon.ico&quot;/&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;/&gt;&lt;meta name=&quot;theme-color&quot; content=&quot;#000000&quot;/&gt;&lt;meta name=&quot;description&quot; content=&quot;Web site created using create-react-app&quot;/&gt;&lt;link rel=&quot;apple-touch-icon&quot; href=&quot;/logo192.png&quot;/&gt;&lt;link rel=&quot;manifest&quot; href=&quot;/manifest.json&quot;/&gt;&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;&lt;title&gt;Mectel Electric&lt;/title&gt;&lt;script defer=&quot;defer&quot; src=&quot;/static/js/main.e761b9e7.js&quot;&gt;&lt;/script&gt;&lt;link href=&quot;/static/css/main.ce5324d4.css&quot; rel=&quot;stylesheet&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;noscript&gt;You need to enable JavaScript to run this app.&lt;/noscript&gt;&lt;div id=&quot;root&quot;&gt;&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;</code></pre>
-				
-				
-			</details></td>
-	</tr>
-	
-	
-	
-	<tr>
-		<th scope="row">Solution</th>
-		<td> 
-<p>Ensure that your web server, application server, load balancer, etc. is configured to set the Content-Security-Policy header.</p>
- </td>
-	</tr>
-</table>
-
-											</details></li>
-									</ol>
-								</li>
-								
-								<li>
-									<h5>
-										<a
-											href="#alert-type-4">Information Disclosure - JWT in Browser localStorage</a> <span>(1)</span>
-									</h5>
-									<ol>
-										<li><details>
-												<summary>
-													<span class="request-method-n-url">GET http://147.50.253.136/#/admin/dashboard</span>
-												</summary>
-												
-<table class="alerts-table">
-	<tr>
-		<th scope="row">Alert tags</th>
-		<td>
-			<ul class="alert-tags-list">
-				<li>
-					<span><a href="https://cwe.mitre.org/data/definitions/922.html">CWE-922</a></span> 
-				</li>
-			</ul>
-		</td>
-	</tr>
-	<tr>
-		<th scope="row">Alert description</th>
-		<td> 
-<p>JWT was stored in browser localStorage.</p>
-
-<p>This is dangerous because data stored in localStorage does not expire. .</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Other info</th>
-		<td> 
-<p>The following JWT was set:</p>
-
-<p>Key: admin_token</p>
-
-<p>Header: {&quot;alg&quot;:&quot;HS256&quot;,&quot;typ&quot;:&quot;JWT&quot;}</p>
-
-<p>Payload: {&quot;user_id&quot;:1,&quot;role&quot;:&quot;admin&quot;,&quot;exp&quot;:1776482422}</p>
-
-<p>Signature: 0367afc62ebfca5f6a3fb0675be038c68daad9386a7e06ce70065ee526907ce7</p>
-
-<p>Note that this alert will only be raised once for each URL + key.</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Request</th>
-		<td><details open="open">
-				<summary>Request line and header section (342 bytes)</summary>
-				
-				<pre><code>GET http://147.50.253.136/ HTTP/1.1
-host: 147.50.253.136
-User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:149.0) Gecko/20100101 Firefox/149.0
-Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
-Accept-Language: th,en-US;q=0.9,en;q=0.8
-Connection: keep-alive
-Upgrade-Insecure-Requests: 1
-Priority: u=0, i
-
-</code></pre>
-				
-				
-			</details> <details class="request-body" open="open">
-				<summary>Request body (0 bytes)</summary>
-				
-				<pre><code></code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Response</th>
-		<td><details open="open">
-				<summary>Status line and header section (310 bytes)</summary>
-				
-				<pre><code>HTTP/1.1 200 OK
-Server: nginx/1.29.5
-Date: Fri, 17 Apr 2026 03:18:58 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 893
-Connection: keep-alive
-Content-Disposition: inline; filename=&quot;index.html&quot;
-Accept-Ranges: bytes
-ETag: &quot;b057c4e31d722732350f1eac21bc416fe0702881&quot;
-Vary: Accept-Encoding
-
-</code></pre>
-				
-				
-			</details> <details class="response-body" open="open">
-				<summary>Response body (893 bytes)</summary>
-				
-				<pre><code>&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;/&gt;&lt;link rel=&quot;icon&quot; href=&quot;/favicon.ico&quot;/&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;/&gt;&lt;meta name=&quot;theme-color&quot; content=&quot;#000000&quot;/&gt;&lt;meta name=&quot;description&quot; content=&quot;Web site created using create-react-app&quot;/&gt;&lt;link rel=&quot;apple-touch-icon&quot; href=&quot;/logo192.png&quot;/&gt;&lt;link rel=&quot;manifest&quot; href=&quot;/manifest.json&quot;/&gt;&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;&lt;title&gt;Mectel Electric&lt;/title&gt;&lt;script defer=&quot;defer&quot; src=&quot;/static/js/main.e761b9e7.js&quot;&gt;&lt;/script&gt;&lt;link href=&quot;/static/css/main.ce5324d4.css&quot; rel=&quot;stylesheet&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;noscript&gt;You need to enable JavaScript to run this app.&lt;/noscript&gt;&lt;div id=&quot;root&quot;&gt;&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;</code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Parameter</th>
-		<td><pre><code>admin_token</code></pre></td>
-	</tr>
-	
-	
-	<tr>
-		<th scope="row">Solution</th>
-		<td> 
-<p>This is an informational alert and no action is necessary. </p>
- </td>
-	</tr>
-</table>
-
-											</details></li>
-									</ol>
-								</li>
-								
-								<li>
-									<h5>
-										<a
-											href="#alert-type-6">Sub Resource Integrity Attribute Missing</a> <span>(1)</span>
-									</h5>
-									<ol>
-										<li><details>
-												<summary>
-													<span class="request-method-n-url">GET http://147.50.253.136/</span>
-												</summary>
-												
-<table class="alerts-table">
-	<tr>
-		<th scope="row">Alert tags</th>
-		<td>
-			<ul class="alert-tags-list">
-				<li>
-					<span><a href="https://cwe.mitre.org/data/definitions/345.html">CWE-345</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/Top10/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
-				</li>
-				<li>
-					 <span>POLICY_QA_STD = </span>
-				</li>
-				<li>
-					 <span>POLICY_PENTEST = </span>
-				</li>
-				<li>
-					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
-				</li>
-				<li>
-					 <span>POLICY_DEV_STD = </span>
-				</li>
-			</ul>
-		</td>
-	</tr>
-	<tr>
-		<th scope="row">Alert description</th>
-		<td> 
-<p>The integrity attribute is missing on a script or link tag served by an external server. The integrity tag prevents an attacker who have gained access to this server from injecting a malicious content.</p>
- </td>
-	</tr>
-	
-	<tr>
-		<th scope="row">Request</th>
-		<td><details open="open">
-				<summary>Request line and header section (342 bytes)</summary>
-				
-				<pre><code>GET http://147.50.253.136/ HTTP/1.1
-host: 147.50.253.136
-User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:149.0) Gecko/20100101 Firefox/149.0
-Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
-Accept-Language: th,en-US;q=0.9,en;q=0.8
-Connection: keep-alive
-Upgrade-Insecure-Requests: 1
-Priority: u=0, i
-
-</code></pre>
-				
-				
-			</details> <details class="request-body" open="open">
-				<summary>Request body (0 bytes)</summary>
-				
-				<pre><code></code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Response</th>
-		<td><details open="open">
-				<summary>Status line and header section (310 bytes)</summary>
-				
-				<pre><code>HTTP/1.1 200 OK
-Server: nginx/1.29.5
-Date: Fri, 17 Apr 2026 03:18:58 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 893
-Connection: keep-alive
-Content-Disposition: inline; filename=&quot;index.html&quot;
-Accept-Ranges: bytes
-ETag: &quot;b057c4e31d722732350f1eac21bc416fe0702881&quot;
-Vary: Accept-Encoding
-
-</code></pre>
-				
-				
-			</details> <details class="response-body" open="open">
-				<summary>Response body (893 bytes)</summary>
-				
-				<pre><code>&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;/&gt;&lt;link rel=&quot;icon&quot; href=&quot;/favicon.ico&quot;/&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;/&gt;&lt;meta name=&quot;theme-color&quot; content=&quot;#000000&quot;/&gt;&lt;meta name=&quot;description&quot; content=&quot;Web site created using create-react-app&quot;/&gt;&lt;link rel=&quot;apple-touch-icon&quot; href=&quot;/logo192.png&quot;/&gt;&lt;link rel=&quot;manifest&quot; href=&quot;/manifest.json&quot;/&gt;&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;&lt;title&gt;Mectel Electric&lt;/title&gt;&lt;script defer=&quot;defer&quot; src=&quot;/static/js/main.e761b9e7.js&quot;&gt;&lt;/script&gt;&lt;link href=&quot;/static/css/main.ce5324d4.css&quot; rel=&quot;stylesheet&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;noscript&gt;You need to enable JavaScript to run this app.&lt;/noscript&gt;&lt;div id=&quot;root&quot;&gt;&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;</code></pre>
-				
-				
-			</details></td>
-	</tr>
-	
-	
-	<tr>
-		<th scope="row">Evidence</th>
-		<td><pre><code>&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;</code></pre></td>
-	</tr>
-	<tr>
-		<th scope="row">Solution</th>
-		<td> 
-<p>Provide a valid integrity attribute to the tag.</p>
- </td>
-	</tr>
-</table>
-
-											</details></li>
-									</ol>
-								</li>
-								
-							</ol>
-						</li>
-						
-					</ol>
-				</li>
-				
-				<li id="alerts--risk-2-confidence-2">
-					<h3>
-						<span>Risk</span>=<span
-							class="risk-level">Medium</span>, <span>Confidence</span>=<span
-							class="confidence-level">Medium</span> <span>(4)</span>
-					</h3>
-					<ol>
-						
-						<li class="alerts--site-li">
-							<h4>
-								<span class="site">https://147.50.253.136</span> <span>(1)</span>
-							</h4>
-							<ol>
-								
-								<li>
-									<h5>
-										<a
-											href="#alert-type-3">HTTP Only Site</a> <span>(1)</span>
-									</h5>
-									<ol>
-										<li><details>
-												<summary>
-													<span class="request-method-n-url">PUT http://147.50.253.136/api/admin/products/27</span>
-												</summary>
-												
-<table class="alerts-table">
-	<tr>
-		<th scope="row">Alert tags</th>
-		<td>
-			<ul class="alert-tags-list">
-				<li>
-					<span><a href="https://owasp.org/Top10/2025/A04_2025-Cryptographic_Failures/">OWASP_2025_A04</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/Top10/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
-				</li>
-				<li>
-					 <span>POLICY_QA_FULL = </span>
-				</li>
-				<li>
-					 <span>POLICY_PENTEST = </span>
-				</li>
-				<li>
-					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/09-Testing_for_Weak_Cryptography/03-Testing_for_Sensitive_Information_Sent_via_Unencrypted_Channels">WSTG-v42-CRYP-03</a></span> 
-				</li>
-				<li>
-					<span><a href="https://cwe.mitre.org/data/definitions/311.html">CWE-311</a></span> 
-				</li>
-			</ul>
-		</td>
-	</tr>
-	<tr>
-		<th scope="row">Alert description</th>
-		<td> 
-<p>The site is only served under HTTP and not HTTPS.</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Other info</th>
-		<td> 
-<p>Failed to connect.</p>
-
-<p>ZAP attempted to connect via: https://147.50.253.136/api/admin/products/27</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Request</th>
-		<td><details open="open">
-				<summary>Request line and header section (553 bytes)</summary>
-				
-				<pre><code>PUT https://147.50.253.136/api/admin/products/27 HTTP/1.1
-host: 147.50.253.136
-User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:149.0) Gecko/20100101 Firefox/149.0
-Accept: */*
-Accept-Language: th,en-US;q=0.9,en;q=0.8
-Referer: http://147.50.253.136/
-Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxLCJyb2xlIjoiYWRtaW4iLCJleHAiOjE3NzY0ODI0MjJ9.A2evxi6_yl9qP7BnW-A4xo2q2ThqfgbOcAZe5SaQfOc
-Content-Length: 396
-Origin: http://147.50.253.136
-Connection: keep-alive
-Priority: u=0
-
-</code></pre>
-				
-				
-			</details> <details class="request-body" open="open">
-				<summary>Request body (396 bytes)</summary>
-				
-				<pre><code>{&quot;product_type&quot;:&quot;2.5G SFP TRANSCEIVERS&quot;,&quot;brand&quot;:&quot;LINK&quot;,&quot;sku&quot;:&quot;UT-902G-LC40&quot;,&quot;description&quot;:&quot;2.5.G SFP SMF 1550nm&quot;,&quot;quantity&quot;:1,&quot;unit&quot;:&quot;Pc.&quot;,&quot;unit_price&quot;:840,&quot;product_detail&quot;:&quot;อุปกรณ์ระบบเครือข่าย &quot;,&quot;category&quot;:&quot;network&quot;,&quot;is_recommended&quot;:true,&quot;image&quot;:&quot;https://dphsoisjnbaidpkwzefg.supabase.co/storage/v1/object/public/product-images/network/UT-902G-LC40.jpg&quot;}</code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Response</th>
-		<td><details open="open">
-				<summary>Status line and header section (14 bytes)</summary>
-				
-				<pre><code>HTTP/1.0 0
-
-</code></pre>
-				
-				
-			</details> <details class="response-body" open="open">
-				<summary>Response body (0 bytes)</summary>
-				
-				<pre><code></code></pre>
-				
-				
-			</details></td>
-	</tr>
-	
-	
-	
-	<tr>
-		<th scope="row">Solution</th>
-		<td> 
-<p>Configure your web or application server to use SSL (https).</p>
- </td>
-	</tr>
-</table>
-
-											</details></li>
-									</ol>
-								</li>
-								
-							</ol>
-						</li>
-						
-						
-						
-						<li class="alerts--site-li">
-							<h4>
-								<span class="site">https://fonts.googleapis.com</span> <span>(1)</span>
-							</h4>
-							<ol>
-								
-								<li>
-									<h5>
-										<a
-											href="#alert-type-1">Cross-Domain Misconfiguration</a> <span>(1)</span>
-									</h5>
-									<ol>
-										<li><details>
-												<summary>
-													<span class="request-method-n-url">GET https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&amp;display=swap</span>
-												</summary>
-												
-<table class="alerts-table">
-	<tr>
-		<th scope="row">Alert tags</th>
-		<td>
-			<ul class="alert-tags-list">
-				<li>
-					<span><a href="https://owasp.org/Top10/A01_2021-Broken_Access_Control/">OWASP_2021_A01</a></span> 
-				</li>
-				<li>
-					 <span>POLICY_QA_STD = </span>
-				</li>
-				<li>
-					 <span>POLICY_PENTEST = </span>
-				</li>
-				<li>
-					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/">OWASP_2025_A01</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html">OWASP_2017_A05</a></span> 
-				</li>
-				<li>
-					<span><a href="https://cwe.mitre.org/data/definitions/264.html">CWE-264</a></span> 
-				</li>
-			</ul>
-		</td>
-	</tr>
-	<tr>
-		<th scope="row">Alert description</th>
-		<td> 
-<p>Web browser data loading may be possible, due to a Cross Origin Resource Sharing (CORS) misconfiguration on the web server.</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Other info</th>
-		<td> 
-<p>The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing.</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Request</th>
-		<td><details open="open">
-				<summary>Request line and header section (474 bytes)</summary>
-				
-				<pre><code>GET https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&amp;display=swap HTTP/1.1
-host: fonts.googleapis.com
-User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:149.0) Gecko/20100101 Firefox/149.0
-Accept: text/css,*/*;q=0.1
-Accept-Language: th,en-US;q=0.9,en;q=0.8
-Sec-Fetch-Storage-Access: none
-Connection: keep-alive
-Referer: http://147.50.253.136/
-Sec-Fetch-Dest: style
-Sec-Fetch-Mode: no-cors
-Sec-Fetch-Site: cross-site
-Priority: u=2
-
-</code></pre>
-				
-				
-			</details> <details class="request-body" open="open">
-				<summary>Request body (0 bytes)</summary>
-				
-				<pre><code></code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Response</th>
-		<td><details open="open">
-				<summary>Status line and header section (703 bytes)</summary>
-				
-				<pre><code>HTTP/1.1 200 OK
-Content-Type: text/css; charset=utf-8
-Access-Control-Allow-Origin: *
-Timing-Allow-Origin: *
-Link: &lt;https://fonts.gstatic.com&gt;; rel=preconnect; crossorigin
-Strict-Transport-Security: max-age=31536000
-Expires: Fri, 17 Apr 2026 03:18:58 GMT
-Date: Fri, 17 Apr 2026 03:18:58 GMT
-Cache-Control: private, max-age=86400
-Cross-Origin-Opener-Policy: same-origin-allow-popups
-Cross-Origin-Resource-Policy: cross-origin
-Server: ESF
-X-XSS-Protection: 0
-X-Frame-Options: SAMEORIGIN
-X-Content-Type-Options: nosniff
-Alt-Svc: h3=&quot;:443&quot;; ma=2592000,h3-29=&quot;:443&quot;; ma=2592000
-Accept-Ranges: none
-Vary: Sec-Fetch-Dest, Sec-Fetch-Mode, Sec-Fetch-Site,Accept-Encoding
-content-length: 3933
-
-</code></pre>
-				
-				
-			</details> <details class="response-body">
-				<summary>Response body (3933 bytes)</summary>
-				
-				<pre><code>/* thai */
-@font-face {
-  font-family: &#39;Noto Sans Thai&#39;;
-  font-style: normal;
-  font-weight: 400;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url(https://fonts.gstatic.com/s/notosansthai/v29/iJWQBXeUZi_OHPqn4wq6hQ2_hbJ1xyN9wd43SofNWcdfKI2hX2g.woff2) format(&#39;woff2&#39;);
-  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
-}
-/* latin-ext */
-@font-face {
-  font-family: &#39;Noto Sans Thai&#39;;
-  font-style: normal;
-  font-weight: 400;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url(https://fonts.gstatic.com/s/notosansthai/v29/iJWQBXeUZi_OHPqn4wq6hQ2_hbJ1xyN9wd43SofNWcdfMo2hX2g.woff2) format(&#39;woff2&#39;);
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: &#39;Noto Sans Thai&#39;;
-  font-style: normal;
-  font-weight: 400;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url(https://fonts.gstatic.com/s/notosansthai/v29/iJWQBXeUZi_OHPqn4wq6hQ2_hbJ1xyN9wd43SofNWcdfPI2h.woff2) format(&#39;woff2&#39;);
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* thai */
-@font-face {
-  font-family: &#39;Noto Sans Thai&#39;;
-  font-style: normal;
-  font-weight: 600;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url(https://fonts.gstatic.com/s/notosansthai/v29/iJWQBXeUZi_OHPqn4wq6hQ2_hbJ1xyN9wd43SofNWcdfKI2hX2g.woff2) format(&#39;woff2&#39;);
-  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
-}
-/* latin-ext */
-@font-face {
-  font-family: &#39;Noto Sans Thai&#39;;
-  font-style: normal;
-  font-weight: 600;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url(https://fonts.gstatic.com/s/notosansthai/v29/iJWQBXeUZi_OHPqn4wq6hQ2_hbJ1xyN9wd43SofNWcdfMo2hX2g.woff2) format(&#39;woff2&#39;);
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: &#39;Noto Sans Thai&#39;;
-  font-style: normal;
-  font-weight: 600;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url(https://fonts.gstatic.com/s/notosansthai/v29/iJWQBXeUZi_OHPqn4wq6hQ2_hbJ1xyN9wd43SofNWcdfPI2h.woff2) format(&#39;woff2&#39;);
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* thai */
-@font-face {
-  font-family: &#39;Noto Sans Thai&#39;;
-  font-style: normal;
-  font-weight: 700;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url(https://fonts.gstatic.com/s/notosansthai/v29/iJWQBXeUZi_OHPqn4wq6hQ2_hbJ1xyN9wd43SofNWcdfKI2hX2g.woff2) format(&#39;woff2&#39;);
-  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
-}
-/* latin-ext */
-@font-face {
-  font-family: &#39;Noto Sans Thai&#39;;
-  font-style: normal;
-  font-weight: 700;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url(https://fonts.gstatic.com/s/notosansthai/v29/iJWQBXeUZi_OHPqn4wq6hQ2_hbJ1xyN9wd43SofNWcdfMo2hX2g.woff2) format(&#39;woff2&#39;);
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: &#39;Noto Sans Thai&#39;;
-  font-style: normal;
-  font-weight: 700;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url(https://fonts.gstatic.com/s/notosansthai/v29/iJWQBXeUZi_OHPqn4wq6hQ2_hbJ1xyN9wd43SofNWcdfPI2h.woff2) format(&#39;woff2&#39;);
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-</code></pre>
-				
-				
-			</details></td>
-	</tr>
-	
-	
-	<tr>
-		<th scope="row">Evidence</th>
-		<td><pre><code>Access-Control-Allow-Origin: *</code></pre></td>
-	</tr>
-	<tr>
-		<th scope="row">Solution</th>
-		<td> 
-<p>Ensure that sensitive data is not available in an unauthenticated manner (using IP address white-listing, for instance).</p>
-
-<p>Configure the &quot;Access-Control-Allow-Origin&quot; HTTP header to a more restrictive set of domains, or remove all CORS headers entirely, to allow the web browser to enforce the Same Origin Policy (SOP) in a more restrictive manner.</p>
- </td>
-	</tr>
-</table>
-
-											</details></li>
-									</ol>
-								</li>
-								
-							</ol>
-						</li>
-						
-						<li class="alerts--site-li">
-							<h4>
-								<span class="site">http://147.50.253.136</span> <span>(2)</span>
-							</h4>
-							<ol>
-								
-								<li>
-									<h5>
-										<a
-											href="#alert-type-2">Format String Error</a> <span>(1)</span>
-									</h5>
-									<ol>
-										<li><details>
-												<summary>
-													<span class="request-method-n-url">POST http://147.50.253.136/api/admin/products</span>
-												</summary>
-												
-<table class="alerts-table">
-	<tr>
-		<th scope="row">Alert tags</th>
-		<td>
-			<ul class="alert-tags-list">
-				<li>
-					<span><a href="https://owasp.org/Top10/2025/A05_2025-Injection/">OWASP_2025_A05</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/Top10/A03_2021-Injection/">OWASP_2021_A03</a></span> 
-				</li>
-				<li>
-					 <span>POLICY_API = </span>
-				</li>
-				<li>
-					 <span>POLICY_QA_FULL = </span>
-				</li>
-				<li>
-					 <span>POLICY_PENTEST = </span>
-				</li>
-				<li>
-					<span><a href="https://owasp.org/www-project-top-ten/2017/A1_2017-Injection.html">OWASP_2017_A01</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/API-Security/editions/2023/en/0xaa-unsafe-consumption-of-apis/">API_2023_API10</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/Top10/2025/A10_2025-Mishandling_of_Exceptional_Conditions/">OWASP_2025_A10</a></span> 
-				</li>
-				<li>
-					<span><a href="https://cwe.mitre.org/data/definitions/134.html">CWE-134</a></span> 
-				</li>
-			</ul>
-		</td>
-	</tr>
-	<tr>
-		<th scope="row">Alert description</th>
-		<td> 
-<p>A Format String error occurs when the submitted data of an input string is evaluated as a command by the application.</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Other info</th>
-		<td> 
-<p>Potential Format String Error. The script closed the connection on a Microsoft format string error.</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Request</th>
-		<td><details open="open">
-				<summary>Request line and header section (550 bytes)</summary>
-				
-				<pre><code>POST http://147.50.253.136/api/admin/products HTTP/1.1
-host: 147.50.253.136
-User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:149.0) Gecko/20100101 Firefox/149.0
-Accept: */*
-Accept-Language: th,en-US;q=0.9,en;q=0.8
-Referer: http://147.50.253.136/
-Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxLCJyb2xlIjoiYWRtaW4iLCJleHAiOjE3NzY0ODI0MjJ9.A2evxi6_yl9qP7BnW-A4xo2q2ThqfgbOcAZe5SaQfOc
-content-length: 365
-Origin: http://147.50.253.136
-Connection: keep-alive
-Priority: u=0
-
-</code></pre>
-				
-				
-			</details> <details class="request-body" open="open">
-				<summary>Request body (365 bytes)</summary>
-				
-				<pre><code>{&quot;product_type&quot;:&quot;ZAP %1!s%2!s%3!s%4!s%5!s%6!s%7!s%8!s%9!s%10!s%11!s%12!s%13!s%14!s%15!s%16!s%17!s%18!s%19!s%20!s%21!n%22!n%23!n%24!n%25!n%26!n%27!n%28!n%29!n%30!n%31!n%32!n%33!n%34!n%35!n%36!n%37!n%38!n%39!n%40!n\n&quot;,&quot;brand&quot;:&quot;&quot;,&quot;sku&quot;:&quot;ฟ&quot;,&quot;description&quot;:&quot;&quot;,&quot;quantity&quot;:1,&quot;unit&quot;:&quot;&quot;,&quot;unit_price&quot;:1,&quot;product_detail&quot;:&quot;&quot;,&quot;category&quot;:&quot;lan&quot;,&quot;is_recommended&quot;:false,&quot;image&quot;:&quot;&quot;}</code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Response</th>
-		<td><details open="open">
-				<summary>Status line and header section (390 bytes)</summary>
-				
-				<pre><code>HTTP/1.1 500 Internal Server Error
-Server: nginx/1.29.5
-Date: Fri, 17 Apr 2026 05:09:12 GMT
-Content-Type: application/json; charset=utf-8
-Content-Length: 62
-Connection: keep-alive
-Access-Control-Allow-Origin: *
-Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
-Access-Control-Allow-Headers: Origin, Content-Type, Authorization
-Access-Control-Allow-Credentials: true
-
-</code></pre>
-				
-				
-			</details> <details class="response-body" open="open">
-				<summary>Response body (62 bytes)</summary>
-				
-				<pre><code>{&quot;error&quot;:&quot;pq: value too long for type character varying(100)&quot;}</code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Parameter</th>
-		<td><pre><code>product_type</code></pre></td>
-	</tr>
-	<tr>
-		<th scope="row">Attack</th>
-		<td><pre><code>ZAP %1!s%2!s%3!s%4!s%5!s%6!s%7!s%8!s%9!s%10!s%11!s%12!s%13!s%14!s%15!s%16!s%17!s%18!s%19!s%20!s%21!n%22!n%23!n%24!n%25!n%26!n%27!n%28!n%29!n%30!n%31!n%32!n%33!n%34!n%35!n%36!n%37!n%38!n%39!n%40!n
-</code></pre></td>
-	</tr>
-	
-	<tr>
-		<th scope="row">Solution</th>
-		<td> 
-<p>Rewrite the background program using proper deletion of bad character strings. This will require a recompile of the background executable.</p>
- </td>
-	</tr>
-</table>
-
-											</details></li>
-									</ol>
-								</li>
-								
-								<li>
-									<h5>
-										<a
-											href="#alert-type-5">Missing Anti-clickjacking Header</a> <span>(1)</span>
-									</h5>
-									<ol>
-										<li><details>
-												<summary>
-													<span class="request-method-n-url">GET http://147.50.253.136/</span>
-												</summary>
-												
-<table class="alerts-table">
-	<tr>
-		<th scope="row">Alert tags</th>
-		<td>
-			<ul class="alert-tags-list">
-				<li>
-					<span><a href="https://owasp.org/Top10/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
-				</li>
-				<li>
-					 <span>POLICY_QA_STD = </span>
-				</li>
-				<li>
-					 <span>POLICY_PENTEST = </span>
-				</li>
-				<li>
-					<span><a href="https://cwe.mitre.org/data/definitions/1021.html">CWE-1021</a></span> 
-				</li>
-				<li>
-					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/11-Client-side_Testing/09-Testing_for_Clickjacking">WSTG-v42-CLNT-09</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
-				</li>
-			</ul>
-		</td>
-	</tr>
-	<tr>
-		<th scope="row">Alert description</th>
-		<td> 
-<p>The response does not protect against &#39;ClickJacking&#39; attacks. It should include either Content-Security-Policy with &#39;frame-ancestors&#39; directive or X-Frame-Options.</p>
- </td>
-	</tr>
-	
-	<tr>
-		<th scope="row">Request</th>
-		<td><details open="open">
-				<summary>Request line and header section (342 bytes)</summary>
-				
-				<pre><code>GET http://147.50.253.136/ HTTP/1.1
-host: 147.50.253.136
-User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:149.0) Gecko/20100101 Firefox/149.0
-Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
-Accept-Language: th,en-US;q=0.9,en;q=0.8
-Connection: keep-alive
-Upgrade-Insecure-Requests: 1
-Priority: u=0, i
-
-</code></pre>
-				
-				
-			</details> <details class="request-body" open="open">
-				<summary>Request body (0 bytes)</summary>
-				
-				<pre><code></code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Response</th>
-		<td><details open="open">
-				<summary>Status line and header section (310 bytes)</summary>
-				
-				<pre><code>HTTP/1.1 200 OK
-Server: nginx/1.29.5
-Date: Fri, 17 Apr 2026 03:18:58 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 893
-Connection: keep-alive
-Content-Disposition: inline; filename=&quot;index.html&quot;
-Accept-Ranges: bytes
-ETag: &quot;b057c4e31d722732350f1eac21bc416fe0702881&quot;
-Vary: Accept-Encoding
-
-</code></pre>
-				
-				
-			</details> <details class="response-body" open="open">
-				<summary>Response body (893 bytes)</summary>
-				
-				<pre><code>&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;/&gt;&lt;link rel=&quot;icon&quot; href=&quot;/favicon.ico&quot;/&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;/&gt;&lt;meta name=&quot;theme-color&quot; content=&quot;#000000&quot;/&gt;&lt;meta name=&quot;description&quot; content=&quot;Web site created using create-react-app&quot;/&gt;&lt;link rel=&quot;apple-touch-icon&quot; href=&quot;/logo192.png&quot;/&gt;&lt;link rel=&quot;manifest&quot; href=&quot;/manifest.json&quot;/&gt;&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;&lt;title&gt;Mectel Electric&lt;/title&gt;&lt;script defer=&quot;defer&quot; src=&quot;/static/js/main.e761b9e7.js&quot;&gt;&lt;/script&gt;&lt;link href=&quot;/static/css/main.ce5324d4.css&quot; rel=&quot;stylesheet&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;noscript&gt;You need to enable JavaScript to run this app.&lt;/noscript&gt;&lt;div id=&quot;root&quot;&gt;&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;</code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Parameter</th>
-		<td><pre><code>x-frame-options</code></pre></td>
-	</tr>
-	
-	
-	<tr>
-		<th scope="row">Solution</th>
-		<td> 
-<p>Modern Web browsers support the Content-Security-Policy and X-Frame-Options HTTP headers. Ensure one of them is set on all web pages returned by your site/app.</p>
-
-<p>If you expect the page to be framed only by pages on your server (e.g. it&#39;s part of a FRAMESET) then you&#39;ll want to use SAMEORIGIN, otherwise if you never expect the page to be framed, you should use DENY. Alternatively consider implementing Content Security Policy&#39;s &quot;frame-ancestors&quot; directive.</p>
- </td>
-	</tr>
-</table>
-
-											</details></li>
-									</ol>
-								</li>
-								
-							</ol>
-						</li>
-						
-					</ol>
-				</li>
-				
-				
-				  
-				 
-				
-				
-				<li id="alerts--risk-1-confidence-3">
-					<h3>
-						<span>Risk</span>=<span
-							class="risk-level">Low</span>, <span>Confidence</span>=<span
-							class="confidence-level">High</span> <span>(2)</span>
-					</h3>
-					<ol>
-						
-						
-						
-						<li class="alerts--site-li">
-							<h4>
-								<span class="site">https://fonts.gstatic.com</span> <span>(1)</span>
-							</h4>
-							<ol>
-								
-								<li>
-									<h5>
-										<a
-											href="#alert-type-8">Strict-Transport-Security Header Not Set</a> <span>(1)</span>
-									</h5>
-									<ol>
-										<li><details>
-												<summary>
-													<span class="request-method-n-url">GET https://fonts.gstatic.com/s/notosansthai/v29/iJWQBXeUZi_OHPqn4wq6hQ2_hbJ1xyN9wd43SofNWcdfKI2hX2g.woff2</span>
-												</summary>
-												
-<table class="alerts-table">
-	<tr>
-		<th scope="row">Alert tags</th>
-		<td>
-			<ul class="alert-tags-list">
-				<li>
-					<span><a href="https://owasp.org/Top10/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
-				</li>
-				<li>
-					 <span>POLICY_QA_STD = </span>
-				</li>
-				<li>
-					 <span>POLICY_PENTEST = </span>
-				</li>
-				<li>
-					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
-				</li>
-				<li>
-					<span><a href="https://cwe.mitre.org/data/definitions/319.html">CWE-319</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
-				</li>
-			</ul>
-		</td>
-	</tr>
-	<tr>
-		<th scope="row">Alert description</th>
-		<td> 
-<p>HTTP Strict Transport Security (HSTS) is a web security policy mechanism whereby a web server declares that complying user agents (such as a web browser) are to interact with it using only secure HTTPS connections (i.e. HTTP layered over TLS/SSL). HSTS is an IETF standards track protocol and is specified in RFC 6797.</p>
- </td>
-	</tr>
-	
-	<tr>
-		<th scope="row">Request</th>
-		<td><details open="open">
-				<summary>Request line and header section (523 bytes)</summary>
-				
-				<pre><code>GET https://fonts.gstatic.com/s/notosansthai/v29/iJWQBXeUZi_OHPqn4wq6hQ2_hbJ1xyN9wd43SofNWcdfKI2hX2g.woff2 HTTP/1.1
-host: fonts.gstatic.com
-User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:149.0) Gecko/20100101 Firefox/149.0
-Accept: application/font-woff2;q=1.0,application/font-woff;q=0.9,*/*;q=0.8
-Accept-Language: th,en-US;q=0.9,en;q=0.8
-Origin: http://147.50.253.136
-Connection: keep-alive
-Referer: https://fonts.googleapis.com/
-Sec-Fetch-Dest: font
-Sec-Fetch-Mode: cors
-Sec-Fetch-Site: cross-site
-
-</code></pre>
-				
-				
-			</details> <details class="request-body" open="open">
-				<summary>Request body (0 bytes)</summary>
-				
-				<pre><code></code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Response</th>
-		<td><details open="open">
-				<summary>Status line and header section (817 bytes)</summary>
-				
-				<pre><code>HTTP/1.1 200 OK
-Accept-Ranges: bytes
-Access-Control-Allow-Origin: *
-Content-Security-Policy-Report-Only: require-trusted-types-for &#39;script&#39;; report-uri https://csp.withgoogle.com/csp/apps-themes
-Cross-Origin-Resource-Policy: cross-origin
-Cross-Origin-Opener-Policy: same-origin; report-to=&quot;apps-themes&quot;
-Report-To: {&quot;group&quot;:&quot;apps-themes&quot;,&quot;max_age&quot;:2592000,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://csp.withgoogle.com/csp/report-to/apps-themes&quot;}]}
-Timing-Allow-Origin: *
-Content-Length: 26924
-X-Content-Type-Options: nosniff
-Server: sffe
-X-XSS-Protection: 0
-Date: Fri, 10 Apr 2026 12:51:48 GMT
-Expires: Sat, 10 Apr 2027 12:51:48 GMT
-Cache-Control: public, max-age=31536000
-Age: 570430
-Last-Modified: Thu, 04 Sep 2025 17:21:38 GMT
-Content-Type: font/woff2
-Alt-Svc: h3=&quot;:443&quot;; ma=2592000,h3-29=&quot;:443&quot;; ma=2592000
-
-</code></pre>
-				
-				
-			</details> <details class="response-body">
-				<summary>Response body (26924 bytes)</summary>
-				
-				<pre><code>wOF2     i,     Ïl  h¹                       I *(?HVAR(`?STAT4&#39;. :/l
-ælÏ_ 0äl6$  X~Á5²9.6ÓU]a|~þãÛ©
-2fEí ¬ÿÿ	ÉÜ im§úÃÊtRèB»Çì6&lt;sõòÐ0ª&quot;
-¬¼s8æ±-¶U{Ñeq	¢2¥é÷$[÷Æ4çÄ4/#ràÇËßòâv³Ãì²É¦°áÏ4æ&amp;ó¨`j©KE\8q¢â¾jbøÅØÊüWqÔÛ0Ýxä*0v=Duª^øÿÿýþ7×Úçì&#39;ßqíb¢x(Öo&amp;k¦&quot;DÑ!è9C¼nþ½5Y$!{1&amp;$$ÂÜ¢&quot;*ZAÔºªíþÖ®eç¶cÙ1í£ý-ð¿?¾3sÿÿ0!J¡QYIH·ug$ò:ÃolÍÙÄgòTo¹ÜÞáÚÆ*hö
-ò¿:+éËÇ!1Äg(8H~[wúÞI¹{WnLÝuÜóºÅºÐìg&gt;8¤³ÈYÊÂÐHpáþÃT¥éÞëTEº}RÑ.Þ±·Í¾$ßÕ®h¯¼¢eÙkJ/¿é:`DôÉ¼Ã²ÉÎªªTe[vÂñaÉò||úG1Ìõ@I¡ÿü½»³uKK&lt;æ&quot;úGïkiM­-_*yüYrÔÐ n³_Ë&lt;÷«¦=¢OúÀ1:¶*çÓYï íå»!¶)À¢ú²¤MSä¥è«Ït{·À¶eKi @cCðüPþÚxCKqDÔöÿªþö&gt;Éò@;&#39;J{H}\ììÎô¿*õì[&#39; Ñ5Î í;¸=@Ì9¡STìOútiIw©rz¹¤!m3T~)uWz]lÿ2µN6«¿Ú¶²Øî&gt;üÿÿÜ§Í=;Ýá;S 0¶VxÉ¼rÊ°|u9­­#£ØSøçÿTÎXxABy&#39;4³kÿ«XM{
-¿æzíî]óIQIË
-ÿJW¨äåÒÍÛ|¦¤tÇð­®UÕuõ­u}ÿÏ÷xïí~	gðªø&gt;B[p&quot;³Ô6Ñ	À§Md¸Ãí÷&quot;úþH5Îv»IyW«T¨à±ÎùN«¦{,cÄë´ÉMØù}ÿ¿fU·y.1Ä&quot;¸3_?ó©Å³ÿ»gkôOSC·A 
-ß¼7æcB!T Ð°Aª¯õ &lt;&quot;	ÛJB5+Ozø
-A¡$LÖk(4jG²Ko²ß`aÈr$WZ7Q¸Ê$7Ú²©x7#våHÀ0d,@ùiJ±=©ÊZ1ËLs
-LóDóA°$¤új´=Ó×ËÊ0^&quot;Å¿4Àý è7 ,º  ¾õëÂûÓêìÇ~ö9×9,³Ôó¥£ãÿ_~Ìùgþ.ºæûyC¿Öò=ÏüØý.û#SùcöGùGeäGµå&#39;õ&#39;õIâWÿ7²þ7å7ù7yð7möw±ûX÷Gòëgçî?üÃ¼	Ýi¼á/Sá/ïÀßòè?|Ë?ÐÿÑg:räçÏ®#Ôg×Oÿ&lt;7OÍ³õóä¼&amp;5¯KÏróÆü¼¥&lt;ïì.`IB×Ø» õ,ÈòÐ&quot;´ -hG«õGyæ£«½^½öúºüõõÅë[æoÚÜy|¼øÉöìÝÃ?}ò_ÿ¤&lt;/ogçlíCóOþðQû³pu9fltùÉç£«l_Wi÷xõ±OÜ¿¤½ùwfã½?þöæ·ÿóA: ¹TÜ=M&quot;ËlëÄFo.8W®¥  hð
-B&gt;:®cJ`åJ¥Ææ9¦è
-mîp¬gTÇHã®®ëk¿ÄKBïþë?ïþ¾ûkúÞoé¤{È®ùþoÃgÓ{ßûÏ&gt;£å&lt;Ýýúå÷GÈc1?}P0@·9,ìXMX3LÞ
-½üêÂ±cÝX+ßÙ·|ÏxRñ]s{ÎOZ[Ò¾¨/)Çáí4Ä¶åÞ?³C ú}cå¶íB|häÌÃ*!¡´mû÷A÷EHÄ&gt;ÈÐ±*ç#Fcózø± ïõ^×íÓÆÔ®ÚXðI_ýððEàü	_º]ÀKØgõzù êf/
-&lt;ÈÌq@V·ÿ@&amp;?ÅF÷?æJ³k¿! @¹ú[ Iíêg§ó(úµjÖerñm¿?w7£
-Uüþ¼Bú~¼¥ZÛÆKé»Ý[á ÍÈ
-Ótú_CØè4Ð¦»Ý1ÿh~ê®¾¦¬OFÝ] Ö3]¸÷²s1²ð(3Ö}¶¢@#Mu**¯f§÷P ÌþûjïìIû6aWírûb¢}í¯öÄÖ¶%Û_Å=Ìü:=ó¯pßoô¹ÍS6Ûû#h½jEèI!êV6¹²kg»0³g±µ×7wjæçEÞC\WvÜî±A=;Ö£4±ÀÌ±û6§=¾yóÝÃÓÏaÁq;x°I@§y	@?å:ç±:ëÁúÃÝu~¿·Ï»É½gb!cp¹x_ÛýøJÁ £ÊªU&#39;¯2uÜ«nY¶°~6Ûv¬«P`h0 `áA¡F*X`°Áá&amp; ÏÄ,?aÐboXBªÖ5uÑB/xCàWQF-´ÈÄeºº9?BB&#39;Vù&quot; SûÓaÝlCw36ö}»ù-Ü:ÅQß×yBcuÐÂLÕïä³q¸:î:[Hþ Ì;gu²Õr?f@õÉ
-XÎ)}¬&amp;®á&amp;µ[ëqò!ÃD%ç &gt;Ö¨tM)òÏæ1à~l}åëùDÞ{s}ggæ2êä$uµP¿¯Ôêº¯î¨ëëpm®©¨êÊ©xäeäBù¾|P^*Ê¾²PáÒ\Rk¬¸þHi¡$â,âÏø2&gt;×ã¹¸?n­±&amp;ú£5ê#9ÄAõø÷~ÓOùn_çYf·ºÞ!-6Õ0tL?æúH¯èÝ­ëR­ÙÄ£.CãêV«JÉ(¡(\F|À|¦6kOY¸Àx,uì¸M{r8ªÚqYÖÐîêRlV&lt;BÖ²FjÐæ%V¢¾¨Yîööoe+(ÿÂ¿ õW?î&#39;ÓæZTR[$E-M«wEóKÉp&lt;%é­j_ 78n+*¸JèÝñ6 ôsS¥ÛL öÌfÉqn*Ç-µS7³_¬øé¾)ì9âu	&quot;ö±¾kOÉ%fyHl#Ìô¾÷vñÿÀàæç¸³ ±E· ¨÷4ÂRr}T&gt;ÔÐN!f÷%
-W!g£|±K§a_  +Y2TMýË±]UÍ+O@§e¯ð$Ì°ì}YI«?@¸Õ+V°÷ÚçÖôj·þ.°ã`g4¤o Xìs~7¹1W`ñ*¾ãxüÒ60|×zÌÕmÝªC@H%o`hKpBdÍÜÄç¯Vê}D¿=Ü¬u±ü¼.ÃÜû Oe¢çSU×#±úÝéHÜîFô5¢£&gt;zÃâ&quot;&gt;ý¯zÂî´½¶µ½°~Ëµ®mD¾3sþËqÌ þ° §-°ãsVÙ?Å³&gt;ãvQOY£M÷YÜ¾xö;ÝÛXNg~&lt;Å:z7?`ë)gl}£@¯ÕeÏ# 37rÍ&amp;°nM©aí%Ðäüâú§¥ò-¹gèÆýydW£JnÈ´n&gt;°Ò²ñÏãû3D=OôyKbv¿ÕòwlNÅYä&gt;õeÀ;î5=è² dS}Â·¢`á8È ¿÷cñ+|1§²Y
-òlñ þóEd]ã%±ò
-%ôÙ0@M! a&lt;¯%y%£NõÊZôÛ(ãðD)+%Ër&amp;]¸í Óç¸=F}»0#)5-3¤Mµj7hU60à	IÔÖ%V¢qmþ|£ÆMCÃ#&gt;_À&gt;ëõ³`BèÔ
-T@¤ùÃ¦9D&lt;.ê4C¬Õ²¨¥ ;2°¦2íQ¡qENEÏd`%×ÓÑê+PAìåD,[2q ,5¾E²´+´8ºÍÎ[«ÊÊYú¤U5ÍåÒ¬GÎ:ºVÂlÕtJâR¸V&lt;Y)LÃåB$ÈnØS1¶§sQõh9ÕÂðÒËKæDzo¼Â×:-ÃÙÕo¬º#S¦3¾£Þµ&gt;â.Zåbm?ClÅ&gt;uÕä÷WÑ$ýjú´óØôcÑô3µõì*|&quot;M¨ËãkpÌ\zò½«ÂëLW®Â(é+ºX¨PP¦S ðqswÞA¤?ý1ü¡ùµ?¹wó·÷Ü?®ÿû[¿	ÞÿÝ&lt;}ôð?Ëÿ[tÞ2~öÜo	O¨êÕUý×&gt;8^þØ	ÿøÄð§þ¼w7äïÝ³þ¹Î´ó[ÑùÃÁù×~ó qtñd~ñ»gùÙ)-/ï÷/MN?½üÈñYõÉ9}u;^ßU«»ùÕ½âú@»&gt;D×çSÙà÷û?qçÒÙråºî~z0øôpüõHûöhòýñ2&#39;À7 8&lt;å J°H¦Ï-þ)±ï~½~Éö|ÑM ®ÑfÌQû($#g ÷-BËÅMðFçØù &amp;k&gt;Æôæqðñ&lt;`²aìû]°|øQ&gt;( ís s&amp;já %DoÐáÂA/ /6.9¢ÏÒöYâWú,vSÑ&quot;¥ÑÏàØÌî³@ÚÆùÂró¶ 8Óæù?´°âpÍÙ3[ÖºÂJy§kö÷ØX.+T@«&quot;dÈ«×¡ä9Bwæ+þ&amp;ö§7Í»æ[¶Èd÷{0BdÿÂ]gEëæÿ/¹;ÝØ?Æ÷ËÀ»+¤~j¿özUXØÐ°ïÀgÞ¸ÑaÑåFñB¨Fe3%.A@hn]zÑðøÐ¤idäö°µ?HR^VIZ\V5{Cù³:mTißj+Puê@âÀmöèp°ÍUÅãôsÑ[-qÉbZ UèBz.¢ßÈb­yÍ%ÕÎÓÒXLorÀjx¨, á{@Þ·ÔgèòsªªaçHÐµc0`df8ðÙ{Ø©%BêBNé1{ÊFÀ&gt;¸Á®W¡(§ø×?Ìj&amp;dÛíÖÎf¹Äý5ù$AnÐN!ß4jÌ|À
-µë­jC!ÃÈ$¼=l¥¢Eýà&amp;áF1Õ¸+ý(&amp;fêFH%h½3ÖÔÕ&gt;ÉößÏ«&lt;M¹m¶I¦¥k¢V£Ð¥.ø8Ýz¯ö¶NüöuLßÇZß3BjÁ&amp;yS^H§[1EÀñ®YL*úFYEán¶sØÏ=p§½ÅCÆ5Wg??§ÞÝ¼fëÀ;Àª}R!Ï(&quot;P~&lt;[Ã8¸SLéVlFí¤ \èåÖæ6ü`ÐýúÂDµ¼Ó×f:?DshÕo¨B ¦«äâW}n®¾«8hÂç-MzÂpÌ&gt;fó[ìÖs½y|f¨U³iÎ  àÍ KËÆxRõõê%Äy©&gt;÷ýºöQÐcj¶I%y·0øÛ¼*nIãÚ§F^&amp;ÏMôë£SYÐ]RH4h.§µ-eÕQ¯ÇeUà4yÙ*ãZïÌk?fg!}á¶1¦¯¤¶éâJµ8kß_Ó+¹6Z:¸Ó\ÓÐ¸+ctÀjj\Ìmeï4Â?
-ÇÀTpÎèê¨^,ìâè FåÕ­ØZâV´0^y@27[kÒØU]V{\÷°µÂ¥§jÚäòíBi&lt;ðu9è±ÍOºÒCg|±UÝê¹×¥k ¡QÑ)¶*jtõ`Å$È }¼	(s#È®¨OÓdÕóYÂU2ZIYGInjKÀ¡«a%{È¨wa@$ÝU&#39;/´ã¬á¦Oâ(UÄ»VÞÁAútKOPÌOÈÁlÞR ­&#39;º&gt;wq&#39;ÛP£
-í}¶ðâièB5NàA#tÖèä IzX¢K\=]sæºZÁEkqUïøTFÍ@=@«×µÌºlÕeõ«w|8|½ {Ì¥®?!nsç[$	ÿNfÏÉaº1Ñ§êGâ)ÚlYêBhCQÏ0»à«wcF&quot;Z½WÒ{ÚhõÞåèwÒ*nÙQre÷6éBnE8[*TzkàJåv¡H Åjis}lÀ»ò&lt;@ _±åL-©2X×RÒ	¹v¤?ó½÷7-ÒtUZ	õ«¨-Ö§òWTµ$ç3Þt+Î{q¡dyH)5O´&lt;E·]³L¤ø1êöÁäi;&lt;y¿µhÅ×tDDÕM¼èãÅ&lt;^2Y\
-¨6ÇñY[!Äw¤FMsë¨}ÃPµðHgÕ-¸Æ#­JEÄ&gt;¨ÿjh®nÃ%ñ¬ ±¾ýÅ[ÀL=îÎ*5óGÓ¼¢Â&#39;ööaË|ÊéVæ*cÍ½x9 ©b¬!f(@t)ãÄR;kûd*e)LÁç^¬47øÈg¦õ-öÛúZJHÝOr¦1¬~-H4`&amp;É\Þ
-»XºÀÿuÄHyê ¢l!CÔ½_iõí*­Ñ+*%J2¨×|¤UNxm¤Ø·ïÍì yÃ±Û+ø ­ã^«$S -véÕéÐo
-å¢[ùYªuèHÅäöÛ@áR&#39;0¯Ú¾ý+¬Z¤*õ¨ö.Iîi_u£ûcÌ¯ÃáàÜîÍw(hhD?èfXÃ¥DðÜâÈ«uÕ?)´ji@¤fú±k£Æô$6eÞÔ­¨+XoVÀQä_IW²r$0hDO)2ÒêXÆåi&quot;åæì	FªmtÛ&#39;WôÞ¶[|#&#39;Þ¿U*HßZ¡(´Cphu¿ôEcCëÔ*Ä&#39;	¡¥[t|rºÜFµDJ KÅ­ß&#39;:ã
-Àº+*îÅrtUÇ
-ú`Ô¤¤.`íPë]0ZÇð&quot;µønEWXø#~µÅw©ûÚ©^î?&#39;@ï§¾bÝ8bo`¦Ä®´ðI·ÖõLz¶ý]Óxæ4Çí&amp;Eht¦eW®
-²ÀÒøtJéè°fïM·MÑgGø±&#39;«§ÕeË%1K÷¯|ÒeNÜäñq8Ö~G^&quot;W?·È;å¼ctkW7åëDi¾whÃ7Â$©Õ
-ùu¨$`|Ovüó^æMø±ùâ6£ú`ËFôDå#5ÁæWo0Ð¸lNdK`ìÝ0ýC4»dµÎLKWËµÔïÊÿMßðo]}Z5[{­ º&gt;CDË¿½¨Ð×ºRùb,QCoP£Ó*»{o¶,»cÏÝñû¹Ýý/µô®-Ë@­dæ÷W%JNò%äÖ hÌì²çzÕ±=éú@Àd»Jë³krwMIuíPÓµf¯hqkúFzÛËa0	ÃåöÞþpýÙ±»N÷ÒçyåTJØPù%ÖºÂç]UÎÑacs£~ý` 	PqýÍ-^óg[#H!&gt;ð¿:I½ïáËö ±m2·þs*Ïì3í1åH&#39;JÅè¯*[ÙÉÏÏmzC».ÛQX£^®Ív6ÍÙ÷»âÙ¦dsHskÍU
-¯÷³¼CVã@6Dæf3xÇWuùâàqHcwiB©·&gt;rI8¤04xV×ö´²¶F3(¥Öû$ö¿Ò:-ËZ5L¼xüS¥ôªtå&quot;ÙÈiÃÿ.än_Ü¬x÷®~±vyË
-*}{KùÞæûú¡R¿ÊèÓÆ}r_}Ø;5¦5sUxÐÿ¸¼1úWÖ?9kNI§³â±@ cÏõêeM}&gt;o £O-e³õFKÅõO#ó[ÀÎðp-5Z2&amp;ÊÞLH²¬HUÓ_KÄEem¬¶Ñ²6fj´?qg¹¼¿äò§¿óôHâæX2Ý£«Sò´%fÎmJIÝ		ÿÍ?ÿ ¹ã[°NY¨-écöÆlÎõ·Uõ%g°¦ýÌUÁÏQ¡Â)ÖEÿ&gt;|y#RbÐcJÞÒðòì|è:3­`Þ* !=ÒÍ·òåu¶9¤7Íçö¡ûQàêvIø8«µ ÒßS×áë(ïÓH:ÜHu&lt;Õ´ìHS³ª÷ÅdfçÌófPáêáÔÄÉµk«ËO¤,Ãºh:ÝPß®KgÛX?9]ÚcúÎdùÊdüÊ¢¯½½Ã«Ò`J©Úóxæ×LºxUÂÒÎáZ(¹:iðLòëo ¡R?&lt;AYZ&gt;øãØïµõüÿw&lt;X¨	øZMÁý âFW¬£ë_Ä¦èþêØJIÊÅ°-¡óKUk®½Q¼ÜZÏ}ò#Ùêº&amp;Ýþ ÿWþõ¿ðpA%®=~*\s­iKyG¶³ò÷Äca¯D¾¹_.öÅÂñ{ÊwÉlÎÃáåêª+ò§ýAKyOõA®½§¥Å¯°^ÿq7NôÀTég:F-¡°öf¥IÇs³R¿ßqÉv&gt;?Um2miÚí-|{ßÈðµÃÃ}íåöp4	GBáåÂÒÅúýög1´IHd)yÄ­}râ²=ØRÀ,ÊÖ³{âXH¦wßæ*/ïéjG£MÝ]n&lt;¨±úc.gñÑ±«É&lt;%Kü¤$ø¡æ4¯po¬Rì6ç:4·yGDÔ{V*4/¿ÏMél»ÊLî½lÚ[÷~©þÉð2HeMôjc^/û?ÛÊò`8çp{ãfÅuZÖi=¾w_YÛôÞÓÇVéï¯äLÒj,i*â¼L%ÍØ/á?º÷§ÂÁ§VÃÜc[70ÖÃ£}0gQÍ(§1÷2âÇöä]éöÿx°»ëÃ«³ßUII3ïD/ºAâæ[u&quot;¦Ëºp(TØ8²33ø·ÐhµeÔpÒå,øV6¦ßýêÒè4r9=úUú]pÝ²àýQs3g[án¶ÏeêØ1ã8×ÔË&amp;ËÛ0+Ñ©&gt;t:c2ê¶×T&gt;ó)$&lt;qHWÖ=yð(sì#;,ûD*³ùýñG©OÞó)MåK
-õsGíÊk¢ÿ[h1\p·ÂþF[ðºÊÆXÂf±$q-Xsâçà&amp;ÿ]8søæxàÏ ¤ßDã7×Þ¾gî©÷5/xrYi:óI7Ùpøf½ºªQ1;&quot;ÒÌXÒiÚo8*EÃ&amp;6ÃÍ=-_¯­¹ý£Ä_)øø¸Í«P~(æÒÜü^?P$cVÿ%ÈX¢øAÊx!?e(ZÉ?|RAxENðªß#qö	Iw²ëo	ïjSÉ`ü¹ªgâ	íçï&gt;£þjÉØ{¥ñõÚ 5HC=YÿIÏàÝI/¯ý&gt;îó^i= F­7ùYºíóI&amp;­­
-uªû ù©K¢¥ÄÏt¢ÏÅ{ÄLüÛ²ãÅ©0ÿö0êÃ0I&gt;]ºË¸¾&#39;^á®¹ã8lòSvþ¼çÇ*&lt;ÑÌYI³^Ã¤É¨¤ Ù$êþç8®à©êÙ´_{Þ¯KÑ*cTbàÇV	«ª´F¸ÉÞeóþÄÇ¯§Ï³èQ[CG¸Ö)r@¼¤­6&amp;\ ®(-{ÍâTHi÷ÿ/
-i%xøÀµæë¿&amp;²¾&gt;õYu¯©j63bÑp¹û²HØç«5LÖ|TÁÝæÛ5ÚÛÌæWµ|Ö6}+«j+¶Æ9Â&gt;Þòd½¸&#39;¤5*§¤{§g%®[&gt;0Wðîþ}WºewëVùbEÐë¢Ô%øXóõ¸ÐÛÖÔ´R§:hïô}ÍÓ§W¾ JeiYBJf[¦£Ðý*ù&quot;ß+²FtI8wQ©-ÇÊC]±L9ã-KSªªÉà	&gt;áKkM£1Ó¦&amp;	´Wuÿ[ñë£4ÃÕ{)x«z uªºéïÊh¬5^kî];89S/oLæ°­äØêdq$N®Ä&gt;UÆâ­+KÁö·D&quot;P(ØÕ-iÏàZÆ;(á¿¡dx¡ø7%¼ÙkÉ(·tK[Tï´ =·^û¼¬è&#39;c¥u7q#EöCE¥eÉäÎÝË4°ãñüÈUÈ«6¹wýQÒ~bPkíÒ±HJc/
-ÃæîMK?0©6-x¯;hø©¸°ÿ¦Ü&quot;²v8ÿ8Þô±{$LºÑTÞåÞn;CÂjJß¶&gt;m&quot;ÙbC¥þlßÒ¨R{SzGú¶&#39;vmÕëÇÆ±ï¶e¯=}óçß!cF91ÙtàmÚûÕÿ©Þ)¿TUÃÄÕÌJ+xÇu=nã^×¼f-§
-DØÌ7×(B9Wù5ú({ýUA¨¿ø&#39;É­W$qàí¸:u÷âzùÊâÊG&gt;Ç
-c`Ùko{6kåI!ö!¢ýééf=àÈa6uWpäO)AxÛ~ìïzG4Z½Lü³VM/Q*ûèôb%¥r¿í=Qè\
-®v£VÙØ(øþÒÔÊÄÊdÃZè±­oõ9øè?ZßþËÓÖñøC´ÖÚ.S°ËúÕtæ&amp;\ÀØ)+ë°¡ëq¡·ÎÓ?oeÚWY üÕûQ«nTÒMOúXüÕÕÒual2Z)ù%:Kíçq²øBß Aw
-ewÊ£½IîNëíosq)±¿}vtbd-°àê{MÚöH¹ÜÉ`8Ö\.G´í=&amp;ÆQ5ÖÎ¬iF,é/Ú$-à¨ã,7ñ³ÖD&quot;}Áþ#Ss¯Éfõg&quot; Áw[Øõë2ìÔWà+ìÉ¿Û~-«ãO ×i®ÎöwZªJ`àÅhïq]i­dÐ¿QmÓ§¨:;xãAÂ&#39;½Û¢+cÔi@:cÞLaÒÿQo0É¯c´î¯Õe.P,£?óT|R©O&quot;Mäµ|`y§Î)u3#·Ýòà@ÂåË	ÉæÒt2l1þ¹¹-rF&quot;ñ&amp;aâJÛ7aìRçRC `ÅÇ±ïË»ä¯T±o5ØÍ/ÐYtJ)§w[i×?Ï¯E©¯¢$k¢R	~#¾ê65¢Áö|=_ÁÛ èzL&lt;G_&lt;Ä²Õoïý«9iËÝXÚ·Ñ0Øl)ÇºcÀ®&quot;¹/|ôë&gt;
-ÎßÎäþYXüÓø·?QñB7Þùf8§Ô¼ÜÊOFÛÃuØ&#39;ÓXõ Áþóåõ	ö6²Ñ¢Ív©Á8ø»Å¬y[%ã)RØÜ¤lÖDÞO¹}+F³¼±¬ çsï«ýÈî-N-è×5ÖÉWÒ0µ?­Q-=g£T0G[Í:òÞ ³
-Æè(Hb[£¾òÐ¹ÖÈ¾Ñ?ª\Òþ^Õ²êê&quot;Ò³¥K¿bÈüLßð+~D
-4&lt; â-É\C·tmÜf`nEî·I±Hüîò]jïaÃÌb(­#Qz×vºý¬ùûFàÀ5­°Zúãc¥!7ÐBA3¡ç_¬³mø+tÊ¢¸ú\5ÑsåÝ)Y»Ìg8ÏÝºÿå­gYo½qÿ¦¸¾È
-nxxççþüB&lt;ª_zÓò&amp; Ï].Õîþ¯ûò9ÛW?Ù9Aíûi?x÷~üRoñÿoÌ½]y_só$øÆß&amp;ÎÛMÔ&#39;JîW&#39;2¿ydâa{âM\6ù%8S$*¶T[Çe©úÑ¾âp0HÚþ$B4/Õll[ó?°ØÖ´,~R@o½ùP|5IððåÛ]&#39;B3»)¯ìé¡h0	6ß©R§-úû·¿FZ_~C.ù/®p³lßTDîÓÔkÉ(¤yvyËwÖÔì[@Ã£ªzJ t¶DW*¿õ:9H_Vå0d$ºàÓäS½SRùYwNõ0­|:mîî1vÜPWWÿÃFÙ\8uhê5ñÞ:%|ìÙðvÛárWàâÆ&amp;¦OLL=Xã[0µ,s¥X6fK¹hq&lt; FU-&quot;T+¹ü=) ³ÌBr&gt;©5ÂU9KÚ`«Éáé¶LGn|3[Ø=UÝÛn	ïBgO¹¥í,@+^vÒ·b¼³Û¯Ëù, ÿë×Ä¿öcÓ§g?[^ö¯+ð!bÈ*ä/¨Ð|ô;ç±Qì!\÷/Þÿ0M¬&quot;&quot;I?ªðVì¥d)*g©bê«´m´ÛiÏÒÓNÑ+èrº^¤ï£ÿÊð2ne\dn­¢WÝÍ¢³¶±ì	~úþÉqpÒÕ¯pÉÜ[xRÞ¼÷x?ñùGW	Þöp¢Äâ»¤Nò4/í¾#ýUËd²e_ÈÈóòå¿+AÅF¥Où°Ê zS}§&amp;ÅÄÍÇZöÝvÝÏúIÃãÚ´ÃÜQã¨ùÄ²ßrØ²uµæ¬ßÛ¶Ø·:ÒûÿîwÇëÿë0ïüà&gt;n|áB3»i?`!  @ åE @XC¸u»¦ØRtÛw¥ÃÂýnçJGÁEôUólØVíjêï8jETl3fh&lt;8xÇtÊmX9T·\cKCÀÎ]ÒÅð·s}/3!(È¹2.$ÃM2&gt;ñÕ²mEt¢2A«~²xðnG´sóÊçEHÕërÂ}RàÁí-mõ9ÍÔTsg(TP:¢îyð±&gt;4¶Bü°-©¿¼SÈØ&lt;#°{ü&gt;¾bfD5Íj57Ós¬láC©ÞënE¾ú$F6µb[ÕcTíb­[EDQÙFr!cÞ.g§Æfü6Zøvz»PØPÜf,xç,´&amp;&amp;OÁ¥ö:g|³{¥/ÿ^Ò$¢S\JgüÈ±ÖòäîvõI§5ÒC!j¡ûÎµº¦.6uPÐ´kr~rÀ%aØÉvèg#è2{ÉÔÚ;ð9³R-ÄÁÁ°v¿&amp;7{í®ä­Ó¦Ùõ¶¡aJT£Ú¥¥:ð87{¼ 	E!µëRTèzoîíÕfÀg¹E¯àîð1çÆk[åÀ!Mv7:Cá]¯&gt; &gt;â5Ò×Wðº£úÏ¹1sw|WË¼ø£ì40JÐ.Êò69ÿ:Å¥ÅmÑêPXçø9 YùEúð=yV?skrÀàÌ4.¬Ðæ
-3&quot;ûWH-ÕDñP¬j·&#39;gr¯ö!Ãø¬þïã$¹^çÀÂ´-;â=5½íu &amp;â58ß~Éoí·ÓÄé+RDXGa|Ö=638SöG «LV3;ü]Ðb!¯LÏ&amp;ÌFc´×ì¼a}2©¤Æÿº²mn¨rGRøâµçFI³:Ä±$©Ø!4Xl&amp;×éI®Û\{Óêyv»ÝÁ1îëÉ`Æh3ÙrM%ù`&lt;ß mÎ²\rþ°÷Xð¤õÀ¤ë\ªgÃ	=[áºûuÂJKba7¯¤¢VçÄ¬ÒìAw(²OðU9dÒ5ûGZ0^ºW[(%j2Ü]lÅ´­ýõøÐÊÃ£+PêtÉò·¶ª©*7=Lö éÉ¦áxyz±½ñ&gt;DÏ¼!$kXý÷%XSâ²2c-ý)°¼öøãJIcLë=p}^4_)»9|³&gt;$K[8`Ó&amp;o5ðÙÕ[Ó qR¹BÒ®Ê8L©CNË¼|Ç#!º~òBãÔ&gt;ÂBAÓs×ÀÏ¦¬üÙÿÒjºéÛ=UfPðþ¥,:Ô]ã¼üéõ/!Õ¨­{&#39;~Ç¯H.%4$:&amp;ÃÙþÙÙ¶Õyí]&quot;^Æ¹O´Ú$×¹êü|w:ïºkOf.*p©eh«c°¨l||ÃèpèvouyÙ9ÐT&quot;ßót
-á&amp;}Oó¼MSÜMCaôàé%Ü¤déû¶ø¶Ãf£¡,ëØ6&gt;F `Àh\(5mÀÊã×­|[Ë	 òR¿Ðºù¦]´¥£l\L³O7&lt;¥UÃH}°±PG¿çú¸3ö(ÿè°¤ó-*ÜG/·Óaw:¥ ÈÌ0Ú·ý³mZâÆ#§ä¶ÎïþXk0aÙÒ49¤î?ò]^ËS=ß~_Í·¸ØnÄ·Hé´4ã³Ö/êÎ/¦fø8Ù&quot;ÖBP*8Âz®GÛ­ÏB-­d¢%©9k¬Oþ«LÿD®ÐYÆ¢î­Ýº£$µt3F%­§ÝøéÈ?ò;V´è)ts  z­g.²c?OÏ§ ±Æ¦$BøÆ/Ý¨SG(sÉÄuÕÂt}Ó×íÙêÊÔÊÆÇú¾¹»þí÷äFWhX)V àà¿\rB,RTÇ¹¬|äÕrÏÌÖ
-°Y©É`ëG&lt;q§zÚ»¢µ)LfõÉ yÖm0ßwV.9[¦(%C£|ÝªcÌ¬rÏÚDu}ýÊËÜ¥¼¦t¼jòrá~ûõ
- b_wÖ /ðRx  GêR ÆÃXYK²Õ4´ ÃÝj	QIßÍN¡0Yhðé \
-&lt;gJ¥÷Â´¼¢²\ÿ#aî&#39;Ó	cLjr V¹3\Nä]HRÙ¥LIãßrº[Ë§¸À_ø¼ÃÂ¦ÒÀ!ålÂ¤&amp;J.^\«â¾Sºþ:XûA)Ü	l°/PSÜApþiÑqÝ&#39;½7¹~x+¶®´wVÅúûäÀl¿ò4ú$= ×È%©Ây7Ó\ä¾&#39;h4.Þ;5ªÉeAv§xªv=	ÖKK*»g
-Q2K`Mª¬4mùy&#39; ®ç¬[Ç §`ñjü¿áB4Ifù,ã¿`±´4w(¦³Úx\*ãÊ_M¿=Á,~EÌqêUg¬ÔÂ/g»é¢1ÑÆ¶¾¬µÉ_Ü¨á³v¦Çk~ÇoÂ;àJX¢=ádûð¼Åö¦æðiSgá&lt;°^r2 ·ÿ/ðúÒR²µY&lt;E¾ò«ãÊA©&gt;ÑÓÀqLZ[	lÅlM²â§e0:ïûýLîu÷8Éq[&#39;Ã(½÷ºF)5;ÃZ1©o+²qxBj-	ª#p,ÝRÉ vÓZRrcSò
-Bè9BçîrtÃ¸¥]T;@ª(:ÃæòÜÂí[J¡e*tS0r{î¥3sª]³UéÖÍ3t^F
-½*#.:¨úªîk·½X&#39;$³ôÏ6®(éBÔvâ&gt;Í¾Ö7ôsÆvCYáÔPÀ´ßTD¡Ñ!¥ËºuÃÍ©Ò-Ç8Ñ¡ø}óÍôKéT³JE¡leXÂR^Cn¬e;Ûh.ßåøówo±]¼°çàÖOê9EtEïL²°Xø=ÛvìØ¶g&gt;úã¾]áÛ³þHb®ËÒûtlaY5L/bßõ&lt;Û¤i°ÚL£}4zu¡ÿ°Ê7³Ñ§ºf¨åÞà`]7RÅëºi´£o»¥ÓõèÍ£I÷ËBÕz:PS!iO´Mþ,Ë?Ì¼,fÁþáÈoÞÝ}d5+qÕéÛóñÄe³UGÿòìÆ ±:¬ÃºãQ6ã4Ëó¬6^Ý}r£Äw ËÅy÷á@ÁSÊË,°wGTÔu«6÷&gt;[°6~Ê°»ÑÐ6R[(ÙB]íòìùOH$b!&#39;pYxÁà°4
-yÉd:O­ P©t½R¤3³ÚcQ§nÃýñ9ºÍØgßýäÄÝÙÑoænÏ}Óá°z³I+¯0²h$¥DÀãÎ7OòYÕ|¾P,â&amp;gf67.[¹rõxGf£c|õýµå3±³w!«­=S &gt;4×9ïtZ¬öCÊÞØ¶þ¡}Nº«i6(ù³ÿcöîWWvÜC¦®{6}¶+Ú¾C &lt;&amp;Ð$MÇQÑÌUCü0¡!ª¥p.L DÁMc¡ 7`°ÑöÀ?4Î¬¹£·Ü*DÔºý,Î|Ëð-[~VPÈcüIäÍ$À¹ODLÑ0À)Ë)DdýØ½IsÓ³îâ®&#39;ÒúÚEkÒêmXè}Ô8Q;ëÔT)`k4|ºÅï£Êæz!J³qt·µ|1^lêj§`J¸Á,Á¶DSìE©¤·o%YM0sc/$&gt;¦!P 54ÂpMËlÓ¾³m×Në)%5ùé&quot;èÚ®o&amp;$ù¤ìC&quot;]¥®à%|ÛÐA °@³2õÍd¨£½Ø²ÉOÒ©QiQ:YïnéÞ§1ËÞ!)µÝ$(*§s!&#39;&amp;ö}çbó2ç)û¿0º7Ïìñl\f3@²C»on©¨´1&gt;ômñzît¹\æß%-üj¹&gt;;I|q°ûUpôè6_H6çÖö@:xZíãyI&lt;ÈÜXò¤¶¢\!0BéNk~Óv4`n·6éûûæÁÊ^¨øëHØQµb´w¾\;\×uT©beéI¤rvÈe&#39;è8ÚÖÖqç3ÒUêæéÊpG¶ÔÍÐ	Å0â8o&#39;ÞÒÌÞ|kI%ñjLL8ã¼;ë&lt;J#_§¾®åðtOòº|õ®°²Z3ÊÈÊóf¡ÝKïw	üÔêÄ\ÎrÝ®µwBrÙxi,¼yâ;éô)aôÁ»º´ÒXóKj&#39;o÷ÖíØ^ÖÅ¥m«&quot;Ó£Ø·Tk7JÊRØ©à£å¡ÏK&quot;HÎSæKdJqR3þ¬¢ÒS©çýãjëà6¹¡&quot;Tn_þæQçz^£4YñÍ-8eÊýGµäaÃ}ßñ iôñ³wfpgü¢mkÃ6lËéN)«µÔátÝpg&#39;±}«K£N=Ï-äÌ²Ó2/Ny(÷ô=µu4Ù*ÂÜN¤`-|TJ|ô°Ï:X Rº~d^êøÝ&lt;Q3¬qæ$ÅS QD[:)uôZjÛª8¢9½¾WÃýÕÙñbs3óöG2uÃña­D]Ò&quot;Îogx
-à&quot;Éc:ú÷_Î.\½wêÁì&gt;ôýwÛDÍFqÇÊÖÿ@¬`Õ-°0êKL·Üéh2:)fn=¹&quot;AªíÓ T&quot;&lt;TµÜU¿zÒæ¼«@II³»S¯v&quot;_8kÔëÀ³=£ÞæºqÚÈÐ¹
-|æ¸r`á97²Ç Qø4øÝe.G8TXÍËK¡(ÌÎ ç&gt;Õ:VJ¸²%§ê×65ÈROó,o¥ò%5çf~-
-&lt;cvGF2Dî2
-äX3ZóSE²¼Öàòæ;ÃÍÒ&amp; Oj
-Àõ«+¸+EtY`WR	1Ý&amp;ÃVÓ0ßºûÆ¡ÓÁLÛó9{ BÃ[ÙüÛIprÅÐ;ÞåÛEb¨
-óGöjkd4¬·¿1¸Ûð&#39;ß^K³	æ8&lt;ºÕÀTÞÉô#yà¾ì;¯}Kk:Ó$g+p9®h±¿®¢¨çb:¡)Òe¨ÿeF0;NcgÌ|:«ê°$@ÌÿuiÆn­t©EàíìOhôñIiÐ±l&quot;t!òFãqésE{¬ %õ¶¦ÊËïMËËñt±C,Ôðùç@Ýs¶Uµ Óõ1ÑPãt°ÐÛÒÌN~½±©1çý¨ª2Nl¼ÕêÇÈ·UYø±´l®©¥³Wívë~µ¹ $?úö½bDC çmÈ´¶2jÀ¥áýÖ^ÌÐC¾²ëp/î-û?^.Zè8¹²¼qrz,&quot;ÁÆçÂ¿©2çxMçè)=ÏxÕM2Ë±¥QÍåWm×©?Âl¬`ï¢%ô÷ÀæMpr?ÐÜ´&amp;}wö5yCv*0Ké¬ÝD$ð¦6ûP
-#2§Wø
-5&gt;&gt;AB!$ìEJ)q9m5fýÙR*~CRLÍÍ.Y	Ä33A&#39;H&amp;é$a©º~$%¹lF«®f³éôg8&lt;ÜK/Ê¥pJPóSTX¨´ÐâE~ 0E~¨J1tkÔÒl&lt;êëíionÌ×¦x&lt;ø)Ý¦)ThZ-«î/C±h,Á$¢ÎïUøÎPÚh
-u:F,æK4&amp;RFÃÙ3Í±Æ]\¼ÃK«éÙsXÃ¶pZe%Q%·.Ü VW³/rÃl-ëä³½t×¨X&#39;¬y[a&amp;©$1\ª}»9ZÈè¿À&quot;¬lÜló&quot;ç[­ã¤7xxUa.¹}wó 	¿«Óßê
-z×¿ne½¯¥hÙü àXÛ£yWñáÐ¹6þ ¾Ød¨Û¢ÄPhÁ ªÉ¸æc@ë÷-Ù_ìÚ·;»WEÚ%J¬ ðþÔ£àîµì°bl9°#VVÉ:1K?T?î×Æ:7À÷ð£.5Ð­ÅÕ¸ú»À=2Ox~Ç	Ê½swImMÊ3²(ÖæÔºì?\ß·ÌQ7÷þÒ^´µ&gt;z­¢ åóåVGååwM«¥Ä=jTðú»¨Ô¹ö¿RÊ[¢÷Ã5-Yîs:ÿiR*&quot;|d!H&quot;âq¶¢®\ÂçræcÀj·û/ÓU`2Q@53{A¢ÔLj©X&quot;&gt;qâU¥Éä0Á­Î«1 B#gpo|µñöãG?ìþóèû¡Ón³HX­L+Î`P)ãRüÿÏ¦úw¿³t66··\JåÐ ÈjA¸hw$^_ó¸\ÎßZ3¼¦µç nÿÂ¥9² rPü#¡á` °xÛa&quot;à}W[`°ÇuAè]t^ï­´¨dö[ù_o÷Þ³{&amp;ÆkÇ7!dz4áü\XvÅ¦ÿ[þá³^ÿÿc7Øû¹òkÑS¥¹èrõç#â¹Ùºûb9ÄøÈä(§9epë¡R~Ö?)Ëéjuë
-SQ¤àWF%é}Öé6pOn4ñgÛº£Í~DÌI~»u&lt;Pÿwüëíã¿&gt;`Ï¾Ä¿cýã¢èÇX&lt;´Í]¤KPÚVÔÒ)S±eíÅbÇÀàÚËÒ¥h¯Z¥tÏÌ«W±Ù¼Êß}·:½cKà#?ÀÈm±D93ôHGî¡h5ËXÄ¢¥Rêº«°ÎXé¢UW!}3Ùp[û\OCm		³Ìû*G`qãmuêÆÉyì¸ìõÒZgÙ½0mW:³RlTüK.wWÞ\Z]¢÷l¶XjIíÄf(j«C.6&quot;ü®çQª#ipÚ~%P/´)Î¨­þñÀÑ×²Ï&quot;¤Ýøã¡&amp;¦sxa÷oÿ¸p ­rþú;ÄÌs3&amp;ÚÚ*]Ì+hÄe½Ø]ycG&gt;Ä61¯©kË:ÔÉê8ÃïH®ªúJ®£¶H5Þ×u&quot;%Gú£}Ò(u FØ-Ùª÷u©GäZ&quot;uâ:=5¿¯ñ¾æ9ú&gt;©:°!õÝÁP½Ûy³ZHz\kPô\0fÛ&gt;}µnNÔA	®åÀtl§p£åëì{°gk¹|ögH®Ö´9¸Ý®RçxVò8³Òjù÷jÖòúMÞkIj¹·¾/ ðZçÆõ ì6iÞßñèÐ{GEÌ¨a  ÆLÞñ[¦-@3²ÐræõOZå^¦EcO	c¥¾O3Ó¶}§o¹%ïâuºmÅBÄ«uÂÒëÖTã5äÉy7xc_ÿi«^ÊB)¾h\ÕýÈ¾ÅÛ6AQÑq4C&quot;.,Þó÷
-oPwâï_nÓw§ïÍþ¿dxÄÇñ	$þG!¼ñââtØ»u.&gt;½óá¤Jgãs´ür^½üßóýIóä?ýúéÓ¸~ö[þ7?9C¯b¦½ÕÎ|þ¼Y?)øásÿZAïið~þß{{ð¹Hgð¯&amp;ÕÛ®ýÇà_ÿx~÷ùÁÞù¾{WÏuøÈeÅarÇå Üµã¢Ý{USCg!
-ábØ£Ê$)­×pWGwñ¬Ò1å!æÖHëæ.)}¯DnÁëú¯SCjR;ÈÌÒ,!³måÀ
-dGSçXo	®ÛÏªûfâ&gt;GÉìöó[)Þàº2C)8éÇïúá/`6´¡¥ÎëAé#t5(Ö6Ç1aV&#39;´á=PCiE¼jIXY×B¯		©£ ÓÿÌSBri+!MHµVR&#39;Æ¤Bv×DYëýEQn²À!E	ªéaØú4VYíwÂªãARN¬7ó7îçeùuñûdóÒéòÀH¨Îú|*VÈù=N*Õv±&amp;¶*O:ÛÌÇµï¾èÄ%EvCã&#39;ÅÓ©äTÊBaõê«)]5;ÍçúéK¢°xíµíË#I1°ÒÕ Ec9bm¨dÈçvüZ­NW]-á4ýÎÏ ë.{ù#K¨ÈGàäz\,=L(ò@SA,Cº&amp;L45ÖTÍxÂ·v×¾æ,B	¢M&quot;Þ¤ ¼Âí¡Q9Çî¸&quot;ÏÇiØëMíJ4¤­LQÍÖkWøÈgû²åvo¥¬ÌïRÔPÁÛB-W¼oHJ@1H$©ïC.¡«ó:Âý Ö6ñ`Ö0ÀT¡5Æû2DEÓÒjØbLbPg[Êr×g,S8¨n-ãÂ&#39;¯¸|^)Z¯d\È²&quot;²ÝìK¡-¯ÙÖïa=±J/¨77Ä¶j²¼dÈ²/DYþ»®´ÉÖºÉK;ôV9&amp;=êÀäÓ£HÓ8+UEUU«×[,6&#39;òrT¤&gt;V^Æq}ÇR5&amp;M%Ì-P¯Uà¦2_¶ÉÓFR,ÛqÃhÍ¥éÝãÊ»´¤8ºBh²Ä²³´zVq©¯cU&gt;rTUR2Í|¹Û÷f¼ømÍpeÉÈ{S=À8þCÎ¶tdkíüÈãiÂ§NÁ×n¢ÄEmW	³¤·3ÕyT÷h(ÎÐÜ?°&lt;Òg
-Èñ S¢ÀobèÈ(®­ÇZ
-Ê»Np²°X\.Hg¡ËJ6ü¼j¦[ûÚ±5;H-Ô	îº&amp;Kª%¡Æ¦ÌÇ+ ËuZòMí½6Îù,qÆyûøÏJ-O×ÄûÿÿE¾5åT&gt;R§ DfËP2Îód&gt;^Ï÷¼(jË7:*AN9(J2J®Dbà¡Þ`&gt; 6iµÀ64rÑõÑ_r0¹\Æ_´y:`.;a/°[;Þ!!q¨R¾4ÞAÎ1ÔßmÏÎû¾.lÚÆAlsÀ&lt;ùh&gt;ÕÍÌ	 Èü&quot;&quot;òøúû¸¼ê¶ 1FìÏÒÐÚ3=ÙG¨ü $Ò7À¢]!±THÃWöÅ1Ð×vUiöG¶$®åµÙ&#39;AÒ¢Ù, 	úÊÛæE8?ÿ@ä$b°gíè4Î&lt;YÎ£Ð¾ùçYUõÄfüëÁ¿fÒî` #`PÃæ+/áyìØÕjmðºûÃÓ¦¥pDªíË;è$M¸bÂKv7s­e$¸r¡ØWÖØeéåÍ©
-­Í/àr^-YÊD)Æ+7Á&amp;ÝÆ{Íj¨BQ½Ìmg²H&amp;49ÊFý½5®QLÎÓµ pWþ.öº©ÜÁØçB°5oý&#39;ÒeXD)tal£Î6òÑ(R®ZoµòÈz2Ï¢÷Ú#ÎK
-èÿ¸ÂCÅu7S±e;¸r¹¥
-2p29Ì5ÓÂzu0¾î&gt;tî(ðÝënñ¸¸sÉùðätl`F4¢qOVx¦M5{nÒ$ðæ ¦$IÆîÔU ºçÃ n~:Ì³È¸æSDr¯oàÞj^!_/Ô/}¶l¸·Ì°iøÓát*l|?+ùÏðv¹¶wÅâoäÜV3à+Âª!Q´úôïÝ°ªr;D¬1Ó©M-ú%uè¸ñA±ÿ[åêÆb/EYÍ(eA§êYS%WXr.ZÃ3¹BµV®ÔªuÚVZÂ âÙ3ºB*À\9öU¢l!/å&#39;ÀÛ,Ã,øêL)vzÂÁxHQÑHÈÊ53³gÒÈ!xùçÆ¥h w#òíYPûÒÇõYKaºÝÖ¹¾o /5ÿØæË¬]ØJè%pHH4¿;Ö¶Èm3ãï¸½£ëáÆl $ËÈ9%0X
-&gt;&#39;Ñ6î«îG{Ûó1&lt;ÿ0Ï k$µÁDdÀ7äõû»íüBìîï¶ùRRâ=½Âþ/¬ô§áø7sT K&amp;(øÅ-Ä§;V£:!=\;ozËo»éSíA^rÊi?	F0ry¶à`4îw·Â(êÔî¹.WÛ·.@&quot;$UJ ÔÚgÌ#êX®^¾l)ªÜhÝ&amp;°UÓÇj²e4WÕÀaÓ[ñxC¾ú_.hp`ãÑ±Zê ©VÏ^õ5õ@}²ÈøûÂHâáfçóçÓ*ºÅfqÓ!mbÕ²õIhKÇ]!ÉRòa}ÖÎÀ¹þT-wÈ¤}SLB[yV.ü&lt;n(r¶îp»û¹Á¨(ÃÛ³ÓÃip¯­(¿OsKÚAh HWYmtù(*aÑ:V×ØËÿx.rÛ[8µq Ý«-ªü±;S±ÎÚ TòÑ¯3ðéQú«Ê|&quot;{ZMôk5ÒàÒÙ&#39;ÚáÔ6Ýf2Ts\Oë=Qe÷É?-+h Kë0@¹6üÚ­o
-w5à1²5-ÿí°²­.&amp;´]=fÜVÉÑI¸âNÏêî(ËÌ9Cóy?ÈáUÌ[Óp|²jSÒ{À­)ìð, ÂIËÒÄÜÁîÃ­£/ÜLÜÊ¾]J;*8{^|£tyztþÌÙü2á`¸º¬Ø@Â§ÔçÃ°ÕÓ+qsbµaá$B4²:ÅmÏê³2Âs^FÙÚî^Îå&amp;ïH´48?o?k]×èÝ±Ü¨ÇoòmÅv*n+=´uéÀºs6¬lÓó×ÅÛñF*²L`:Q
-M$ï­uEûYLF_Þ»k7ü6¼h4I/YÚ;ö&amp;×Hº -T©nöK
-¦äþx6»àfå:íKHÎ*ev1½\P4[gôÅºÑ¡ì«â«¥$aJ¬FÔîS`&gt;Â C¢ç²ÄåíêqhýAªôÒë!mú8ÊÛÜ®^BÑYâßþÉ
-f\äÆXlsCÙ­&quot;¾Ïj,zrëåßA7IV+¯Ò:01W÷;(C§wu}¡Ë´,Z&quot;c PCF7ÀB8EaiLcz3ò*óxàÇqHÕ_û¯&gt;â¶)í?7%$&#39;2gôMÈì½ÓuMäÞXzÃÆÙþºü´+ð«+Àb2°&quot;ÇBà¬ÚpBªÀ=E³èÌîÉðÚ«3Ú¼¶Ûö¿¸ùm1õUHÅD-VA$à1(øD*wCgq8qÙ`=¹H¦Ø3ýÍyÍäûíbÖë7 zh~þDº´úæo~,uÚX+±iµdÌ±µ« aÎ¢5Ã0gÑÌU§9&gt;±ÎmÎ¨¡]íkô:¤w6@Û=Fs± ñÙâ8	}ß +ÒmÂ.AFµò¶ÿ?zsD¯mØÖyºG-µÂ§Üè¶Qáf&gt;qM¬¯ÆR;î&quot;¨LÞ+UP,×iÇÞb`¾¾s@|dÐRvà@1Â/ÖCZI ­Bq8OÚÙÔ¤Ry´öô&gt;ì$ËR×´¼i¤§®rÌúÀ op?jªAkæ¢&quot;(5¦þ®ó+¬ /Y*=ÄçdýØ}y¹«wÿmûw/ü©ë½;ÀCJ¯(uU{©Et¶lß
-Êzÿ_µÙÏcwV¹o3.Åqþ=Ö%*ìÜõÞSoÏ.æ¯ZËõ¢á_ÍVØª;¥îÛàìÛþ«þa»S#ZÛ§¬;?½uóDåÚÈ¦pzå4¹{P+3çýEq..Ü$³#J=²»ºÒ.x&lt;ü7ÍäwÓ^ÑtUÊN¯â£hÇÝ½^&gt;ÒrOÛa5&lt;æëH^Y
-Ê¼òî¼^PÍOUpàäîôº¯áÞÈãË½+.L± ÇóUÃ?óM/¹rOúwî¨æ&#39;Íº²ôn»¶&gt;%9KûeNaû¶%­ì^ôÒ¡Û³n¦aàêW¶Ê
-Dßâ·&#39;¤0@nqÖi#L«ï6ÚkÁ ô3ãÛÆD \éK+ÈZâJ+çêWajï¨hKåÙ]§°8vm]~Ýu
-[×ÖåÕ]¿°8uÄé`Iý³Á&quot;y¤4úM(;nÇî0KôÓN 8·ÿãC;OÀñAÉwÉ¹³ç¯^9wí.õoùÐÒ$Y^ákek¬ú®Àø¿÷,5E­§æ0§ÚróÙÌ20*,Ís;hÎ|Ú;4érÆ¥¸Õîb¶ÔÉ4eÒCõ¡ÕVtÍäJ¹ÚL*u?aþ{b-!pöm«}®WË7+c#6Ö´d\ÂNG»#h+É&lt;37¹ÓêºÆZpix&amp;)õ%/[,`ÏÛÿJïv7°J`âÂÄ¼°²ÙÈt±&lt;ÊlÔ/ËÁÀ&amp;´¨¥^v%ð]EèïP qå¼L*½Ó_@ÒÆ(E²6âÛÃ»m#í]ÝGim,äsd(D¯ÙU°ôÙ2?l+ø05C!
-QÞ,êÁmì|ië»ÛÉ¨ù*õ9;Û&lt;&#39;h*¯{Ô«Ã¾ÚDÕ=&lt;yyþtXèa­ÝÛû²áãz:úã¼ú¬WEl;pÄþ¥&lt;*£û|=ØQÈ®¢WÎ*+¥ÿÚväÓ,ùÏCí3ü~×uFDb8&quot;-$Ê½÷·ÞL·ì¨«gñûiòÊYå^V+ý7r_tâÓ,þeñBïQ}û?µ/?n³ìjªòqSm¨×¤lûÍ\5ËpZßwwéÜëAvä3Z
-&amp;õf¬»ÜÉü6Ì(]Õ¯)§æe!ÅL¦Óéµ&#39;YèËð¥cXV¯L·Gmm0O¤²U&quot;iié)&#39;¥Óð«Ç(dÓÉx*e&gt;&amp;i»Ä@B,|(¿ó¡üN¬(B¥V©t
-? ½Çl)ùÀ4&gt;+¾4ÎêC yá$^õwcè õC¬Í7fFØ{Ìÿ«?fÔY%¿
-òkl D¬ôèóqèG÷S£¸ÐlkQøSN`´lxçm#.¶&amp;p!&lt;ÊÒ¼ìHop6ô®à}?Æ({±T°Ð)tK*õFb¡ì@gÚYÛu÷á!Á²ÍíJõå¾OYmmFZ¶5ÙçaÂÂ}±_èê÷ë¡÷³¥ÜPn§&lt;ÉÊ&lt;_Â 89P	IÓÛCî~	Aä!eHKÿø¡8wfÙù5ÚýâFÆ¶9EÆpË.ÍßwÛ¾S¾çÀÑâÈ®}ûv÷îÝÏ&#39;!7&#39;õ¹Û²Ú(ç;U°ÆóHP
-JÙ¢lÍc¾7%Êß3Øgû|ïùô7xÆÞúhk±þéåìÕ³Ëÿ?ãä¸ÑÏ9&gt;TÚ×hö`~¾^tuÞKÖoðÿ&lt;TXVÎèÐf¦Ù«Ç®WÎLd\&amp;Ü«x.N«7¿IÌ
-×e&lt;TÎBâ&amp;	î&quot;¤}`Û³µmj¥d&quot;´²4$WÑß2\%.*t³íësñCcÌúe¶èÕäæ{¬ã£ü9i&quot;íÙrm^îS4TM­®ÝLÖ/¸ßï1§¤·Ûl~ ¹õýl=®ÁI§Î,	=§«Û	«Bø¡k»½à¿óåv{ðD¤3OI±ÃO²)¢0+÷9Kàç=f{^3ó°&gt;0O³æØ&quot;_r¬ïÖni¨Ùây±ÈûPÐzdkg #Ô$dB´A{	®ÆsÿEFÙÒçä.ûÂ¹Ð&quot;Ë]_Se&quot;[&quot;_¨¹7Ó(6ÚÒEÝ²°	&#39;Ê¾2ýáê4ñI¢ûj­tZ+¹&quot;ªF§gðå Ù±®¤èU.÷±ÿ÷ä7VïºÕuÿSÈI¡ÜL	«!Fï+}¶ìË6ùÏ#»æoÓõÀüÄ`Au±a2«ÜvßN)BP Rn©wöÒTMg«Y CØ.¼×3¼2M¡q ³ÙÊ½àóèý:@×sIM,g÷¥áÒt 	×PDèPÔ÷kçì+»}ý¨aÞöÖêè4á»¦Qá¸A [;Æ6æã9í_=6cÛI4a.1	V9ÌUå)¤,R´Þu3i¨ìP)×°Èýÿ,ÈY·D-òÅ_/!rÕ`ZTt4Mêv£û­ª1?#Ç\å&gt;.¹2¤$Òliz${lµUv·#&quot;ªTíôÐ ¥O-JYGþXÞìÌ6ð·¢{ð®äMÂ$YEÈÍØIÆ ÊÝ*7·¨W¶þ¡Úaì²Dp&lt;MU±ãÜ¬ËØ&lt;­Ñ4V¥qÝéPwÕ7%ÁìdÛÏÎtEý°Cv¼]V¦ù68vØBæl\¶:Ê8Uõ÷Õ8Ee´éF8]¡LÃä½Å(rõUª1JÙÄàÿ3ã ¨ªÝEI¹­î¦åþ¦Giø»´³kjwÆw6îÇDnsôL!	®|û!çâ 8]A··fl&#39;îÂ]¶?¢­­ýÑÃ$ytAÅÐÉI¯Ùêy½ÌúG Ûçß *hÓ&gt;]J1°zIÖB1+mo:Äç[¦Ùjªl¦1ïWjVxb´jÌ´tÖH[¢Ð¥}.è;rïfS»¸ ÷ðAÂà(^Êì½RèPeSá­~z²ÜÀSÏ±t£dj«Ûé\!c!cVå~âr-¥~±|pllpt9_P÷ðoðÌQ¼dTL¬v;jß1t¼Æ´âË0cC8C+kt5µè|,tÌÄºBá ½ó|\Ä6®p:&#39;ÉÊ&lt;û¸ø{ÂlìfÄ6oÖ¥ ç¿ë°ÔO½È|Ën\Øy1N/x¹^°bFóK»e|ZÍ[ôsÁ¸¯7Ä¥8.^¸n^°*XËÉQ2RÃPÃJUeN¹QüB0x¾ËsÜYv^ Äº(]ßi6[è&amp;ÅS)
-¾ñÞ¦P%_£Ë!5ì4lË	ùÓèÛW#a&quot;¡ÈÅh²HxA[ÖÞÌlDÑµÐKK¡
-ëMM7#Y^kê/É2`ÉµþòÔñJ¿+ürõ?¡íB½Èû°Ìt\s{ KìèOoâ9ËU×cxV&#39;Ý°6å±nlÁ¥)Ôdt£97ágp\hYx~Ç)k­©;êz,¥gÇQ2ßÍNO¦Áú°û-siî¥­ BúâáÖ¡ö¥efnÂ­JwXrÇ&lt;õ+£ZÂ~¸qzÁúJÉ
-Ù}©ïI[ã~ÐÏxþ By8_J¬ù÷óCÎ¼YaÚ9¶á©Rk4²,ÿÕ a[\ârsG4xÏg4³µq¦°ÚºSN/|EX.µþrßDÄóìz½.lF]ò¦ñQJ ò÷hëaÅ+ôg	p¬mÑ}~küçOÇ{ÉZ	ê!h»e¥ËBÉÒØª^á®RUÙ½&#39;¢Fbx¤Æ8M@ÆWìç&amp;v{/maF4)®·IäÂþÁP2ÀH ØalÐË¼aijQÀ­¼â:û FïK)ÝÓ,uä6&quot;Â¹ÌÂa@Õ &quot;NüAì`ßÃâÉOÓ:WpÚç;L P
-ts¹n¸:bs¦óÉF²È,4=;Ð[AßÿÝl0teG²ÄD4Ý&quot;lRõ@çÔ;Ù ÷$äþ¬üd$2,&amp;wò|&#39;fÂÃ&quot;BPr´©35ÙÌt!Vº¼R+áüÇ¯§R¾vôóB»áäý.[ë©­ÙHµÀWÙfUà3¯¶J9¹Fõ
-éV=´
-&#39;ÁòRê#iYÆY¿Ì3t 3°äêòDá&amp;EuÝ·uu±L¡P+ü#¨swg}+èÕ@çïØãÜ³a=àÕý;`â*¸iÍ«+R%,×©Míi|«ÒÎ:=©B&lt;tÁºa,&gt; [÷ÕI$ã²+yAE«weÖ+Pz¦·º:1úTBÏÊ¨ú2^©ëÛXëX ÄôÖ*Í3ÍÂèÂ6 &amp;&#39;Â½¿_·eÍäåþ²}ÉÈtÄ~Ø»P&#39;ÌN¹Õû;W¬³!øä%ÂÙs®èzZ{2K
-ÔÚ§ñä&#39;G4Ê×HAëqßÇêE#Óâ¿·5Ég[^  *k+O(w;õééÒÏzulébÝ;oHtÊó±ëJÍ×®	õýF©ënª®|¶UÄê\e%¾õLu¶Ï®¤ñVe6 ÆQ±ÄbÂØs©TJkk.p3&amp;V5ÊªÆË¼cÚ!ªGpBk_9º°~¬!ÃÔ 9T:Î}ZÈN7W]ë	¯[Ïg§®ÇøaÒõØxJA+»k´ÏXº+íZ5ÕûE?±÷º *êé@,ë¬¨®1µ¨hK`.à·pÃ±úi-!g$®w¶&gt;ÙcáÃ&quot;z¸ÊÍáVbe3QÈé#UCãh&gt;&lt;Ê ×Õç)gºiÚöñÝÉîÞ´
-]M²VãìÑñ)ós¢ÜÓJÿß/jÜµc+¶®¥Ü];Ø]Ë&gt;©{VáZö	Ý³Ûu­ª7 Eý«a«åÃ	#év{:cÆ³ L7R»¬Î£¤s(iµöxÒ0édÜ.«­rMq¹=Dmr¾Ã¦GiÔJêBé]Auv¦@áÊç$­íCô&quot;»°;H5PÃ¦=á
-+Z=J÷1¯p¾¹S³Va&lt;×è?dV÷&lt;Ð­I¶ø#òµN kû}ÃE÷£Õ5¬¤xÂ¦/hÏråÿÖ»AsÌv´÷¼)D*#3Y2	ÇyÚ»MyÕÝ¸ IámÀ7CÈÚ÷]¢ñÍÜåe£¬ØqFUq	¶¤X¹9áÏ½·¬QçÃ²$)¢û8³é&#39;¬&lt;Ñ· Éçm·¯°m¸ç,ïZG0ÎÛ±^]ÙYëÔë¥!îë]Y?oªK£^Ä1¯«;]ýÅ:M»ïwÓÌFÝ6Îr¿ïßÇQa|if®d,xsÝUµ¥Ç¾ÞÕÿ½:Eóªß¸©WÑâu¼åÓý 3ª
-ÙËêýoª@W&quot;ö®xbª/¶¯&gt;å6kU/ÄReö-NQ×õÞTK»[xØæå³UX-k=@j:ýÍIDU&quot;3R§cÎúhPÿ¢Áx¡ËÍd¹·^e9Ùoª¤FbìÌ94°hz°vlÆæ²&gt;è$8ï5ç­à.J}ÕÀseh]yÒìzJZ3È9±ðÜ¢.O67;¤,Æâ8eBDRÚ5ÕÐþÊPJÆ2Éòñ&amp;ÝBBP¡dµ5n!ô¹¦.[ªÉÞh3ñXOµÎ&#39;ÞWq:ü¥ãWhUjËßüÁ¬E!Q`)^x1Iq-Íè-rÿ?~^Tß¯wßMh7µ`ô&lt;~$7üWéÄR­]ÐC®Ö2`-­Å«ÄÑ1mQçÝUN:§l9]Zq³5Á®±SÁóf:èO­q¨+Dk­(¬GOÛgÙ.øÌ3à&lt;e×zCµ¤9¶a¸®\[ÃT6ZUE$Írl+¦´éÏù|¬:ÑÄ6¤*ÑZK+^?BtZ
-B¬U @$ïìFgENË:ô2+`MNRÈ¬g1­õ&lt;£c&lt;æIDå|³¦2Åö[kòùÔ½u©äS*¶ +µµy²t»ÂÙ&#39;¢Ä+ÐRr¦ÆÆCò=Òc¯»-lRÝÀgzj¯¼0-~Ao&lt;ªb44Ôrê@ÉßÅ.7íþeÎAZ!_©bÊ=}VÖ1©r&gt;VÛ0zÐCqK	3¢HZÈ{ Nt5U0¼É2Úrã»ó¡©xÜèõ~¬öbÉòU¦*×|ì¤bçbüÎ$s`Y*àpFáÂÉSîJNì¸w,âV{$5³ÓdÄbcRút.:¸ú8~úBâ*êN¢½éàBü@\KbFðÜAÝF¾¡?d=&#39;Û(5lv½^c%Ì&quot; 0¨«U·¾Z½uò+Ê*WX®c½K9a&gt;orÞzÄ RAåfp^&quot;Ô]´Î±sá¹6âFÔÐgª®ncs&quot;ëe KÆé°Q	ad*Ã/ÆfRÆxÉ5õó1ÀÙmÉ]Ä²RÆ.É¤qN6¨å}_ÎÛ,ËæÐÂ5aàeWH1¹sH ýÚ«&amp;Bï+Gy×êâg	ÎërÊý|v|ëoMNrKÚ¦LÅ©¡.eR ÷bWÂÝeÀåZëB°ÆïUÞ(¢ÏlSÄù:æ°/ÃÜtiõÅìNÜz$üÈpýÄ]ÐÜËÌ`vÅíJª*îJþû¶0àR4\­­wJê(ÃQ¬¨ÃÿRØ\õÎÎp½t W&amp;4^õv/Þw{þ2êRÇÒ­ãKL´@îÙÏÏö«¯Ë]8F6É(=ÉòÿOZ%?Í±IHæö+·sùoÌ%Êõ2[ßeÁPBê$Í3ìÛ`ÑÕ¹.îîW£Æ0];¬t½¸:¥q©Óù^°RÕµò&#39;Å2G&gt;Ú²ýêi9Ì`×¦©¯ùIìñv6A(²/÷«ÑËU½s±ÉÀ¨sjèÆMUéÿ!¡êîÚM${Î?Ñ÷\·ìv}×ààUxUiÓÊµjgç33¥^ÆÐ]3üE{.¾a21Íïú¢¯Vµ·Xe©Q§ëTÄ $ÕÏÛ&quot;çÒ²âN+Ôz®Æq:jC±:mÏ¸E³¯jétÁúàpU÷Hg&gt;0HDÆLÞP#§jËîçw}q³GDwÁ¬hAËÎ #Ç=¯yg¿.ærD)X
-à!Èàé]rf*³¯ÙaäãÊÇPríÆK9ðê\{é¸48q¡Q{£»È×và9ë_|Å¿ìÝ½µ.¡Æ¬dßlom4ð[¨À1u;´KG  Û|0Ñó;*&lt;ß±Ä |²ñA ¾Æÿvõ¶ýt´Ç) H0 Èø¹é¬¸ÒIôë³ôÞaéM´ÇåË2A]¶O:òc#µ²Z4~OZq%·u¥&lt;*«®¥)§9É5¤mö(LÙD(nû¹í8ßIÜjÚXâv ½ÖÎÏÕ&amp;ìA(´gs`{ËµÙaös.Èà7.Pý&#39;Wö ÙÙï½°.WÛM(ûÈ§O°&amp;Pnt¯GWSRÖ­|AÍ¢D{lwÔ£å 3ýL ¥¼¢ü_ä¹oÊ²3&amp;[UÏÈmXo.úWbAEn&quot;²\6=©¶MèGÛ¶áÏ.)A¿ÂW{ÑV©Û¿}¸=à{ 
-»~ôóûz×ccÈv:é#¬í*ÒõV¯
-â#&amp;ï+OG=¸×¸cX¾Ð
-I@(Mé`BfsuB¢B¼qiÁºR§ozØ 9d( FÁRª*¦,àéÃÀÓß°Ü¸eº
-NßcDÔ¤	ãº¨¶Gõºê¾3DÒ,íÅÕf¬zÀà$&#39;°¨ýi¬ê55:}{U\¡ªÇ¸©9NêÈ(½fhùub2SÀ	ÁÂcM(]Þ­S¯¯-VO«z\)ãB¸Ü¦2Ó3Ç,ã½#\!LÎív«;KEI*}qSVXgÜ&quot;ÐÞ2s·ï#©Î8\Ú Õ¶a ¾r¥Å8ð	µÝÝM¯ÇqYeÉ~«À|åa0¡,Tàííë~ÌÂ} ¾8÷¿D~*RQ5Ý0-Ûq=â	DB¥Ñ!³9\_ %R\¡Ô70426153·°´²¶qBc°8&lt;H&quot;S¨4:Ébs¸&lt;¾­½£³«@(KÂ}\¡T©5ZÞ`4-V7wO/o_?rÏ¶ºÉ`vÈx­G&quot;O¸Íâè]í©7$ 41s&gt;À£©bã*F¡?ÅbQÌBÒ¸C°¹JàCßõº¿Ø~ÿE»X¾ôÒöwâë2²È³puÀX	,«½Ðe3Ãº8(H2ì¼vyÄÊYF(ÁcÁ»J¯¤Ìùã Ûª¤|Q«¸T
-¡¬åJF~+CÛIòIÿà2Bä[ ®(äJö Cç{ÀûÜÚdc(ëßUp¼Êð&amp;¸¹ííû÷%þòÆNð@hpÄÍLÆÃS$,&lt;@^ü|Ðnê¸i/ô¥Ón   </code></pre>
-				
-				
-			</details></td>
-	</tr>
-	
-	
-	
-	<tr>
-		<th scope="row">Solution</th>
-		<td> 
-<p>Ensure that your web server, application server, load balancer, etc. is configured to enforce Strict-Transport-Security.</p>
- </td>
-	</tr>
-</table>
-
-											</details></li>
-									</ol>
-								</li>
-								
-							</ol>
-						</li>
-						
-						
-						
-						<li class="alerts--site-li">
-							<h4>
-								<span class="site">http://147.50.253.136</span> <span>(1)</span>
-							</h4>
-							<ol>
-								
-								<li>
-									<h5>
-										<a
-											href="#alert-type-7">Server Leaks Version Information via &quot;Server&quot; HTTP Response Header Field</a> <span>(1)</span>
-									</h5>
-									<ol>
-										<li><details>
-												<summary>
-													<span class="request-method-n-url">GET http://147.50.253.136/</span>
-												</summary>
-												
-<table class="alerts-table">
-	<tr>
-		<th scope="row">Alert tags</th>
-		<td>
-			<ul class="alert-tags-list">
-				<li>
-					<span><a href="https://owasp.org/Top10/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
-				</li>
-				<li>
-					 <span>POLICY_QA_STD = </span>
-				</li>
-				<li>
-					 <span>POLICY_PENTEST = </span>
-				</li>
-				<li>
-					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/01-Information_Gathering/02-Fingerprint_Web_Server">WSTG-v42-INFO-02</a></span> 
-				</li>
-				<li>
-					<span><a href="https://cwe.mitre.org/data/definitions/497.html">CWE-497</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
-				</li>
-			</ul>
-		</td>
-	</tr>
-	<tr>
-		<th scope="row">Alert description</th>
-		<td> 
-<p>The web/application server is leaking version information via the &quot;Server&quot; HTTP response header. Access to such information may facilitate attackers identifying other vulnerabilities your web/application server is subject to.</p>
- </td>
-	</tr>
-	
-	<tr>
-		<th scope="row">Request</th>
-		<td><details open="open">
-				<summary>Request line and header section (342 bytes)</summary>
-				
-				<pre><code>GET http://147.50.253.136/ HTTP/1.1
-host: 147.50.253.136
-User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:149.0) Gecko/20100101 Firefox/149.0
-Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
-Accept-Language: th,en-US;q=0.9,en;q=0.8
-Connection: keep-alive
-Upgrade-Insecure-Requests: 1
-Priority: u=0, i
-
-</code></pre>
-				
-				
-			</details> <details class="request-body" open="open">
-				<summary>Request body (0 bytes)</summary>
-				
-				<pre><code></code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Response</th>
-		<td><details open="open">
-				<summary>Status line and header section (310 bytes)</summary>
-				
-				<pre><code>HTTP/1.1 200 OK
-Server: nginx/1.29.5
-Date: Fri, 17 Apr 2026 03:18:58 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 893
-Connection: keep-alive
-Content-Disposition: inline; filename=&quot;index.html&quot;
-Accept-Ranges: bytes
-ETag: &quot;b057c4e31d722732350f1eac21bc416fe0702881&quot;
-Vary: Accept-Encoding
-
-</code></pre>
-				
-				
-			</details> <details class="response-body" open="open">
-				<summary>Response body (893 bytes)</summary>
-				
-				<pre><code>&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;/&gt;&lt;link rel=&quot;icon&quot; href=&quot;/favicon.ico&quot;/&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;/&gt;&lt;meta name=&quot;theme-color&quot; content=&quot;#000000&quot;/&gt;&lt;meta name=&quot;description&quot; content=&quot;Web site created using create-react-app&quot;/&gt;&lt;link rel=&quot;apple-touch-icon&quot; href=&quot;/logo192.png&quot;/&gt;&lt;link rel=&quot;manifest&quot; href=&quot;/manifest.json&quot;/&gt;&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;&lt;title&gt;Mectel Electric&lt;/title&gt;&lt;script defer=&quot;defer&quot; src=&quot;/static/js/main.e761b9e7.js&quot;&gt;&lt;/script&gt;&lt;link href=&quot;/static/css/main.ce5324d4.css&quot; rel=&quot;stylesheet&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;noscript&gt;You need to enable JavaScript to run this app.&lt;/noscript&gt;&lt;div id=&quot;root&quot;&gt;&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;</code></pre>
-				
-				
-			</details></td>
-	</tr>
-	
-	
-	<tr>
-		<th scope="row">Evidence</th>
-		<td><pre><code>nginx/1.29.5</code></pre></td>
-	</tr>
-	<tr>
-		<th scope="row">Solution</th>
-		<td> 
-<p>Ensure that your web server, application server, load balancer, etc. is configured to suppress the &quot;Server&quot; header or provide generic details.</p>
- </td>
-	</tr>
-</table>
-
-											</details></li>
-									</ol>
-								</li>
-								
-							</ol>
-						</li>
-						
-					</ol>
-				</li>
-				
-				<li id="alerts--risk-1-confidence-2">
-					<h3>
-						<span>Risk</span>=<span
-							class="risk-level">Low</span>, <span>Confidence</span>=<span
-							class="confidence-level">Medium</span> <span>(1)</span>
-					</h3>
-					<ol>
-						
-						
-						
-						
-						
-						
-						
-						<li class="alerts--site-li">
-							<h4>
-								<span class="site">http://147.50.253.136</span> <span>(1)</span>
-							</h4>
-							<ol>
-								
-								<li>
-									<h5>
-										<a
-											href="#alert-type-9">X-Content-Type-Options Header Missing</a> <span>(1)</span>
-									</h5>
-									<ol>
-										<li><details>
-												<summary>
-													<span class="request-method-n-url">GET http://147.50.253.136/</span>
-												</summary>
-												
-<table class="alerts-table">
-	<tr>
-		<th scope="row">Alert tags</th>
-		<td>
-			<ul class="alert-tags-list">
-				<li>
-					<span><a href="https://owasp.org/Top10/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
-				</li>
-				<li>
-					 <span>POLICY_QA_STD = </span>
-				</li>
-				<li>
-					 <span>POLICY_PENTEST = </span>
-				</li>
-				<li>
-					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
-				</li>
-				<li>
-					<span><a href="https://cwe.mitre.org/data/definitions/693.html">CWE-693</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
-				</li>
-			</ul>
-		</td>
-	</tr>
-	<tr>
-		<th scope="row">Alert description</th>
-		<td> 
-<p>The Anti-MIME-Sniffing header X-Content-Type-Options was not set to &#39;nosniff&#39;. This allows older versions of Internet Explorer and Chrome to perform MIME-sniffing on the response body, potentially causing the response body to be interpreted and displayed as a content type other than the declared content type. Current (early 2014) and legacy versions of Firefox will use the declared content type (if one is set), rather than performing MIME-sniffing.</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Other info</th>
-		<td> 
-<p>This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.</p>
-
-<p>At &quot;High&quot; threshold this scan rule will not alert on client or server error responses.</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Request</th>
-		<td><details open="open">
-				<summary>Request line and header section (342 bytes)</summary>
-				
-				<pre><code>GET http://147.50.253.136/ HTTP/1.1
-host: 147.50.253.136
-User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:149.0) Gecko/20100101 Firefox/149.0
-Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
-Accept-Language: th,en-US;q=0.9,en;q=0.8
-Connection: keep-alive
-Upgrade-Insecure-Requests: 1
-Priority: u=0, i
-
-</code></pre>
-				
-				
-			</details> <details class="request-body" open="open">
-				<summary>Request body (0 bytes)</summary>
-				
-				<pre><code></code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Response</th>
-		<td><details open="open">
-				<summary>Status line and header section (310 bytes)</summary>
-				
-				<pre><code>HTTP/1.1 200 OK
-Server: nginx/1.29.5
-Date: Fri, 17 Apr 2026 03:18:58 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 893
-Connection: keep-alive
-Content-Disposition: inline; filename=&quot;index.html&quot;
-Accept-Ranges: bytes
-ETag: &quot;b057c4e31d722732350f1eac21bc416fe0702881&quot;
-Vary: Accept-Encoding
-
-</code></pre>
-				
-				
-			</details> <details class="response-body" open="open">
-				<summary>Response body (893 bytes)</summary>
-				
-				<pre><code>&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;/&gt;&lt;link rel=&quot;icon&quot; href=&quot;/favicon.ico&quot;/&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;/&gt;&lt;meta name=&quot;theme-color&quot; content=&quot;#000000&quot;/&gt;&lt;meta name=&quot;description&quot; content=&quot;Web site created using create-react-app&quot;/&gt;&lt;link rel=&quot;apple-touch-icon&quot; href=&quot;/logo192.png&quot;/&gt;&lt;link rel=&quot;manifest&quot; href=&quot;/manifest.json&quot;/&gt;&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;&lt;title&gt;Mectel Electric&lt;/title&gt;&lt;script defer=&quot;defer&quot; src=&quot;/static/js/main.e761b9e7.js&quot;&gt;&lt;/script&gt;&lt;link href=&quot;/static/css/main.ce5324d4.css&quot; rel=&quot;stylesheet&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;noscript&gt;You need to enable JavaScript to run this app.&lt;/noscript&gt;&lt;div id=&quot;root&quot;&gt;&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;</code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Parameter</th>
-		<td><pre><code>x-content-type-options</code></pre></td>
-	</tr>
-	
-	
-	<tr>
-		<th scope="row">Solution</th>
-		<td> 
-<p>Ensure that the application/web server sets the Content-Type header appropriately, and that it sets the X-Content-Type-Options header to &#39;nosniff&#39; for all web pages.</p>
-
-<p>If possible, ensure that the end user uses a standards-compliant and modern web browser that does not perform MIME-sniffing at all, or that can be directed by the web application/web server to not perform MIME-sniffing.</p>
- </td>
-	</tr>
-</table>
-
-											</details></li>
-									</ol>
-								</li>
-								
-							</ol>
-						</li>
-						
-					</ol>
-				</li>
-				
-				
-				  
-				 
-				
-				
-				<li id="alerts--risk-0-confidence-3">
-					<h3>
-						<span>Risk</span>=<span
-							class="risk-level">Informational</span>, <span>Confidence</span>=<span
-							class="confidence-level">High</span> <span>(2)</span>
-					</h3>
-					<ol>
-						
-						
-						
-						
-						
-						
-						
-						<li class="alerts--site-li">
-							<h4>
-								<span class="site">http://147.50.253.136</span> <span>(2)</span>
-							</h4>
-							<ol>
-								
-								<li>
-									<h5>
-										<a
-											href="#alert-type-10">Authentication Request Identified</a> <span>(1)</span>
-									</h5>
-									<ol>
-										<li><details>
-												<summary>
-													<span class="request-method-n-url">POST http://147.50.253.136/api/public/login-admin</span>
-												</summary>
-												
-<table class="alerts-table">
-	<tr>
-		<th scope="row">Alert tags</th>
-		<td>
-			<ul class="alert-tags-list">
-				
-			</ul>
-		</td>
-	</tr>
-	<tr>
-		<th scope="row">Alert description</th>
-		<td> 
-<p>The given request has been identified as an authentication request. The &#39;Other Info&#39; field contains a set of key=value lines which identify any relevant fields. If the request is in a context which has an Authentication Method set to &quot;Auto-Detect&quot; then this rule will change the authentication to match the request identified.</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Other info</th>
-		<td> 
-<p>userParam=username</p>
-
-<p>userValue=admin</p>
-
-<p>passwordParam=password</p>
-
-<p>referer=http://147.50.253.136/</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Request</th>
-		<td><details open="open">
-				<summary>Request line and header section (388 bytes)</summary>
-				
-				<pre><code>POST http://147.50.253.136/api/public/login-admin HTTP/1.1
-host: 147.50.253.136
-User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:149.0) Gecko/20100101 Firefox/149.0
-Accept: */*
-Accept-Language: th,en-US;q=0.9,en;q=0.8
-Referer: http://147.50.253.136/
-Content-Type: application/json
-Content-Length: 57
-Origin: http://147.50.253.136
-Connection: keep-alive
-Priority: u=0
-
-</code></pre>
-				
-				
-			</details> <details class="request-body" open="open">
-				<summary>Request body (57 bytes)</summary>
-				
-				<pre><code>{&quot;username&quot;:&quot;admin&quot;,&quot;password&quot;:&quot;adminทำแะำส&quot;}</code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Response</th>
-		<td><details open="open">
-				<summary>Status line and header section (382 bytes)</summary>
-				
-				<pre><code>HTTP/1.1 401 Unauthorized
-Server: nginx/1.29.5
-Date: Fri, 17 Apr 2026 03:20:02 GMT
-Content-Type: application/json; charset=utf-8
-Content-Length: 108
-Connection: keep-alive
-Access-Control-Allow-Origin: *
-Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
-Access-Control-Allow-Headers: Origin, Content-Type, Authorization
-Access-Control-Allow-Credentials: true
-
-</code></pre>
-				
-				
-			</details> <details class="response-body" open="open">
-				<summary>Response body (108 bytes)</summary>
-				
-				<pre><code>{&quot;error&quot;:&quot;ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง&quot;}</code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Parameter</th>
-		<td><pre><code>username</code></pre></td>
-	</tr>
-	
-	<tr>
-		<th scope="row">Evidence</th>
-		<td><pre><code>password</code></pre></td>
-	</tr>
-	<tr>
-		<th scope="row">Solution</th>
-		<td> 
-<p>This is an informational alert rather than a vulnerability and so there is nothing to fix.</p>
- </td>
-	</tr>
-</table>
-
-											</details></li>
-									</ol>
-								</li>
-								
-								<li>
-									<h5>
-										<a
-											href="#alert-type-11">Information Disclosure - Information in Browser localStorage</a> <span>(1)</span>
-									</h5>
-									<ol>
-										<li><details>
-												<summary>
-													<span class="request-method-n-url">GET http://147.50.253.136/#/admin/dashboard</span>
-												</summary>
-												
-<table class="alerts-table">
-	<tr>
-		<th scope="row">Alert tags</th>
-		<td>
-			<ul class="alert-tags-list">
-				<li>
-					<span><a href="https://cwe.mitre.org/data/definitions/359.html">CWE-359</a></span> 
-				</li>
-			</ul>
-		</td>
-	</tr>
-	<tr>
-		<th scope="row">Alert description</th>
-		<td> 
-<p>Information was stored in browser localStorage.</p>
-
-<p>This is not unusual or necessarily unsafe - this informational alert has been raised to help you get a better understanding of what this app is doing. For more details see the Client tabs - this information was set directly in the browser and will therefore not necessarily appear in this form in any HTTP(S) messages.</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Other info</th>
-		<td> 
-<p>The following data (key=value) was set: user_role=admin</p>
-
-<p>Note that this alert will only be raised once for each URL + key.</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Request</th>
-		<td><details open="open">
-				<summary>Request line and header section (342 bytes)</summary>
-				
-				<pre><code>GET http://147.50.253.136/ HTTP/1.1
-host: 147.50.253.136
-User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:149.0) Gecko/20100101 Firefox/149.0
-Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
-Accept-Language: th,en-US;q=0.9,en;q=0.8
-Connection: keep-alive
-Upgrade-Insecure-Requests: 1
-Priority: u=0, i
-
-</code></pre>
-				
-				
-			</details> <details class="request-body" open="open">
-				<summary>Request body (0 bytes)</summary>
-				
-				<pre><code></code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Response</th>
-		<td><details open="open">
-				<summary>Status line and header section (310 bytes)</summary>
-				
-				<pre><code>HTTP/1.1 200 OK
-Server: nginx/1.29.5
-Date: Fri, 17 Apr 2026 03:18:58 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 893
-Connection: keep-alive
-Content-Disposition: inline; filename=&quot;index.html&quot;
-Accept-Ranges: bytes
-ETag: &quot;b057c4e31d722732350f1eac21bc416fe0702881&quot;
-Vary: Accept-Encoding
-
-</code></pre>
-				
-				
-			</details> <details class="response-body" open="open">
-				<summary>Response body (893 bytes)</summary>
-				
-				<pre><code>&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;/&gt;&lt;link rel=&quot;icon&quot; href=&quot;/favicon.ico&quot;/&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;/&gt;&lt;meta name=&quot;theme-color&quot; content=&quot;#000000&quot;/&gt;&lt;meta name=&quot;description&quot; content=&quot;Web site created using create-react-app&quot;/&gt;&lt;link rel=&quot;apple-touch-icon&quot; href=&quot;/logo192.png&quot;/&gt;&lt;link rel=&quot;manifest&quot; href=&quot;/manifest.json&quot;/&gt;&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;&lt;title&gt;Mectel Electric&lt;/title&gt;&lt;script defer=&quot;defer&quot; src=&quot;/static/js/main.e761b9e7.js&quot;&gt;&lt;/script&gt;&lt;link href=&quot;/static/css/main.ce5324d4.css&quot; rel=&quot;stylesheet&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;noscript&gt;You need to enable JavaScript to run this app.&lt;/noscript&gt;&lt;div id=&quot;root&quot;&gt;&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;</code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Parameter</th>
-		<td><pre><code>user_role</code></pre></td>
-	</tr>
-	
-	
-	<tr>
-		<th scope="row">Solution</th>
-		<td> 
-<p>This is an informational alert and no action is necessary. </p>
- </td>
-	</tr>
-</table>
-
-											</details></li>
-									</ol>
-								</li>
-								
-							</ol>
-						</li>
-						
-					</ol>
-				</li>
-				
-				<li id="alerts--risk-0-confidence-2">
-					<h3>
-						<span>Risk</span>=<span
-							class="risk-level">Informational</span>, <span>Confidence</span>=<span
-							class="confidence-level">Medium</span> <span>(4)</span>
-					</h3>
-					<ol>
-						
-						
-						
-						<li class="alerts--site-li">
-							<h4>
-								<span class="site">https://fonts.gstatic.com</span> <span>(1)</span>
-							</h4>
-							<ol>
-								
-								<li>
-									<h5>
-										<a
-											href="#alert-type-13">Retrieved from Cache</a> <span>(1)</span>
-									</h5>
-									<ol>
-										<li><details>
-												<summary>
-													<span class="request-method-n-url">GET https://fonts.gstatic.com/s/notosansthai/v29/iJWQBXeUZi_OHPqn4wq6hQ2_hbJ1xyN9wd43SofNWcdfKI2hX2g.woff2</span>
-												</summary>
-												
-<table class="alerts-table">
-	<tr>
-		<th scope="row">Alert tags</th>
-		<td>
-			<ul class="alert-tags-list">
-				<li>
-					<span><a href="https://owasp.org/Top10/2025/A07_2025-Authentication_Failures/">OWASP_2025_A07</a></span> 
-				</li>
-				<li>
-					<span><a href="https://cwe.mitre.org/data/definitions/525.html">CWE-525</a></span> 
-				</li>
-				<li>
-					 <span>POLICY_PENTEST = </span>
-				</li>
-				<li>
-					<span><a href="https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/">OWASP_2021_A07</a></span> 
-				</li>
-				<li>
-					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/04-Authentication_Testing/06-Testing_for_Browser_Cache_Weaknesses">WSTG-v42-ATHN-06</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html">OWASP_2017_A02</a></span> 
-				</li>
-			</ul>
-		</td>
-	</tr>
-	<tr>
-		<th scope="row">Alert description</th>
-		<td> 
-<p>The content was retrieved from a shared cache. If the response data is sensitive, personal or user-specific, this may result in sensitive information being leaked. In some cases, this may even result in a user gaining complete control of the session of another user, depending on the configuration of the caching components in use in their environment. This is primarily an issue where caching servers such as &quot;proxy&quot; caches are configured on the local network. This configuration is typically found in corporate or educational environments, for instance.</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Other info</th>
-		<td> 
-<p>The presence of the &#39;Age&#39; header indicates that a HTTP/1.1 compliant caching server is in use.</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Request</th>
-		<td><details open="open">
-				<summary>Request line and header section (523 bytes)</summary>
-				
-				<pre><code>GET https://fonts.gstatic.com/s/notosansthai/v29/iJWQBXeUZi_OHPqn4wq6hQ2_hbJ1xyN9wd43SofNWcdfKI2hX2g.woff2 HTTP/1.1
-host: fonts.gstatic.com
-User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:149.0) Gecko/20100101 Firefox/149.0
-Accept: application/font-woff2;q=1.0,application/font-woff;q=0.9,*/*;q=0.8
-Accept-Language: th,en-US;q=0.9,en;q=0.8
-Origin: http://147.50.253.136
-Connection: keep-alive
-Referer: https://fonts.googleapis.com/
-Sec-Fetch-Dest: font
-Sec-Fetch-Mode: cors
-Sec-Fetch-Site: cross-site
-
-</code></pre>
-				
-				
-			</details> <details class="request-body" open="open">
-				<summary>Request body (0 bytes)</summary>
-				
-				<pre><code></code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Response</th>
-		<td><details open="open">
-				<summary>Status line and header section (817 bytes)</summary>
-				
-				<pre><code>HTTP/1.1 200 OK
-Accept-Ranges: bytes
-Access-Control-Allow-Origin: *
-Content-Security-Policy-Report-Only: require-trusted-types-for &#39;script&#39;; report-uri https://csp.withgoogle.com/csp/apps-themes
-Cross-Origin-Resource-Policy: cross-origin
-Cross-Origin-Opener-Policy: same-origin; report-to=&quot;apps-themes&quot;
-Report-To: {&quot;group&quot;:&quot;apps-themes&quot;,&quot;max_age&quot;:2592000,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://csp.withgoogle.com/csp/report-to/apps-themes&quot;}]}
-Timing-Allow-Origin: *
-Content-Length: 26924
-X-Content-Type-Options: nosniff
-Server: sffe
-X-XSS-Protection: 0
-Date: Fri, 10 Apr 2026 12:51:48 GMT
-Expires: Sat, 10 Apr 2027 12:51:48 GMT
-Cache-Control: public, max-age=31536000
-Age: 570430
-Last-Modified: Thu, 04 Sep 2025 17:21:38 GMT
-Content-Type: font/woff2
-Alt-Svc: h3=&quot;:443&quot;; ma=2592000,h3-29=&quot;:443&quot;; ma=2592000
-
-</code></pre>
-				
-				
-			</details> <details class="response-body">
-				<summary>Response body (26924 bytes)</summary>
-				
-				<pre><code>wOF2     i,     Ïl  h¹                       I *(?HVAR(`?STAT4&#39;. :/l
-ælÏ_ 0äl6$  X~Á5²9.6ÓU]a|~þãÛ©
-2fEí ¬ÿÿ	ÉÜ im§úÃÊtRèB»Çì6&lt;sõòÐ0ª&quot;
-¬¼s8æ±-¶U{Ñeq	¢2¥é÷$[÷Æ4çÄ4/#ràÇËßòâv³Ãì²É¦°áÏ4æ&amp;ó¨`j©KE\8q¢â¾jbøÅØÊüWqÔÛ0Ýxä*0v=Duª^øÿÿýþ7×Úçì&#39;ßqíb¢x(Öo&amp;k¦&quot;DÑ!è9C¼nþ½5Y$!{1&amp;$$ÂÜ¢&quot;*ZAÔºªíþÖ®eç¶cÙ1í£ý-ð¿?¾3sÿÿ0!J¡QYIH·ug$ò:ÃolÍÙÄgòTo¹ÜÞáÚÆ*hö
-ò¿:+éËÇ!1Äg(8H~[wúÞI¹{WnLÝuÜóºÅºÐìg&gt;8¤³ÈYÊÂÐHpáþÃT¥éÞëTEº}RÑ.Þ±·Í¾$ßÕ®h¯¼¢eÙkJ/¿é:`DôÉ¼Ã²ÉÎªªTe[vÂñaÉò||úG1Ìõ@I¡ÿü½»³uKK&lt;æ&quot;úGïkiM­-_*yüYrÔÐ n³_Ë&lt;÷«¦=¢OúÀ1:¶*çÓYï íå»!¶)À¢ú²¤MSä¥è«Ït{·À¶eKi @cCðüPþÚxCKqDÔöÿªþö&gt;Éò@;&#39;J{H}\ììÎô¿*õì[&#39; Ñ5Î í;¸=@Ì9¡STìOútiIw©rz¹¤!m3T~)uWz]lÿ2µN6«¿Ú¶²Øî&gt;üÿÿÜ§Í=;Ýá;S 0¶VxÉ¼rÊ°|u9­­#£ØSøçÿTÎXxABy&#39;4³kÿ«XM{
-¿æzíî]óIQIË
-ÿJW¨äåÒÍÛ|¦¤tÇð­®UÕuõ­u}ÿÏ÷xïí~	gðªø&gt;B[p&quot;³Ô6Ñ	À§Md¸Ãí÷&quot;úþH5Îv»IyW«T¨à±ÎùN«¦{,cÄë´ÉMØù}ÿ¿fU·y.1Ä&quot;¸3_?ó©Å³ÿ»gkôOSC·A 
-ß¼7æcB!T Ð°Aª¯õ &lt;&quot;	ÛJB5+Ozø
-A¡$LÖk(4jG²Ko²ß`aÈr$WZ7Q¸Ê$7Ú²©x7#våHÀ0d,@ùiJ±=©ÊZ1ËLs
-LóDóA°$¤új´=Ó×ËÊ0^&quot;Å¿4Àý è7 ,º  ¾õëÂûÓêìÇ~ö9×9,³Ôó¥£ãÿ_~Ìùgþ.ºæûyC¿Öò=ÏüØý.û#SùcöGùGeäGµå&#39;õ&#39;õIâWÿ7²þ7å7ù7yð7möw±ûX÷Gòëgçî?üÃ¼	Ýi¼á/Sá/ïÀßòè?|Ë?ÐÿÑg:räçÏ®#Ôg×Oÿ&lt;7OÍ³õóä¼&amp;5¯KÏróÆü¼¥&lt;ïì.`IB×Ø» õ,ÈòÐ&quot;´ -hG«õGyæ£«½^½öúºüõõÅë[æoÚÜy|¼øÉöìÝÃ?}ò_ÿ¤&lt;/ogçlíCóOþðQû³pu9fltùÉç£«l_Wi÷xõ±OÜ¿¤½ùwfã½?þöæ·ÿóA: ¹TÜ=M&quot;ËlëÄFo.8W®¥  hð
-B&gt;:®cJ`åJ¥Ææ9¦è
-mîp¬gTÇHã®®ëk¿ÄKBïþë?ïþ¾ûkúÞoé¤{È®ùþoÃgÓ{ßûÏ&gt;£å&lt;Ýýúå÷GÈc1?}P0@·9,ìXMX3LÞ
-½üêÂ±cÝX+ßÙ·|ÏxRñ]s{ÎOZ[Ò¾¨/)Çáí4Ä¶åÞ?³C ú}cå¶íB|häÌÃ*!¡´mû÷A÷EHÄ&gt;ÈÐ±*ç#Fcózø± ïõ^×íÓÆÔ®ÚXðI_ýððEàü	_º]ÀKØgõzù êf/
-&lt;ÈÌq@V·ÿ@&amp;?ÅF÷?æJ³k¿! @¹ú[ Iíêg§ó(úµjÖerñm¿?w7£
-Uüþ¼Bú~¼¥ZÛÆKé»Ý[á ÍÈ
-Ótú_CØè4Ð¦»Ý1ÿh~ê®¾¦¬OFÝ] Ö3]¸÷²s1²ð(3Ö}¶¢@#Mu**¯f§÷P ÌþûjïìIû6aWírûb¢}í¯öÄÖ¶%Û_Å=Ìü:=ó¯pßoô¹ÍS6Ûû#h½jEèI!êV6¹²kg»0³g±µ×7wjæçEÞC\WvÜî±A=;Ö£4±ÀÌ±û6§=¾yóÝÃÓÏaÁq;x°I@§y	@?å:ç±:ëÁúÃÝu~¿·Ï»É½gb!cp¹x_ÛýøJÁ £ÊªU&#39;¯2uÜ«nY¶°~6Ûv¬«P`h0 `áA¡F*X`°Áá&amp; ÏÄ,?aÐboXBªÖ5uÑB/xCàWQF-´ÈÄeºº9?BB&#39;Vù&quot; SûÓaÝlCw36ö}»ù-Ü:ÅQß×yBcuÐÂLÕïä³q¸:î:[Hþ Ì;gu²Õr?f@õÉ
-XÎ)}¬&amp;®á&amp;µ[ëqò!ÃD%ç &gt;Ö¨tM)òÏæ1à~l}åëùDÞ{s}ggæ2êä$uµP¿¯Ôêº¯î¨ëëpm®©¨êÊ©xäeäBù¾|P^*Ê¾²PáÒ\Rk¬¸þHi¡$â,âÏø2&gt;×ã¹¸?n­±&amp;ú£5ê#9ÄAõø÷~ÓOùn_çYf·ºÞ!-6Õ0tL?æúH¯èÝ­ëR­ÙÄ£.CãêV«JÉ(¡(\F|À|¦6kOY¸Àx,uì¸M{r8ªÚqYÖÐîêRlV&lt;BÖ²FjÐæ%V¢¾¨Yîööoe+(ÿÂ¿ õW?î&#39;ÓæZTR[$E-M«wEóKÉp&lt;%é­j_ 78n+*¸JèÝñ6 ôsS¥ÛL öÌfÉqn*Ç-µS7³_¬øé¾)ì9âu	&quot;ö±¾kOÉ%fyHl#Ìô¾÷vñÿÀàæç¸³ ±E· ¨÷4ÂRr}T&gt;ÔÐN!f÷%
-W!g£|±K§a_  +Y2TMýË±]UÍ+O@§e¯ð$Ì°ì}YI«?@¸Õ+V°÷ÚçÖôj·þ.°ã`g4¤o Xìs~7¹1W`ñ*¾ãxüÒ60|×zÌÕmÝªC@H%o`hKpBdÍÜÄç¯Vê}D¿=Ü¬u±ü¼.ÃÜû Oe¢çSU×#±úÝéHÜîFô5¢£&gt;zÃâ&quot;&gt;ý¯zÂî´½¶µ½°~Ëµ®mD¾3sþËqÌ þ° §-°ãsVÙ?Å³&gt;ãvQOY£M÷YÜ¾xö;ÝÛXNg~&lt;Å:z7?`ë)gl}£@¯ÕeÏ# 37rÍ&amp;°nM©aí%Ðäüâú§¥ò-¹gèÆýydW£JnÈ´n&gt;°Ò²ñÏãû3D=OôyKbv¿ÕòwlNÅYä&gt;õeÀ;î5=è² dS}Â·¢`á8È ¿÷cñ+|1§²Y
-òlñ þóEd]ã%±ò
-%ôÙ0@M! a&lt;¯%y%£NõÊZôÛ(ãðD)+%Ër&amp;]¸í Óç¸=F}»0#)5-3¤Mµj7hU60à	IÔÖ%V¢qmþ|£ÆMCÃ#&gt;_À&gt;ëõ³`BèÔ
-T@¤ùÃ¦9D&lt;.ê4C¬Õ²¨¥ ;2°¦2íQ¡qENEÏd`%×ÓÑê+PAìåD,[2q ,5¾E²´+´8ºÍÎ[«ÊÊYú¤U5ÍåÒ¬GÎ:ºVÂlÕtJâR¸V&lt;Y)LÃåB$ÈnØS1¶§sQõh9ÕÂðÒËKæDzo¼Â×:-ÃÙÕo¬º#S¦3¾£Þµ&gt;â.Zåbm?ClÅ&gt;uÕä÷WÑ$ýjú´óØôcÑô3µõì*|&quot;M¨ËãkpÌ\zò½«ÂëLW®Â(é+ºX¨PP¦S ðqswÞA¤?ý1ü¡ùµ?¹wó·÷Ü?®ÿû[¿	ÞÿÝ&lt;}ôð?Ëÿ[tÞ2~öÜo	O¨êÕUý×&gt;8^þØ	ÿøÄð§þ¼w7äïÝ³þ¹Î´ó[ÑùÃÁù×~ó qtñd~ñ»gùÙ)-/ï÷/MN?½üÈñYõÉ9}u;^ßU«»ùÕ½âú@»&gt;D×çSÙà÷û?qçÒÙråºî~z0øôpüõHûöhòýñ2&#39;À7 8&lt;å J°H¦Ï-þ)±ï~½~Éö|ÑM ®ÑfÌQû($#g ÷-BËÅMðFçØù &amp;k&gt;Æôæqðñ&lt;`²aìû]°|øQ&gt;( ís s&amp;já %DoÐáÂA/ /6.9¢ÏÒöYâWú,vSÑ&quot;¥ÑÏàØÌî³@ÚÆùÂró¶ 8Óæù?´°âpÍÙ3[ÖºÂJy§kö÷ØX.+T@«&quot;dÈ«×¡ä9Bwæ+þ&amp;ö§7Í»æ[¶Èd÷{0BdÿÂ]gEëæÿ/¹;ÝØ?Æ÷ËÀ»+¤~j¿özUXØÐ°ïÀgÞ¸ÑaÑåFñB¨Fe3%.A@hn]zÑðøÐ¤idäö°µ?HR^VIZ\V5{Cù³:mTißj+Puê@âÀmöèp°ÍUÅãôsÑ[-qÉbZ UèBz.¢ßÈb­yÍ%ÕÎÓÒXLorÀjx¨, á{@Þ·ÔgèòsªªaçHÐµc0`df8ðÙ{Ø©%BêBNé1{ÊFÀ&gt;¸Á®W¡(§ø×?Ìj&amp;dÛíÖÎf¹Äý5ù$AnÐN!ß4jÌ|À
-µë­jC!ÃÈ$¼=l¥¢Eýà&amp;áF1Õ¸+ý(&amp;fêFH%h½3ÖÔÕ&gt;ÉößÏ«&lt;M¹m¶I¦¥k¢V£Ð¥.ø8Ýz¯ö¶NüöuLßÇZß3BjÁ&amp;yS^H§[1EÀñ®YL*úFYEán¶sØÏ=p§½ÅCÆ5Wg??§ÞÝ¼fëÀ;Àª}R!Ï(&quot;P~&lt;[Ã8¸SLéVlFí¤ \èåÖæ6ü`ÐýúÂDµ¼Ó×f:?DshÕo¨B ¦«äâW}n®¾«8hÂç-MzÂpÌ&gt;fó[ìÖs½y|f¨U³iÎ  àÍ KËÆxRõõê%Äy©&gt;÷ýºöQÐcj¶I%y·0øÛ¼*nIãÚ§F^&amp;ÏMôë£SYÐ]RH4h.§µ-eÕQ¯ÇeUà4yÙ*ãZïÌk?fg!}á¶1¦¯¤¶éâJµ8kß_Ó+¹6Z:¸Ó\ÓÐ¸+ctÀjj\Ìmeï4Â?
-ÇÀTpÎèê¨^,ìâè FåÕ­ØZâV´0^y@27[kÒØU]V{\÷°µÂ¥§jÚäòíBi&lt;ðu9è±ÍOºÒCg|±UÝê¹×¥k ¡QÑ)¶*jtõ`Å$È }¼	(s#È®¨OÓdÕóYÂU2ZIYGInjKÀ¡«a%{È¨wa@$ÝU&#39;/´ã¬á¦Oâ(UÄ»VÞÁAútKOPÌOÈÁlÞR ­&#39;º&gt;wq&#39;ÛP£
-í}¶ðâièB5NàA#tÖèä IzX¢K\=]sæºZÁEkqUïøTFÍ@=@«×µÌºlÕeõ«w|8|½ {Ì¥®?!nsç[$	ÿNfÏÉaº1Ñ§êGâ)ÚlYêBhCQÏ0»à«wcF&quot;Z½WÒ{ÚhõÞåèwÒ*nÙQre÷6éBnE8[*TzkàJåv¡H Åjis}lÀ»ò&lt;@ _±åL-©2X×RÒ	¹v¤?ó½÷7-ÒtUZ	õ«¨-Ö§òWTµ$ç3Þt+Î{q¡dyH)5O´&lt;E·]³L¤ø1êöÁäi;&lt;y¿µhÅ×tDDÕM¼èãÅ&lt;^2Y\
-¨6ÇñY[!Äw¤FMsë¨}ÃPµðHgÕ-¸Æ#­JEÄ&gt;¨ÿjh®nÃ%ñ¬ ±¾ýÅ[ÀL=îÎ*5óGÓ¼¢Â&#39;ööaË|ÊéVæ*cÍ½x9 ©b¬!f(@t)ãÄR;kûd*e)LÁç^¬47øÈg¦õ-öÛúZJHÝOr¦1¬~-H4`&amp;É\Þ
-»XºÀÿuÄHyê ¢l!CÔ½_iõí*­Ñ+*%J2¨×|¤UNxm¤Ø·ïÍì yÃ±Û+ø ­ã^«$S -véÕéÐo
-å¢[ùYªuèHÅäöÛ@áR&#39;0¯Ú¾ý+¬Z¤*õ¨ö.Iîi_u£ûcÌ¯ÃáàÜîÍw(hhD?èfXÃ¥DðÜâÈ«uÕ?)´ji@¤fú±k£Æô$6eÞÔ­¨+XoVÀQä_IW²r$0hDO)2ÒêXÆåi&quot;åæì	FªmtÛ&#39;WôÞ¶[|#&#39;Þ¿U*HßZ¡(´Cphu¿ôEcCëÔ*Ä&#39;	¡¥[t|rºÜFµDJ KÅ­ß&#39;:ã
-Àº+*îÅrtUÇ
-ú`Ô¤¤.`íPë]0ZÇð&quot;µønEWXø#~µÅw©ûÚ©^î?&#39;@ï§¾bÝ8bo`¦Ä®´ðI·ÖõLz¶ý]Óxæ4Çí&amp;Eht¦eW®
-²ÀÒøtJéè°fïM·MÑgGø±&#39;«§ÕeË%1K÷¯|ÒeNÜäñq8Ö~G^&quot;W?·È;å¼ctkW7åëDi¾whÃ7Â$©Õ
-ùu¨$`|Ovüó^æMø±ùâ6£ú`ËFôDå#5ÁæWo0Ð¸lNdK`ìÝ0ýC4»dµÎLKWËµÔïÊÿMßðo]}Z5[{­ º&gt;CDË¿½¨Ð×ºRùb,QCoP£Ó*»{o¶,»cÏÝñû¹Ýý/µô®-Ë@­dæ÷W%JNò%äÖ hÌì²çzÕ±=éú@Àd»Jë³krwMIuíPÓµf¯hqkúFzÛËa0	ÃåöÞþpýÙ±»N÷ÒçyåTJØPù%ÖºÂç]UÎÑacs£~ý` 	PqýÍ-^óg[#H!&gt;ð¿:I½ïáËö ±m2·þs*Ïì3í1åH&#39;JÅè¯*[ÙÉÏÏmzC».ÛQX£^®Ív6ÍÙ÷»âÙ¦dsHskÍU
-¯÷³¼CVã@6Dæf3xÇWuùâàqHcwiB©·&gt;rI8¤04xV×ö´²¶F3(¥Öû$ö¿Ò:-ËZ5L¼xüS¥ôªtå&quot;ÙÈiÃÿ.än_Ü¬x÷®~±vyË
-*}{KùÞæûú¡R¿ÊèÓÆ}r_}Ø;5¦5sUxÐÿ¸¼1úWÖ?9kNI§³â±@ cÏõêeM}&gt;o £O-e³õFKÅõO#ó[ÀÎðp-5Z2&amp;ÊÞLH²¬HUÓ_KÄEem¬¶Ñ²6fj´?qg¹¼¿äò§¿óôHâæX2Ý£«Sò´%fÎmJIÝ		ÿÍ?ÿ ¹ã[°NY¨-écöÆlÎõ·Uõ%g°¦ýÌUÁÏQ¡Â)ÖEÿ&gt;|y#RbÐcJÞÒðòì|è:3­`Þ* !=ÒÍ·òåu¶9¤7Íçö¡ûQàêvIø8«µ ÒßS×áë(ïÓH:ÜHu&lt;Õ´ìHS³ª÷ÅdfçÌófPáêáÔÄÉµk«ËO¤,Ãºh:ÝPß®KgÛX?9]ÚcúÎdùÊdüÊ¢¯½½Ã«Ò`J©Úóxæ×LºxUÂÒÎáZ(¹:iðLòëo ¡R?&lt;AYZ&gt;øãØïµõüÿw&lt;X¨	øZMÁý âFW¬£ë_Ä¦èþêØJIÊÅ°-¡óKUk®½Q¼ÜZÏ}ò#Ùêº&amp;Ýþ ÿWþõ¿ðpA%®=~*\s­iKyG¶³ò÷Äca¯D¾¹_.öÅÂñ{ÊwÉlÎÃáåêª+ò§ýAKyOõA®½§¥Å¯°^ÿq7NôÀTég:F-¡°öf¥IÇs³R¿ßqÉv&gt;?Um2miÚí-|{ßÈðµÃÃ}íåöp4	GBáåÂÒÅúýög1´IHd)yÄ­}râ²=ØRÀ,ÊÖ³{âXH¦wßæ*/ïéjG£MÝ]n&lt;¨±úc.gñÑ±«É&lt;%Kü¤$ø¡æ4¯po¬Rì6ç:4·yGDÔ{V*4/¿ÏMél»ÊLî½lÚ[÷~©þÉð2HeMôjc^/û?ÛÊò`8çp{ãfÅuZÖi=¾w_YÛôÞÓÇVéï¯äLÒj,i*â¼L%ÍØ/á?º÷§ÂÁ§VÃÜc[70ÖÃ£}0gQÍ(§1÷2âÇöä]éöÿx°»ëÃ«³ßUII3ïD/ºAâæ[u&quot;¦Ëºp(TØ8²33ø·ÐhµeÔpÒå,øV6¦ßýêÒè4r9=úUú]pÝ²àýQs3g[án¶ÏeêØ1ã8×ÔË&amp;ËÛ0+Ñ©&gt;t:c2ê¶×T&gt;ó)$&lt;qHWÖ=yð(sì#;,ûD*³ùýñG©OÞó)MåK
-õsGíÊk¢ÿ[h1\p·ÂþF[ðºÊÆXÂf±$q-Xsâçà&amp;ÿ]8søæxàÏ ¤ßDã7×Þ¾gî©÷5/xrYi:óI7Ùpøf½ºªQ1;&quot;ÒÌXÒiÚo8*EÃ&amp;6ÃÍ=-_¯­¹ý£Ä_)øø¸Í«P~(æÒÜü^?P$cVÿ%ÈX¢øAÊx!?e(ZÉ?|RAxENðªß#qö	Iw²ëo	ïjSÉ`ü¹ªgâ	íçï&gt;£þjÉØ{¥ñõÚ 5HC=YÿIÏàÝI/¯ý&gt;îó^i= F­7ùYºíóI&amp;­­
-uªû ù©K¢¥ÄÏt¢ÏÅ{ÄLüÛ²ãÅ©0ÿö0êÃ0I&gt;]ºË¸¾&#39;^á®¹ã8lòSvþ¼çÇ*&lt;ÑÌYI³^Ã¤É¨¤ Ù$êþç8®à©êÙ´_{Þ¯KÑ*cTbàÇV	«ª´F¸ÉÞeóþÄÇ¯§Ï³èQ[CG¸Ö)r@¼¤­6&amp;\ ®(-{ÍâTHi÷ÿ/
-i%xøÀµæë¿&amp;²¾&gt;õYu¯©j63bÑp¹û²HØç«5LÖ|TÁÝæÛ5ÚÛÌæWµ|Ö6}+«j+¶Æ9Â&gt;Þòd½¸&#39;¤5*§¤{§g%®[&gt;0Wðîþ}WºewëVùbEÐë¢Ô%øXóõ¸ÐÛÖÔ´R§:hïô}ÍÓ§W¾ JeiYBJf[¦£Ðý*ù&quot;ß+²FtI8wQ©-ÇÊC]±L9ã-KSªªÉà	&gt;áKkM£1Ó¦&amp;	´Wuÿ[ñë£4ÃÕ{)x«z uªºéïÊh¬5^kî];89S/oLæ°­äØêdq$N®Ä&gt;UÆâ­+KÁö·D&quot;P(ØÕ-iÏàZÆ;(á¿¡dx¡ø7%¼ÙkÉ(·tK[Tï´ =·^û¼¬è&#39;c¥u7q#EöCE¥eÉäÎÝË4°ãñüÈUÈ«6¹wýQÒ~bPkíÒ±HJc/
-ÃæîMK?0©6-x¯;hø©¸°ÿ¦Ü&quot;²v8ÿ8Þô±{$LºÑTÞåÞn;CÂjJß¶&gt;m&quot;ÙbC¥þlßÒ¨R{SzGú¶&#39;vmÕëÇÆ±ï¶e¯=}óçß!cF91ÙtàmÚûÕÿ©Þ)¿TUÃÄÕÌJ+xÇu=nã^×¼f-§
-DØÌ7×(B9Wù5ú({ýUA¨¿ø&#39;É­W$qàí¸:u÷âzùÊâÊG&gt;Ç
-c`Ùko{6kåI!ö!¢ýééf=àÈa6uWpäO)AxÛ~ìïzG4Z½Lü³VM/Q*ûèôb%¥r¿í=Qè\
-®v£VÙØ(øþÒÔÊÄÊdÃZè±­oõ9øè?ZßþËÓÖñøC´ÖÚ.S°ËúÕtæ&amp;\ÀØ)+ë°¡ëq¡·ÎÓ?oeÚWY üÕûQ«nTÒMOúXüÕÕÒual2Z)ù%:Kíçq²øBß Aw
-ewÊ£½IîNëíosq)±¿}vtbd-°àê{MÚöH¹ÜÉ`8Ö\.G´í=&amp;ÆQ5ÖÎ¬iF,é/Ú$-à¨ã,7ñ³ÖD&quot;}Áþ#Ss¯Éfõg&quot; Áw[Øõë2ìÔWà+ìÉ¿Û~-«ãO ×i®ÎöwZªJ`àÅhïq]i­dÐ¿QmÓ§¨:;xãAÂ&#39;½Û¢+cÔi@:cÞLaÒÿQo0É¯c´î¯Õe.P,£?óT|R©O&quot;Mäµ|`y§Î)u3#·Ýòà@ÂåË	ÉæÒt2l1þ¹¹-rF&quot;ñ&amp;aâJÛ7aìRçRC `ÅÇ±ïË»ä¯T±o5ØÍ/ÐYtJ)§w[i×?Ï¯E©¯¢$k¢R	~#¾ê65¢Áö|=_ÁÛ èzL&lt;G_&lt;Ä²Õoïý«9iËÝXÚ·Ñ0Øl)ÇºcÀ®&quot;¹/|ôë&gt;
-ÎßÎäþYXüÓø·?QñB7Þùf8§Ô¼ÜÊOFÛÃuØ&#39;ÓXõ Áþóåõ	ö6²Ñ¢Ív©Á8ø»Å¬y[%ã)RØÜ¤lÖDÞO¹}+F³¼±¬ çsï«ýÈî-N-è×5ÖÉWÒ0µ?­Q-=g£T0G[Í:òÞ ³
-Æè(Hb[£¾òÐ¹ÖÈ¾Ñ?ª\Òþ^Õ²êê&quot;Ò³¥K¿bÈüLßð+~D
-4&lt; â-É\C·tmÜf`nEî·I±Hüîò]jïaÃÌb(­#Qz×vºý¬ùûFàÀ5­°Zúãc¥!7ÐBA3¡ç_¬³mø+tÊ¢¸ú\5ÑsåÝ)Y»Ìg8ÏÝºÿå­gYo½qÿ¦¸¾È
-nxxççþüB&lt;ª_zÓò&amp; Ï].Õîþ¯ûò9ÛW?Ù9Aíûi?x÷~üRoñÿoÌ½]y_só$øÆß&amp;ÎÛMÔ&#39;JîW&#39;2¿ydâa{âM\6ù%8S$*¶T[Çe©úÑ¾âp0HÚþ$B4/Õll[ó?°ØÖ´,~R@o½ùP|5IððåÛ]&#39;B3»)¯ìé¡h0	6ß©R§-úû·¿FZ_~C.ù/®p³lßTDîÓÔkÉ(¤yvyËwÖÔì[@Ã£ªzJ t¶DW*¿õ:9H_Vå0d$ºàÓäS½SRùYwNõ0­|:mîî1vÜPWWÿÃFÙ\8uhê5ñÞ:%|ìÙðvÛárWàâÆ&amp;¦OLL=Xã[0µ,s¥X6fK¹hq&lt; FU-&quot;T+¹ü=) ³ÌBr&gt;©5ÂU9KÚ`«Éáé¶LGn|3[Ø=UÝÛn	ïBgO¹¥í,@+^vÒ·b¼³Û¯Ëù, ÿë×Ä¿öcÓ§g?[^ö¯+ð!bÈ*ä/¨Ð|ô;ç±Qì!\÷/Þÿ0M¬&quot;&quot;I?ªðVì¥d)*g©bê«´m´ÛiÏÒÓNÑ+èrº^¤ï£ÿÊð2ne\dn­¢WÝÍ¢³¶±ì	~úþÉqpÒÕ¯pÉÜ[xRÞ¼÷x?ñùGW	Þöp¢Äâ»¤Nò4/í¾#ýUËd²e_ÈÈóòå¿+AÅF¥Où°Ê zS}§&amp;ÅÄÍÇZöÝvÝÏúIÃãÚ´ÃÜQã¨ùÄ²ßrØ²uµæ¬ßÛ¶Ø·:ÒûÿîwÇëÿë0ïüà&gt;n|áB3»i?`!  @ åE @XC¸u»¦ØRtÛw¥ÃÂýnçJGÁEôUólØVíjêï8jETl3fh&lt;8xÇtÊmX9T·\cKCÀÎ]ÒÅð·s}/3!(È¹2.$ÃM2&gt;ñÕ²mEt¢2A«~²xðnG´sóÊçEHÕërÂ}RàÁí-mõ9ÍÔTsg(TP:¢îyð±&gt;4¶Bü°-©¿¼SÈØ&lt;#°{ü&gt;¾bfD5Íj57Ós¬láC©ÞënE¾ú$F6µb[ÕcTíb­[EDQÙFr!cÞ.g§Æfü6Zøvz»PØPÜf,xç,´&amp;&amp;OÁ¥ö:g|³{¥/ÿ^Ò$¢S\JgüÈ±ÖòäîvõI§5ÒC!j¡ûÎµº¦.6uPÐ´kr~rÀ%aØÉvèg#è2{ÉÔÚ;ð9³R-ÄÁÁ°v¿&amp;7{í®ä­Ó¦Ùõ¶¡aJT£Ú¥¥:ð87{¼ 	E!µëRTèzoîíÕfÀg¹E¯àîð1çÆk[åÀ!Mv7:Cá]¯&gt; &gt;â5Ò×Wðº£úÏ¹1sw|WË¼ø£ì40JÐ.Êò69ÿ:Å¥ÅmÑêPXçø9 YùEúð=yV?skrÀàÌ4.¬Ðæ
-3&quot;ûWH-ÕDñP¬j·&#39;gr¯ö!Ãø¬þïã$¹^çÀÂ´-;â=5½íu &amp;â58ß~Éoí·ÓÄé+RDXGa|Ö=638SöG «LV3;ü]Ðb!¯LÏ&amp;ÌFc´×ì¼a}2©¤Æÿº²mn¨rGRøâµçFI³:Ä±$©Ø!4Xl&amp;×éI®Û\{Óêyv»ÝÁ1îëÉ`Æh3ÙrM%ù`&lt;ß mÎ²\rþ°÷Xð¤õÀ¤ë\ªgÃ	=[áºûuÂJKba7¯¤¢VçÄ¬ÒìAw(²OðU9dÒ5ûGZ0^ºW[(%j2Ü]lÅ´­ýõøÐÊÃ£+PêtÉò·¶ª©*7=Lö éÉ¦áxyz±½ñ&gt;DÏ¼!$kXý÷%XSâ²2c-ý)°¼öøãJIcLë=p}^4_)»9|³&gt;$K[8`Ó&amp;o5ðÙÕ[Ó qR¹BÒ®Ê8L©CNË¼|Ç#!º~òBãÔ&gt;ÂBAÓs×ÀÏ¦¬üÙÿÒjºéÛ=UfPðþ¥,:Ô]ã¼üéõ/!Õ¨­{&#39;~Ç¯H.%4$:&amp;ÃÙþÙÙ¶Õyí]&quot;^Æ¹O´Ú$×¹êü|w:ïºkOf.*p©eh«c°¨l||ÃèpèvouyÙ9ÐT&quot;ßót
-á&amp;}Oó¼MSÜMCaôàé%Ü¤déû¶ø¶Ãf£¡,ëØ6&gt;F `Àh\(5mÀÊã×­|[Ë	 òR¿Ðºù¦]´¥£l\L³O7&lt;¥UÃH}°±PG¿çú¸3ö(ÿè°¤ó-*ÜG/·Óaw:¥ ÈÌ0Ú·ý³mZâÆ#§ä¶ÎïþXk0aÙÒ49¤î?ò]^ËS=ß~_Í·¸ØnÄ·Hé´4ã³Ö/êÎ/¦fø8Ù&quot;ÖBP*8Âz®GÛ­ÏB-­d¢%©9k¬Oþ«LÿD®ÐYÆ¢î­Ýº£$µt3F%­§ÝøéÈ?ò;V´è)ts  z­g.²c?OÏ§ ±Æ¦$BøÆ/Ý¨SG(sÉÄuÕÂt}Ó×íÙêÊÔÊÆÇú¾¹»þí÷äFWhX)V àà¿\rB,RTÇ¹¬|äÕrÏÌÖ
-°Y©É`ëG&lt;q§zÚ»¢µ)LfõÉ yÖm0ßwV.9[¦(%C£|ÝªcÌ¬rÏÚDu}ýÊËÜ¥¼¦t¼jòrá~ûõ
- b_wÖ /ðRx  GêR ÆÃXYK²Õ4´ ÃÝj	QIßÍN¡0Yhðé \
-&lt;gJ¥÷Â´¼¢²\ÿ#aî&#39;Ó	cLjr V¹3\Nä]HRÙ¥LIãßrº[Ë§¸À_ø¼ÃÂ¦ÒÀ!ålÂ¤&amp;J.^\«â¾Sºþ:XûA)Ü	l°/PSÜApþiÑqÝ&#39;½7¹~x+¶®´wVÅúûäÀl¿ò4ú$= ×È%©Ây7Ó\ä¾&#39;h4.Þ;5ªÉeAv§xªv=	ÖKK*»g
-Q2K`Mª¬4mùy&#39; ®ç¬[Ç §`ñjü¿áB4Ifù,ã¿`±´4w(¦³Úx\*ãÊ_M¿=Á,~EÌqêUg¬ÔÂ/g»é¢1ÑÆ¶¾¬µÉ_Ü¨á³v¦Çk~ÇoÂ;àJX¢=ádûð¼Åö¦æðiSgá&lt;°^r2 ·ÿ/ðúÒR²µY&lt;E¾ò«ãÊA©&gt;ÑÓÀqLZ[	lÅlM²â§e0:ïûýLîu÷8Éq[&#39;Ã(½÷ºF)5;ÃZ1©o+²qxBj-	ª#p,ÝRÉ vÓZRrcSò
-Bè9BçîrtÃ¸¥]T;@ª(:ÃæòÜÂí[J¡e*tS0r{î¥3sª]³UéÖÍ3t^F
-½*#.:¨úªîk·½X&#39;$³ôÏ6®(éBÔvâ&gt;Í¾Ö7ôsÆvCYáÔPÀ´ßTD¡Ñ!¥ËºuÃÍ©Ò-Ç8Ñ¡ø}óÍôKéT³JE¡leXÂR^Cn¬e;Ûh.ßåøówo±]¼°çàÖOê9EtEïL²°Xø=ÛvìØ¶g&gt;úã¾]áÛ³þHb®ËÒûtlaY5L/bßõ&lt;Û¤i°ÚL£}4zu¡ÿ°Ê7³Ñ§ºf¨åÞà`]7RÅëºi´£o»¥ÓõèÍ£I÷ËBÕz:PS!iO´Mþ,Ë?Ì¼,fÁþáÈoÞÝ}d5+qÕéÛóñÄe³UGÿòìÆ ±:¬ÃºãQ6ã4Ëó¬6^Ý}r£Äw ËÅy÷á@ÁSÊË,°wGTÔu«6÷&gt;[°6~Ê°»ÑÐ6R[(ÙB]íòìùOH$b!&#39;pYxÁà°4
-yÉd:O­ P©t½R¤3³ÚcQ§nÃýñ9ºÍØgßýäÄÝÙÑoænÏ}Óá°z³I+¯0²h$¥DÀãÎ7OòYÕ|¾P,â&amp;gf67.[¹rõxGf£c|õýµå3±³w!«­=S &gt;4×9ïtZ¬öCÊÞØ¶þ¡}Nº«i6(ù³ÿcöîWWvÜC¦®{6}¶+Ú¾C &lt;&amp;Ð$MÇQÑÌUCü0¡!ª¥p.L DÁMc¡ 7`°ÑöÀ?4Î¬¹£·Ü*DÔºý,Î|Ëð-[~VPÈcüIäÍ$À¹ODLÑ0À)Ë)DdýØ½IsÓ³îâ®&#39;ÒúÚEkÒêmXè}Ô8Q;ëÔT)`k4|ºÅï£Êæz!J³qt·µ|1^lêj§`J¸Á,Á¶DSìE©¤·o%YM0sc/$&gt;¦!P 54ÂpMËlÓ¾³m×Në)%5ùé&quot;èÚ®o&amp;$ù¤ìC&quot;]¥®à%|ÛÐA °@³2õÍd¨£½Ø²ÉOÒ©QiQ:YïnéÞ§1ËÞ!)µÝ$(*§s!&#39;&amp;ö}çbó2ç)û¿0º7Ïìñl\f3@²C»on©¨´1&gt;ômñzît¹\æß%-üj¹&gt;;I|q°ûUpôè6_H6çÖö@:xZíãyI&lt;ÈÜXò¤¶¢\!0BéNk~Óv4`n·6éûûæÁÊ^¨øëHØQµb´w¾\;\×uT©beéI¤rvÈe&#39;è8ÚÖÖqç3ÒUêæéÊpG¶ÔÍÐ	Å0â8o&#39;ÞÒÌÞ|kI%ñjLL8ã¼;ë&lt;J#_§¾®åðtOòº|õ®°²Z3ÊÈÊóf¡ÝKïw	üÔêÄ\ÎrÝ®µwBrÙxi,¼yâ;éô)aôÁ»º´ÒXóKj&#39;o÷ÖíØ^ÖÅ¥m«&quot;Ó£Ø·Tk7JÊRØ©à£å¡ÏK&quot;HÎSæKdJqR3þ¬¢ÒS©çýãjëà6¹¡&quot;Tn_þæQçz^£4YñÍ-8eÊýGµäaÃ}ßñ iôñ³wfpgü¢mkÃ6lËéN)«µÔátÝpg&#39;±}«K£N=Ï-äÌ²Ó2/Ny(÷ô=µu4Ù*ÂÜN¤`-|TJ|ô°Ï:X Rº~d^êøÝ&lt;Q3¬qæ$ÅS QD[:)uôZjÛª8¢9½¾WÃýÕÙñbs3óöG2uÃña­D]Ò&quot;Îogx
-à&quot;Éc:ú÷_Î.\½wêÁì&gt;ôýwÛDÍFqÇÊÖÿ@¬`Õ-°0êKL·Üéh2:)fn=¹&quot;AªíÓ T&quot;&lt;TµÜU¿zÒæ¼«@II³»S¯v&quot;_8kÔëÀ³=£ÞæºqÚÈÐ¹
-|æ¸r`á97²Ç Qø4øÝe.G8TXÍËK¡(ÌÎ ç&gt;Õ:VJ¸²%§ê×65ÈROó,o¥ò%5çf~-
-&lt;cvGF2Dî2
-äX3ZóSE²¼Öàòæ;ÃÍÒ&amp; Oj
-Àõ«+¸+EtY`WR	1Ý&amp;ÃVÓ0ßºûÆ¡ÓÁLÛó9{ BÃ[ÙüÛIprÅÐ;ÞåÛEb¨
-óGöjkd4¬·¿1¸Ûð&#39;ß^K³	æ8&lt;ºÕÀTÞÉô#yà¾ì;¯}Kk:Ó$g+p9®h±¿®¢¨çb:¡)Òe¨ÿeF0;NcgÌ|:«ê°$@ÌÿuiÆn­t©EàíìOhôñIiÐ±l&quot;t!òFãqésE{¬ %õ¶¦ÊËïMËËñt±C,Ôðùç@Ýs¶Uµ Óõ1ÑPãt°ÐÛÒÌN~½±©1çý¨ª2Nl¼ÕêÇÈ·UYø±´l®©¥³Wívë~µ¹ $?úö½bDC çmÈ´¶2jÀ¥áýÖ^ÌÐC¾²ëp/î-û?^.Zè8¹²¼qrz,&quot;ÁÆçÂ¿©2çxMçè)=ÏxÕM2Ë±¥QÍåWm×©?Âl¬`ï¢%ô÷ÀæMpr?ÐÜ´&amp;}wö5yCv*0Ké¬ÝD$ð¦6ûP
-#2§Wø
-5&gt;&gt;AB!$ìEJ)q9m5fýÙR*~CRLÍÍ.Y	Ä33A&#39;H&amp;é$a©º~$%¹lF«®f³éôg8&lt;ÜK/Ê¥pJPóSTX¨´ÐâE~ 0E~¨J1tkÔÒl&lt;êëíionÌ×¦x&lt;ø)Ý¦)ThZ-«î/C±h,Á$¢ÎïUøÎPÚh
-u:F,æK4&amp;RFÃÙ3Í±Æ]\¼ÃK«éÙsXÃ¶pZe%Q%·.Ü VW³/rÃl-ëä³½t×¨X&#39;¬y[a&amp;©$1\ª}»9ZÈè¿À&quot;¬lÜló&quot;ç[­ã¤7xxUa.¹}wó 	¿«Óßê
-z×¿ne½¯¥hÙü àXÛ£yWñáÐ¹6þ ¾Ød¨Û¢ÄPhÁ ªÉ¸æc@ë÷-Ù_ìÚ·;»WEÚ%J¬ ðþÔ£àîµì°bl9°#VVÉ:1K?T?î×Æ:7À÷ð£.5Ð­ÅÕ¸ú»À=2Ox~Ç	Ê½swImMÊ3²(ÖæÔºì?\ß·ÌQ7÷þÒ^´µ&gt;z­¢ åóåVGååwM«¥Ä=jTðú»¨Ô¹ö¿RÊ[¢÷Ã5-Yîs:ÿiR*&quot;|d!H&quot;âq¶¢®\ÂçræcÀj·û/ÓU`2Q@53{A¢ÔLj©X&quot;&gt;qâU¥Éä0Á­Î«1 B#gpo|µñöãG?ìþóèû¡Ón³HX­L+Î`P)ãRüÿÏ¦úw¿³t66··\JåÐ ÈjA¸hw$^_ó¸\ÎßZ3¼¦µç nÿÂ¥9² rPü#¡á` °xÛa&quot;à}W[`°ÇuAè]t^ï­´¨dö[ù_o÷Þ³{&amp;ÆkÇ7!dz4áü\XvÅ¦ÿ[þá³^ÿÿc7Øû¹òkÑS¥¹èrõç#â¹Ùºûb9ÄøÈä(§9epë¡R~Ö?)Ëéjuë
-SQ¤àWF%é}Öé6pOn4ñgÛº£Í~DÌI~»u&lt;Pÿwüëíã¿&gt;`Ï¾Ä¿cýã¢èÇX&lt;´Í]¤KPÚVÔÒ)S±eíÅbÇÀàÚËÒ¥h¯Z¥tÏÌ«W±Ù¼Êß}·:½cKà#?ÀÈm±D93ôHGî¡h5ËXÄ¢¥Rêº«°ÎXé¢UW!}3Ùp[û\OCm		³Ìû*G`qãmuêÆÉyì¸ìõÒZgÙ½0mW:³RlTüK.wWÞ\Z]¢÷l¶XjIíÄf(j«C.6&quot;ü®çQª#ipÚ~%P/´)Î¨­þñÀÑ×²Ï&quot;¤Ýøã¡&amp;¦sxa÷oÿ¸p ­rþú;ÄÌs3&amp;ÚÚ*]Ì+hÄe½Ø]ycG&gt;Ä61¯©kË:ÔÉê8ÃïH®ªúJ®£¶H5Þ×u&quot;%Gú£}Ò(u FØ-Ùª÷u©GäZ&quot;uâ:=5¿¯ñ¾æ9ú&gt;©:°!õÝÁP½Ûy³ZHz\kPô\0fÛ&gt;}µnNÔA	®åÀtl§p£åëì{°gk¹|ögH®Ö´9¸Ý®RçxVò8³Òjù÷jÖòúMÞkIj¹·¾/ ðZçÆõ ì6iÞßñèÐ{GEÌ¨a  ÆLÞñ[¦-@3²ÐræõOZå^¦EcO	c¥¾O3Ó¶}§o¹%ïâuºmÅBÄ«uÂÒëÖTã5äÉy7xc_ÿi«^ÊB)¾h\ÕýÈ¾ÅÛ6AQÑq4C&quot;.,Þó÷
-oPwâï_nÓw§ïÍþ¿dxÄÇñ	$þG!¼ñââtØ»u.&gt;½óá¤Jgãs´ür^½üßóýIóä?ýúéÓ¸~ö[þ7?9C¯b¦½ÕÎ|þ¼Y?)øásÿZAïið~þß{{ð¹Hgð¯&amp;ÕÛ®ýÇà_ÿx~÷ùÁÞù¾{WÏuøÈeÅarÇå Üµã¢Ý{USCg!
-ábØ£Ê$)­×pWGwñ¬Ò1å!æÖHëæ.)}¯DnÁëú¯SCjR;ÈÌÒ,!³måÀ
-dGSçXo	®ÛÏªûfâ&gt;GÉìöó[)Þàº2C)8éÇïúá/`6´¡¥ÎëAé#t5(Ö6Ç1aV&#39;´á=PCiE¼jIXY×B¯		©£ ÓÿÌSBri+!MHµVR&#39;Æ¤Bv×DYëýEQn²À!E	ªéaØú4VYíwÂªãARN¬7ó7îçeùuñûdóÒéòÀH¨Îú|*VÈù=N*Õv±&amp;¶*O:ÛÌÇµï¾èÄ%EvCã&#39;ÅÓ©äTÊBaõê«)]5;ÍçúéK¢°xíµíË#I1°ÒÕ Ec9bm¨dÈçvüZ­NW]-á4ýÎÏ ë.{ù#K¨ÈGàäz\,=L(ò@SA,Cº&amp;L45ÖTÍxÂ·v×¾æ,B	¢M&quot;Þ¤ ¼Âí¡Q9Çî¸&quot;ÏÇiØëMíJ4¤­LQÍÖkWøÈgû²åvo¥¬ÌïRÔPÁÛB-W¼oHJ@1H$©ïC.¡«ó:Âý Ö6ñ`Ö0ÀT¡5Æû2DEÓÒjØbLbPg[Êr×g,S8¨n-ãÂ&#39;¯¸|^)Z¯d\È²&quot;²ÝìK¡-¯ÙÖïa=±J/¨77Ä¶j²¼dÈ²/DYþ»®´ÉÖºÉK;ôV9&amp;=êÀäÓ£HÓ8+UEUU«×[,6&#39;òrT¤&gt;V^Æq}ÇR5&amp;M%Ì-P¯Uà¦2_¶ÉÓFR,ÛqÃhÍ¥éÝãÊ»´¤8ºBh²Ä²³´zVq©¯cU&gt;rTUR2Í|¹Û÷f¼ømÍpeÉÈ{S=À8þCÎ¶tdkíüÈãiÂ§NÁ×n¢ÄEmW	³¤·3ÕyT÷h(ÎÐÜ?°&lt;Òg
-Èñ S¢ÀobèÈ(®­ÇZ
-Ê»Np²°X\.Hg¡ËJ6ü¼j¦[ûÚ±5;H-Ô	îº&amp;Kª%¡Æ¦ÌÇ+ ËuZòMí½6Îù,qÆyûøÏJ-O×ÄûÿÿE¾5åT&gt;R§ DfËP2Îód&gt;^Ï÷¼(jË7:*AN9(J2J®Dbà¡Þ`&gt; 6iµÀ64rÑõÑ_r0¹\Æ_´y:`.;a/°[;Þ!!q¨R¾4ÞAÎ1ÔßmÏÎû¾.lÚÆAlsÀ&lt;ùh&gt;ÕÍÌ	 Èü&quot;&quot;òøúû¸¼ê¶ 1FìÏÒÐÚ3=ÙG¨ü $Ò7À¢]!±THÃWöÅ1Ð×vUiöG¶$®åµÙ&#39;AÒ¢Ù, 	úÊÛæE8?ÿ@ä$b°gíè4Î&lt;YÎ£Ð¾ùçYUõÄfüëÁ¿fÒî` #`PÃæ+/áyìØÕjmðºûÃÓ¦¥pDªíË;è$M¸bÂKv7s­e$¸r¡ØWÖØeéåÍ©
-­Í/àr^-YÊD)Æ+7Á&amp;ÝÆ{Íj¨BQ½Ìmg²H&amp;49ÊFý½5®QLÎÓµ pWþ.öº©ÜÁØçB°5oý&#39;ÒeXD)tal£Î6òÑ(R®ZoµòÈz2Ï¢÷Ú#ÎK
-èÿ¸ÂCÅu7S±e;¸r¹¥
-2p29Ì5ÓÂzu0¾î&gt;tî(ðÝënñ¸¸sÉùðätl`F4¢qOVx¦M5{nÒ$ðæ ¦$IÆîÔU ºçÃ n~:Ì³È¸æSDr¯oàÞj^!_/Ô/}¶l¸·Ì°iøÓát*l|?+ùÏðv¹¶wÅâoäÜV3à+Âª!Q´úôïÝ°ªr;D¬1Ó©M-ú%uè¸ñA±ÿ[åêÆb/EYÍ(eA§êYS%WXr.ZÃ3¹BµV®ÔªuÚVZÂ âÙ3ºB*À\9öU¢l!/å&#39;ÀÛ,Ã,øêL)vzÂÁxHQÑHÈÊ53³gÒÈ!xùçÆ¥h w#òíYPûÒÇõYKaºÝÖ¹¾o /5ÿØæË¬]ØJè%pHH4¿;Ö¶Èm3ãï¸½£ëáÆl $ËÈ9%0X
-&gt;&#39;Ñ6î«îG{Ûó1&lt;ÿ0Ï k$µÁDdÀ7äõû»íüBìîï¶ùRRâ=½Âþ/¬ô§áø7sT K&amp;(øÅ-Ä§;V£:!=\;ozËo»éSíA^rÊi?	F0ry¶à`4îw·Â(êÔî¹.WÛ·.@&quot;$UJ ÔÚgÌ#êX®^¾l)ªÜhÝ&amp;°UÓÇj²e4WÕÀaÓ[ñxC¾ú_.hp`ãÑ±Zê ©VÏ^õ5õ@}²ÈøûÂHâáfçóçÓ*ºÅfqÓ!mbÕ²õIhKÇ]!ÉRòa}ÖÎÀ¹þT-wÈ¤}SLB[yV.ü&lt;n(r¶îp»û¹Á¨(ÃÛ³ÓÃip¯­(¿OsKÚAh HWYmtù(*aÑ:V×ØËÿx.rÛ[8µq Ý«-ªü±;S±ÎÚ TòÑ¯3ðéQú«Ê|&quot;{ZMôk5ÒàÒÙ&#39;ÚáÔ6Ýf2Ts\Oë=Qe÷É?-+h Kë0@¹6üÚ­o
-w5à1²5-ÿí°²­.&amp;´]=fÜVÉÑI¸âNÏêî(ËÌ9Cóy?ÈáUÌ[Óp|²jSÒ{À­)ìð, ÂIËÒÄÜÁîÃ­£/ÜLÜÊ¾]J;*8{^|£tyztþÌÙü2á`¸º¬Ø@Â§ÔçÃ°ÕÓ+qsbµaá$B4²:ÅmÏê³2Âs^FÙÚî^Îå&amp;ïH´48?o?k]×èÝ±Ü¨ÇoòmÅv*n+=´uéÀºs6¬lÓó×ÅÛñF*²L`:Q
-M$ï­uEûYLF_Þ»k7ü6¼h4I/YÚ;ö&amp;×Hº -T©nöK
-¦äþx6»àfå:íKHÎ*ev1½\P4[gôÅºÑ¡ì«â«¥$aJ¬FÔîS`&gt;Â C¢ç²ÄåíêqhýAªôÒë!mú8ÊÛÜ®^BÑYâßþÉ
-f\äÆXlsCÙ­&quot;¾Ïj,zrëåßA7IV+¯Ò:01W÷;(C§wu}¡Ë´,Z&quot;c PCF7ÀB8EaiLcz3ò*óxàÇqHÕ_û¯&gt;â¶)í?7%$&#39;2gôMÈì½ÓuMäÞXzÃÆÙþºü´+ð«+Àb2°&quot;ÇBà¬ÚpBªÀ=E³èÌîÉðÚ«3Ú¼¶Ûö¿¸ùm1õUHÅD-VA$à1(øD*wCgq8qÙ`=¹H¦Ø3ýÍyÍäûíbÖë7 zh~þDº´úæo~,uÚX+±iµdÌ±µ« aÎ¢5Ã0gÑÌU§9&gt;±ÎmÎ¨¡]íkô:¤w6@Û=Fs± ñÙâ8	}ß +ÒmÂ.AFµò¶ÿ?zsD¯mØÖyºG-µÂ§Üè¶Qáf&gt;qM¬¯ÆR;î&quot;¨LÞ+UP,×iÇÞb`¾¾s@|dÐRvà@1Â/ÖCZI ­Bq8OÚÙÔ¤Ry´öô&gt;ì$ËR×´¼i¤§®rÌúÀ op?jªAkæ¢&quot;(5¦þ®ó+¬ /Y*=ÄçdýØ}y¹«wÿmûw/ü©ë½;ÀCJ¯(uU{©Et¶lß
-Êzÿ_µÙÏcwV¹o3.Åqþ=Ö%*ìÜõÞSoÏ.æ¯ZËõ¢á_ÍVØª;¥îÛàìÛþ«þa»S#ZÛ§¬;?½uóDåÚÈ¦pzå4¹{P+3çýEq..Ü$³#J=²»ºÒ.x&lt;ü7ÍäwÓ^ÑtUÊN¯â£hÇÝ½^&gt;ÒrOÛa5&lt;æëH^Y
-Ê¼òî¼^PÍOUpàäîôº¯áÞÈãË½+.L± ÇóUÃ?óM/¹rOúwî¨æ&#39;Íº²ôn»¶&gt;%9KûeNaû¶%­ì^ôÒ¡Û³n¦aàêW¶Ê
-Dßâ·&#39;¤0@nqÖi#L«ï6ÚkÁ ô3ãÛÆD \éK+ÈZâJ+çêWajï¨hKåÙ]§°8vm]~Ýu
-[×ÖåÕ]¿°8uÄé`Iý³Á&quot;y¤4úM(;nÇî0KôÓN 8·ÿãC;OÀñAÉwÉ¹³ç¯^9wí.õoùÐÒ$Y^ákek¬ú®Àø¿÷,5E­§æ0§ÚróÙÌ20*,Ís;hÎ|Ú;4érÆ¥¸Õîb¶ÔÉ4eÒCõ¡ÕVtÍäJ¹ÚL*u?aþ{b-!pöm«}®WË7+c#6Ö´d\ÂNG»#h+É&lt;37¹ÓêºÆZpix&amp;)õ%/[,`ÏÛÿJïv7°J`âÂÄ¼°²ÙÈt±&lt;ÊlÔ/ËÁÀ&amp;´¨¥^v%ð]EèïP qå¼L*½Ó_@ÒÆ(E²6âÛÃ»m#í]ÝGim,äsd(D¯ÙU°ôÙ2?l+ø05C!
-QÞ,êÁmì|ië»ÛÉ¨ù*õ9;Û&lt;&#39;h*¯{Ô«Ã¾ÚDÕ=&lt;yyþtXèa­ÝÛû²áãz:úã¼ú¬WEl;pÄþ¥&lt;*£û|=ØQÈ®¢WÎ*+¥ÿÚväÓ,ùÏCí3ü~×uFDb8&quot;-$Ê½÷·ÞL·ì¨«gñûiòÊYå^V+ý7r_tâÓ,þeñBïQ}û?µ/?n³ìjªòqSm¨×¤lûÍ\5ËpZßwwéÜëAvä3Z
-&amp;õf¬»ÜÉü6Ì(]Õ¯)§æe!ÅL¦Óéµ&#39;YèËð¥cXV¯L·Gmm0O¤²U&quot;iié)&#39;¥Óð«Ç(dÓÉx*e&gt;&amp;i»Ä@B,|(¿ó¡üN¬(B¥V©t
-? ½Çl)ùÀ4&gt;+¾4ÎêC yá$^õwcè õC¬Í7fFØ{Ìÿ«?fÔY%¿
-òkl D¬ôèóqèG÷S£¸ÐlkQøSN`´lxçm#.¶&amp;p!&lt;ÊÒ¼ìHop6ô®à}?Æ({±T°Ð)tK*õFb¡ì@gÚYÛu÷á!Á²ÍíJõå¾OYmmFZ¶5ÙçaÂÂ}±_èê÷ë¡÷³¥ÜPn§&lt;ÉÊ&lt;_Â 89P	IÓÛCî~	Aä!eHKÿø¡8wfÙù5ÚýâFÆ¶9EÆpË.ÍßwÛ¾S¾çÀÑâÈ®}ûv÷îÝÏ&#39;!7&#39;õ¹Û²Ú(ç;U°ÆóHP
-JÙ¢lÍc¾7%Êß3Øgû|ïùô7xÆÞúhk±þéåìÕ³Ëÿ?ãä¸ÑÏ9&gt;TÚ×hö`~¾^tuÞKÖoðÿ&lt;TXVÎèÐf¦Ù«Ç®WÎLd\&amp;Ü«x.N«7¿IÌ
-×e&lt;TÎBâ&amp;	î&quot;¤}`Û³µmj¥d&quot;´²4$WÑß2\%.*t³íësñCcÌúe¶èÕäæ{¬ã£ü9i&quot;íÙrm^îS4TM­®ÝLÖ/¸ßï1§¤·Ûl~ ¹õýl=®ÁI§Î,	=§«Û	«Bø¡k»½à¿óåv{ðD¤3OI±ÃO²)¢0+÷9Kàç=f{^3ó°&gt;0O³æØ&quot;_r¬ïÖni¨Ùây±ÈûPÐzdkg #Ô$dB´A{	®ÆsÿEFÙÒçä.ûÂ¹Ð&quot;Ë]_Se&quot;[&quot;_¨¹7Ó(6ÚÒEÝ²°	&#39;Ê¾2ýáê4ñI¢ûj­tZ+¹&quot;ªF§gðå Ù±®¤èU.÷±ÿ÷ä7VïºÕuÿSÈI¡ÜL	«!Fï+}¶ìË6ùÏ#»æoÓõÀüÄ`Au±a2«ÜvßN)BP Rn©wöÒTMg«Y CØ.¼×3¼2M¡q ³ÙÊ½àóèý:@×sIM,g÷¥áÒt 	×PDèPÔ÷kçì+»}ý¨aÞöÖêè4á»¦Qá¸A [;Æ6æã9í_=6cÛI4a.1	V9ÌUå)¤,R´Þu3i¨ìP)×°Èýÿ,ÈY·D-òÅ_/!rÕ`ZTt4Mêv£û­ª1?#Ç\å&gt;.¹2¤$Òliz${lµUv·#&quot;ªTíôÐ ¥O-JYGþXÞìÌ6ð·¢{ð®äMÂ$YEÈÍØIÆ ÊÝ*7·¨W¶þ¡Úaì²Dp&lt;MU±ãÜ¬ËØ&lt;­Ñ4V¥qÝéPwÕ7%ÁìdÛÏÎtEý°Cv¼]V¦ù68vØBæl\¶:Ê8Uõ÷Õ8Ee´éF8]¡LÃä½Å(rõUª1JÙÄàÿ3ã ¨ªÝEI¹­î¦åþ¦Giø»´³kjwÆw6îÇDnsôL!	®|û!çâ 8]A··fl&#39;îÂ]¶?¢­­ýÑÃ$ytAÅÐÉI¯Ùêy½ÌúG Ûçß *hÓ&gt;]J1°zIÖB1+mo:Äç[¦Ùjªl¦1ïWjVxb´jÌ´tÖH[¢Ð¥}.è;rïfS»¸ ÷ðAÂà(^Êì½RèPeSá­~z²ÜÀSÏ±t£dj«Ûé\!c!cVå~âr-¥~±|pllpt9_P÷ðoðÌQ¼dTL¬v;jß1t¼Æ´âË0cC8C+kt5µè|,tÌÄºBá ½ó|\Ä6®p:&#39;ÉÊ&lt;û¸ø{ÂlìfÄ6oÖ¥ ç¿ë°ÔO½È|Ën\Øy1N/x¹^°bFóK»e|ZÍ[ôsÁ¸¯7Ä¥8.^¸n^°*XËÉQ2RÃPÃJUeN¹QüB0x¾ËsÜYv^ Äº(]ßi6[è&amp;ÅS)
-¾ñÞ¦P%_£Ë!5ì4lË	ùÓèÛW#a&quot;¡ÈÅh²HxA[ÖÞÌlDÑµÐKK¡
-ëMM7#Y^kê/É2`ÉµþòÔñJ¿+ürõ?¡íB½Èû°Ìt\s{ KìèOoâ9ËU×cxV&#39;Ý°6å±nlÁ¥)Ôdt£97ágp\hYx~Ç)k­©;êz,¥gÇQ2ßÍNO¦Áú°û-siî¥­ BúâáÖ¡ö¥efnÂ­JwXrÇ&lt;õ+£ZÂ~¸qzÁúJÉ
-Ù}©ïI[ã~ÐÏxþ By8_J¬ù÷óCÎ¼YaÚ9¶á©Rk4²,ÿÕ a[\ârsG4xÏg4³µq¦°ÚºSN/|EX.µþrßDÄóìz½.lF]ò¦ñQJ ò÷hëaÅ+ôg	p¬mÑ}~küçOÇ{ÉZ	ê!h»e¥ËBÉÒØª^á®RUÙ½&#39;¢Fbx¤Æ8M@ÆWìç&amp;v{/maF4)®·IäÂþÁP2ÀH ØalÐË¼aijQÀ­¼â:û FïK)ÝÓ,uä6&quot;Â¹ÌÂa@Õ &quot;NüAì`ßÃâÉOÓ:WpÚç;L P
-ts¹n¸:bs¦óÉF²È,4=;Ð[AßÿÝl0teG²ÄD4Ý&quot;lRõ@çÔ;Ù ÷$äþ¬üd$2,&amp;wò|&#39;fÂÃ&quot;BPr´©35ÙÌt!Vº¼R+áüÇ¯§R¾vôóB»áäý.[ë©­ÙHµÀWÙfUà3¯¶J9¹Fõ
-éV=´
-&#39;ÁòRê#iYÆY¿Ì3t 3°äêòDá&amp;EuÝ·uu±L¡P+ü#¨swg}+èÕ@çïØãÜ³a=àÕý;`â*¸iÍ«+R%,×©Míi|«ÒÎ:=©B&lt;tÁºa,&gt; [÷ÕI$ã²+yAE«weÖ+Pz¦·º:1úTBÏÊ¨ú2^©ëÛXëX ÄôÖ*Í3ÍÂèÂ6 &amp;&#39;Â½¿_·eÍäåþ²}ÉÈtÄ~Ø»P&#39;ÌN¹Õû;W¬³!øä%ÂÙs®èzZ{2K
-ÔÚ§ñä&#39;G4Ê×HAëqßÇêE#Óâ¿·5Ég[^  *k+O(w;õééÒÏzulébÝ;oHtÊó±ëJÍ×®	õýF©ënª®|¶UÄê\e%¾õLu¶Ï®¤ñVe6 ÆQ±ÄbÂØs©TJkk.p3&amp;V5ÊªÆË¼cÚ!ªGpBk_9º°~¬!ÃÔ 9T:Î}ZÈN7W]ë	¯[Ïg§®ÇøaÒõØxJA+»k´ÏXº+íZ5ÕûE?±÷º *êé@,ë¬¨®1µ¨hK`.à·pÃ±úi-!g$®w¶&gt;ÙcáÃ&quot;z¸ÊÍáVbe3QÈé#UCãh&gt;&lt;Ê ×Õç)gºiÚöñÝÉîÞ´
-]M²VãìÑñ)ós¢ÜÓJÿß/jÜµc+¶®¥Ü];Ø]Ë&gt;©{VáZö	Ý³Ûu­ª7 Eý«a«åÃ	#év{:cÆ³ L7R»¬Î£¤s(iµöxÒ0édÜ.«­rMq¹=Dmr¾Ã¦GiÔJêBé]Auv¦@áÊç$­íCô&quot;»°;H5PÃ¦=á
-+Z=J÷1¯p¾¹S³Va&lt;×è?dV÷&lt;Ð­I¶ø#òµN kû}ÃE÷£Õ5¬¤xÂ¦/hÏråÿÖ»AsÌv´÷¼)D*#3Y2	ÇyÚ»MyÕÝ¸ IámÀ7CÈÚ÷]¢ñÍÜåe£¬ØqFUq	¶¤X¹9áÏ½·¬QçÃ²$)¢û8³é&#39;¬&lt;Ñ· Éçm·¯°m¸ç,ïZG0ÎÛ±^]ÙYëÔë¥!îë]Y?oªK£^Ä1¯«;]ýÅ:M»ïwÓÌFÝ6Îr¿ïßÇQa|if®d,xsÝUµ¥Ç¾ÞÕÿ½:Eóªß¸©WÑâu¼åÓý 3ª
-ÙËêýoª@W&quot;ö®xbª/¶¯&gt;å6kU/ÄReö-NQ×õÞTK»[xØæå³UX-k=@j:ýÍIDU&quot;3R§cÎúhPÿ¢Áx¡ËÍd¹·^e9Ùoª¤FbìÌ94°hz°vlÆæ²&gt;è$8ï5ç­à.J}ÕÀseh]yÒìzJZ3È9±ðÜ¢.O67;¤,Æâ8eBDRÚ5ÕÐþÊPJÆ2Éòñ&amp;ÝBBP¡dµ5n!ô¹¦.[ªÉÞh3ñXOµÎ&#39;ÞWq:ü¥ãWhUjËßüÁ¬E!Q`)^x1Iq-Íè-rÿ?~^Tß¯wßMh7µ`ô&lt;~$7üWéÄR­]ÐC®Ö2`-­Å«ÄÑ1mQçÝUN:§l9]Zq³5Á®±SÁóf:èO­q¨+Dk­(¬GOÛgÙ.øÌ3à&lt;e×zCµ¤9¶a¸®\[ÃT6ZUE$Írl+¦´éÏù|¬:ÑÄ6¤*ÑZK+^?BtZ
-B¬U @$ïìFgENË:ô2+`MNRÈ¬g1­õ&lt;£c&lt;æIDå|³¦2Åö[kòùÔ½u©äS*¶ +µµy²t»ÂÙ&#39;¢Ä+ÐRr¦ÆÆCò=Òc¯»-lRÝÀgzj¯¼0-~Ao&lt;ªb44Ôrê@ÉßÅ.7íþeÎAZ!_©bÊ=}VÖ1©r&gt;VÛ0zÐCqK	3¢HZÈ{ Nt5U0¼É2Úrã»ó¡©xÜèõ~¬öbÉòU¦*×|ì¤bçbüÎ$s`Y*àpFáÂÉSîJNì¸w,âV{$5³ÓdÄbcRút.:¸ú8~úBâ*êN¢½éàBü@\KbFðÜAÝF¾¡?d=&#39;Û(5lv½^c%Ì&quot; 0¨«U·¾Z½uò+Ê*WX®c½K9a&gt;orÞzÄ RAåfp^&quot;Ô]´Î±sá¹6âFÔÐgª®ncs&quot;ëe KÆé°Q	ad*Ã/ÆfRÆxÉ5õó1ÀÙmÉ]Ä²RÆ.É¤qN6¨å}_ÎÛ,ËæÐÂ5aàeWH1¹sH ýÚ«&amp;Bï+Gy×êâg	ÎërÊý|v|ëoMNrKÚ¦LÅ©¡.eR ÷bWÂÝeÀåZëB°ÆïUÞ(¢ÏlSÄù:æ°/ÃÜtiõÅìNÜz$üÈpýÄ]ÐÜËÌ`vÅíJª*îJþû¶0àR4\­­wJê(ÃQ¬¨ÃÿRØ\õÎÎp½t W&amp;4^õv/Þw{þ2êRÇÒ­ãKL´@îÙÏÏö«¯Ë]8F6É(=ÉòÿOZ%?Í±IHæö+·sùoÌ%Êõ2[ßeÁPBê$Í3ìÛ`ÑÕ¹.îîW£Æ0];¬t½¸:¥q©Óù^°RÕµò&#39;Å2G&gt;Ú²ýêi9Ì`×¦©¯ùIìñv6A(²/÷«ÑËU½s±ÉÀ¨sjèÆMUéÿ!¡êîÚM${Î?Ñ÷\·ìv}×ààUxUiÓÊµjgç33¥^ÆÐ]3üE{.¾a21Íïú¢¯Vµ·Xe©Q§ëTÄ $ÕÏÛ&quot;çÒ²âN+Ôz®Æq:jC±:mÏ¸E³¯jétÁúàpU÷Hg&gt;0HDÆLÞP#§jËîçw}q³GDwÁ¬hAËÎ #Ç=¯yg¿.ærD)X
-à!Èàé]rf*³¯ÙaäãÊÇPríÆK9ðê\{é¸48q¡Q{£»È×và9ë_|Å¿ìÝ½µ.¡Æ¬dßlom4ð[¨À1u;´KG  Û|0Ñó;*&lt;ß±Ä |²ñA ¾Æÿvõ¶ýt´Ç) H0 Èø¹é¬¸ÒIôë³ôÞaéM´ÇåË2A]¶O:òc#µ²Z4~OZq%·u¥&lt;*«®¥)§9É5¤mö(LÙD(nû¹í8ßIÜjÚXâv ½ÖÎÏÕ&amp;ìA(´gs`{ËµÙaös.Èà7.Pý&#39;Wö ÙÙï½°.WÛM(ûÈ§O°&amp;Pnt¯GWSRÖ­|AÍ¢D{lwÔ£å 3ýL ¥¼¢ü_ä¹oÊ²3&amp;[UÏÈmXo.úWbAEn&quot;²\6=©¶MèGÛ¶áÏ.)A¿ÂW{ÑV©Û¿}¸=à{ 
-»~ôóûz×ccÈv:é#¬í*ÒõV¯
-â#&amp;ï+OG=¸×¸cX¾Ð
-I@(Mé`BfsuB¢B¼qiÁºR§ozØ 9d( FÁRª*¦,àéÃÀÓß°Ü¸eº
-NßcDÔ¤	ãº¨¶Gõºê¾3DÒ,íÅÕf¬zÀà$&#39;°¨ýi¬ê55:}{U\¡ªÇ¸©9NêÈ(½fhùub2SÀ	ÁÂcM(]Þ­S¯¯-VO«z\)ãB¸Ü¦2Ó3Ç,ã½#\!LÎív«;KEI*}qSVXgÜ&quot;ÐÞ2s·ï#©Î8\Ú Õ¶a ¾r¥Å8ð	µÝÝM¯ÇqYeÉ~«À|åa0¡,Tàííë~ÌÂ} ¾8÷¿D~*RQ5Ý0-Ûq=â	DB¥Ñ!³9\_ %R\¡Ô70426153·°´²¶qBc°8&lt;H&quot;S¨4:Ébs¸&lt;¾­½£³«@(KÂ}\¡T©5ZÞ`4-V7wO/o_?rÏ¶ºÉ`vÈx­G&quot;O¸Íâè]í©7$ 41s&gt;À£©bã*F¡?ÅbQÌBÒ¸C°¹JàCßõº¿Ø~ÿE»X¾ôÒöwâë2²È³puÀX	,«½Ðe3Ãº8(H2ì¼vyÄÊYF(ÁcÁ»J¯¤Ìùã Ûª¤|Q«¸T
-¡¬åJF~+CÛIòIÿà2Bä[ ®(äJö Cç{ÀûÜÚdc(ëßUp¼Êð&amp;¸¹ííû÷%þòÆNð@hpÄÍLÆÃS$,&lt;@^ü|Ðnê¸i/ô¥Ón   </code></pre>
-				
-				
-			</details></td>
-	</tr>
-	
-	
-	<tr>
-		<th scope="row">Evidence</th>
-		<td><pre><code>Age: 570430</code></pre></td>
-	</tr>
-	<tr>
-		<th scope="row">Solution</th>
-		<td> 
-<p>Validate that the response does not contain sensitive, personal or user-specific information. If it does, consider the use of the following HTTP response headers, to limit, or prevent the content being stored and retrieved from the cache by another user:</p>
-
-<p>Cache-Control: no-cache, no-store, must-revalidate, private</p>
-
-<p>Pragma: no-cache</p>
-
-<p>Expires: 0</p>
-
-<p>This configuration directs both HTTP 1.0 and HTTP 1.1 compliant caching servers to not store the response, and to not retrieve the response (without validation) from the cache, in response to a similar request.</p>
- </td>
-	</tr>
-</table>
-
-											</details></li>
-									</ol>
-								</li>
-								
-							</ol>
-						</li>
-						
-						
-						
-						<li class="alerts--site-li">
-							<h4>
-								<span class="site">http://147.50.253.136</span> <span>(3)</span>
-							</h4>
-							<ol>
-								
-								<li>
-									<h5>
-										<a
-											href="#alert-type-12">Modern Web Application</a> <span>(1)</span>
-									</h5>
-									<ol>
-										<li><details>
-												<summary>
-													<span class="request-method-n-url">GET http://147.50.253.136/</span>
-												</summary>
-												
-<table class="alerts-table">
-	<tr>
-		<th scope="row">Alert tags</th>
-		<td>
-			<ul class="alert-tags-list">
-				<li>
-					<span><a href="https://owasp.org/Top10/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
-				</li>
-				<li>
-					 <span>POLICY_QA_STD = </span>
-				</li>
-				<li>
-					 <span>POLICY_PENTEST = </span>
-				</li>
-				<li>
-					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
-				</li>
-				<li>
-					<span><a href="https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
-				</li>
-				<li>
-					 <span>POLICY_DEV_STD = </span>
-				</li>
-			</ul>
-		</td>
-	</tr>
-	<tr>
-		<th scope="row">Alert description</th>
-		<td> 
-<p>The application appears to be a modern web application. If you need to explore it automatically then the Ajax Spider may well be more effective than the standard one.</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Other info</th>
-		<td> 
-<p>No links have been found while there are scripts, which is an indication that this is a modern web application.</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Request</th>
-		<td><details open="open">
-				<summary>Request line and header section (342 bytes)</summary>
-				
-				<pre><code>GET http://147.50.253.136/ HTTP/1.1
-host: 147.50.253.136
-User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:149.0) Gecko/20100101 Firefox/149.0
-Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
-Accept-Language: th,en-US;q=0.9,en;q=0.8
-Connection: keep-alive
-Upgrade-Insecure-Requests: 1
-Priority: u=0, i
-
-</code></pre>
-				
-				
-			</details> <details class="request-body" open="open">
-				<summary>Request body (0 bytes)</summary>
-				
-				<pre><code></code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Response</th>
-		<td><details open="open">
-				<summary>Status line and header section (310 bytes)</summary>
-				
-				<pre><code>HTTP/1.1 200 OK
-Server: nginx/1.29.5
-Date: Fri, 17 Apr 2026 03:18:58 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 893
-Connection: keep-alive
-Content-Disposition: inline; filename=&quot;index.html&quot;
-Accept-Ranges: bytes
-ETag: &quot;b057c4e31d722732350f1eac21bc416fe0702881&quot;
-Vary: Accept-Encoding
-
-</code></pre>
-				
-				
-			</details> <details class="response-body" open="open">
-				<summary>Response body (893 bytes)</summary>
-				
-				<pre><code>&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;/&gt;&lt;link rel=&quot;icon&quot; href=&quot;/favicon.ico&quot;/&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;/&gt;&lt;meta name=&quot;theme-color&quot; content=&quot;#000000&quot;/&gt;&lt;meta name=&quot;description&quot; content=&quot;Web site created using create-react-app&quot;/&gt;&lt;link rel=&quot;apple-touch-icon&quot; href=&quot;/logo192.png&quot;/&gt;&lt;link rel=&quot;manifest&quot; href=&quot;/manifest.json&quot;/&gt;&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;&lt;title&gt;Mectel Electric&lt;/title&gt;&lt;script defer=&quot;defer&quot; src=&quot;/static/js/main.e761b9e7.js&quot;&gt;&lt;/script&gt;&lt;link href=&quot;/static/css/main.ce5324d4.css&quot; rel=&quot;stylesheet&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;noscript&gt;You need to enable JavaScript to run this app.&lt;/noscript&gt;&lt;div id=&quot;root&quot;&gt;&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;</code></pre>
-				
-				
-			</details></td>
-	</tr>
-	
-	
-	<tr>
-		<th scope="row">Evidence</th>
-		<td><pre><code>&lt;script defer=&quot;defer&quot; src=&quot;/static/js/main.e761b9e7.js&quot;&gt;&lt;/script&gt;</code></pre></td>
-	</tr>
-	<tr>
-		<th scope="row">Solution</th>
-		<td> 
-<p>This is an informational alert and so no changes are required.</p>
- </td>
-	</tr>
-</table>
-
-											</details></li>
-									</ol>
-								</li>
-								
-								<li>
-									<h5>
-										<a
-											href="#alert-type-14">Session Management Response Identified</a> <span>(1)</span>
-									</h5>
-									<ol>
-										<li><details>
-												<summary>
-													<span class="request-method-n-url">POST http://147.50.253.136/api/public/login-admin</span>
-												</summary>
-												
-<table class="alerts-table">
-	<tr>
-		<th scope="row">Alert tags</th>
-		<td>
-			<ul class="alert-tags-list">
-				
-			</ul>
-		</td>
-	</tr>
-	<tr>
-		<th scope="row">Alert description</th>
-		<td> 
-<p>The given response has been identified as containing a session management token. The &#39;Other Info&#39; field contains a set of header tokens that can be used in the Header Based Session Management Method. If the request is in a context which has a Session Management Method set to &quot;Auto-Detect&quot; then this rule will change the session management to use the tokens identified.</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Other info</th>
-		<td> 
-<p>json:token</p>
- </td>
-	</tr>
-	<tr>
-		<th scope="row">Request</th>
-		<td><details open="open">
-				<summary>Request line and header section (388 bytes)</summary>
-				
-				<pre><code>POST http://147.50.253.136/api/public/login-admin HTTP/1.1
-host: 147.50.253.136
-User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:149.0) Gecko/20100101 Firefox/149.0
-Accept: */*
-Accept-Language: th,en-US;q=0.9,en;q=0.8
-Referer: http://147.50.253.136/
-Content-Type: application/json
-Content-Length: 45
-Origin: http://147.50.253.136
-Connection: keep-alive
-Priority: u=0
-
-</code></pre>
-				
-				
-			</details> <details class="request-body" open="open">
-				<summary>Request body (45 bytes)</summary>
-				
-				<pre><code>{&quot;username&quot;:&quot;admin&quot;,&quot;password&quot;:&quot;adminmectel&quot;}</code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Response</th>
-		<td><details open="open">
-				<summary>Status line and header section (372 bytes)</summary>
-				
-				<pre><code>HTTP/1.1 200 OK
-Server: nginx/1.29.5
-Date: Fri, 17 Apr 2026 03:20:22 GMT
-Content-Type: application/json; charset=utf-8
-Content-Length: 235
-Connection: keep-alive
-Access-Control-Allow-Origin: *
-Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
-Access-Control-Allow-Headers: Origin, Content-Type, Authorization
-Access-Control-Allow-Credentials: true
-
-</code></pre>
-				
-				
-			</details> <details class="response-body" open="open">
-				<summary>Response body (235 bytes)</summary>
-				
-				<pre><code>{&quot;message&quot;:&quot;เข้าสู่ระบบแอดมินสำเร็จ&quot;,&quot;token&quot;:&quot;eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxLCJyb2xlIjoiYWRtaW4iLCJleHAiOjE3NzY0ODI0MjJ9.A2evxi6_yl9qP7BnW-A4xo2q2ThqfgbOcAZe5SaQfOc&quot;}</code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Parameter</th>
-		<td><pre><code>token</code></pre></td>
-	</tr>
-	
-	<tr>
-		<th scope="row">Evidence</th>
-		<td><pre><code>token</code></pre></td>
-	</tr>
-	<tr>
-		<th scope="row">Solution</th>
-		<td> 
-<p>This is an informational alert rather than a vulnerability and so there is nothing to fix.</p>
- </td>
-	</tr>
-</table>
-
-											</details></li>
-									</ol>
-								</li>
-								
-								<li>
-									<h5>
-										<a
-											href="#alert-type-15">User Agent Fuzzer</a> <span>(1)</span>
-									</h5>
-									<ol>
-										<li><details>
-												<summary>
-													<span class="request-method-n-url">POST http://147.50.253.136/api/admin/products</span>
-												</summary>
-												
-<table class="alerts-table">
-	<tr>
-		<th scope="row">Alert tags</th>
-		<td>
-			<ul class="alert-tags-list">
-				<li>
-					 <span>CUSTOM_PAYLOADS = </span>
-				</li>
-				<li>
-					 <span>POLICY_PENTEST = </span>
-				</li>
-				<li>
-					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
-				</li>
-			</ul>
-		</td>
-	</tr>
-	<tr>
-		<th scope="row">Alert description</th>
-		<td> 
-<p>Check for differences in response based on fuzzed User Agent (eg. mobile sites, access as a Search Engine Crawler). Compares the response statuscode and the hashcode of the response body with the original response.</p>
- </td>
-	</tr>
-	
-	<tr>
-		<th scope="row">Request</th>
-		<td><details open="open">
-				<summary>Request line and header section (520 bytes)</summary>
-				
-				<pre><code>POST http://147.50.253.136/api/admin/products HTTP/1.1
-host: 147.50.253.136
-user-agent: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
-Accept: */*
-Accept-Language: th,en-US;q=0.9,en;q=0.8
-Referer: http://147.50.253.136/
-Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxLCJyb2xlIjoiYWRtaW4iLCJleHAiOjE3NzY0ODI0MjJ9.A2evxi6_yl9qP7BnW-A4xo2q2ThqfgbOcAZe5SaQfOc
-Content-Length: 168
-Origin: http://147.50.253.136
-Connection: keep-alive
-Priority: u=0
-
-</code></pre>
-				
-				
-			</details> <details class="request-body" open="open">
-				<summary>Request body (168 bytes)</summary>
-				
-				<pre><code>{&quot;product_type&quot;:&quot;&quot;,&quot;brand&quot;:&quot;&quot;,&quot;sku&quot;:&quot;ฟ&quot;,&quot;description&quot;:&quot;&quot;,&quot;quantity&quot;:1,&quot;unit&quot;:&quot;&quot;,&quot;unit_price&quot;:1,&quot;product_detail&quot;:&quot;&quot;,&quot;category&quot;:&quot;lan&quot;,&quot;is_recommended&quot;:false,&quot;image&quot;:&quot;&quot;}</code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Response</th>
-		<td><details open="open">
-				<summary>Status line and header section (376 bytes)</summary>
-				
-				<pre><code>HTTP/1.1 201 Created
-Server: nginx/1.29.5
-Date: Fri, 17 Apr 2026 05:13:21 GMT
-Content-Type: application/json; charset=utf-8
-Content-Length: 31
-Connection: keep-alive
-Access-Control-Allow-Origin: *
-Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
-Access-Control-Allow-Headers: Origin, Content-Type, Authorization
-Access-Control-Allow-Credentials: true
-
-</code></pre>
-				
-				
-			</details> <details class="response-body" open="open">
-				<summary>Response body (31 bytes)</summary>
-				
-				<pre><code>{&quot;id&quot;:2110,&quot;message&quot;:&quot;created&quot;}</code></pre>
-				
-				
-			</details></td>
-	</tr>
-	<tr>
-		<th scope="row">Parameter</th>
-		<td><pre><code>Header User-Agent</code></pre></td>
-	</tr>
-	<tr>
-		<th scope="row">Attack</th>
-		<td><pre><code>Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)</code></pre></td>
-	</tr>
-	
-	
-</table>
-
-											</details></li>
-									</ol>
-								</li>
-								
-							</ol>
-						</li>
-						
-					</ol>
-				</li>
-				
-				
-				  
-			</ol>
-		</section>
-
-		<section id="appendix" class="appendix">
-			<h2>Appendix</h2>
-
-			<section id="alert-types" class="alert-types">
-				<h3>Alert Types</h3>
-				<p class="alert-types-intro">This section contains additional information on the types of alerts in the report.</p>
-				<ol>
-					<li
-						id="alert-type-0">
-						<h4>Content Security Policy (CSP) Header Not Set</h4>
-						<table class="alert-types-table">
-							<tr>
-								<th scope="row">Source</th>
-								<td>
-									
-									   <span>raised by a passive scanner</span> <span>(<a
-										href="https://www.zaproxy.org/docs/alerts/10038/">Content Security Policy (CSP) Header Not Set</a>)
-									</span>   
-								</td>
-							</tr>
-							<tr>
-								<th scope="row">CWE ID</th>
-								<td><a
-									href="https://cwe.mitre.org/data/definitions/693.html">693</a></td>
-							</tr>
-							<tr>
-								<th scope="row">WASC ID</th>
-								<td>15</td>
-							</tr>
-							<tr>
-								<th scope="row">Reference</th>
-								<td>
-									<ol>
-										<li><a
-											href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP">https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP</a></li>
-										<li><a
-											href="https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html">https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html</a></li>
-										<li><a
-											href="https://www.w3.org/TR/CSP/">https://www.w3.org/TR/CSP/</a></li>
-										<li><a
-											href="https://w3c.github.io/webappsec-csp/">https://w3c.github.io/webappsec-csp/</a></li>
-										<li><a
-											href="https://web.dev/articles/csp">https://web.dev/articles/csp</a></li>
-										<li><a
-											href="https://caniuse.com/#feat=contentsecuritypolicy">https://caniuse.com/#feat=contentsecuritypolicy</a></li>
-										<li><a
-											href="https://content-security-policy.com/">https://content-security-policy.com/</a></li>
-									</ol>
-								</td>
-							</tr>
-						</table>
-					</li>
-					<li
-						id="alert-type-1">
-						<h4>Cross-Domain Misconfiguration</h4>
-						<table class="alert-types-table">
-							<tr>
-								<th scope="row">Source</th>
-								<td>
-									
-									   <span>raised by a passive scanner</span> <span>(<a
-										href="https://www.zaproxy.org/docs/alerts/10098/">Cross-Domain Misconfiguration</a>)
-									</span>   
-								</td>
-							</tr>
-							<tr>
-								<th scope="row">CWE ID</th>
-								<td><a
-									href="https://cwe.mitre.org/data/definitions/264.html">264</a></td>
-							</tr>
-							<tr>
-								<th scope="row">WASC ID</th>
-								<td>14</td>
-							</tr>
-							<tr>
-								<th scope="row">Reference</th>
-								<td>
-									<ol>
-										<li><a
-											href="https://vulncat.fortify.com/en/detail?category=HTML5&amp;subcategory=Overly%20Permissive%20CORS%20Policy">https://vulncat.fortify.com/en/detail?category=HTML5&amp;subcategory=Overly%20Permissive%20CORS%20Policy</a></li>
-									</ol>
-								</td>
-							</tr>
-						</table>
-					</li>
-					<li
-						id="alert-type-2">
-						<h4>Format String Error</h4>
-						<table class="alert-types-table">
-							<tr>
-								<th scope="row">Source</th>
-								<td>
-									
-									   <span>raised by an active scanner</span> <span>(<a
-										href="https://www.zaproxy.org/docs/alerts/30002/">Format String Error</a>)
-									</span>   
-								</td>
-							</tr>
-							<tr>
-								<th scope="row">CWE ID</th>
-								<td><a
-									href="https://cwe.mitre.org/data/definitions/134.html">134</a></td>
-							</tr>
-							<tr>
-								<th scope="row">WASC ID</th>
-								<td>6</td>
-							</tr>
-							<tr>
-								<th scope="row">Reference</th>
-								<td>
-									<ol>
-										<li><a
-											href="https://owasp.org/www-community/attacks/Format_string_attack">https://owasp.org/www-community/attacks/Format_string_attack</a></li>
-									</ol>
-								</td>
-							</tr>
-						</table>
-					</li>
-					<li
-						id="alert-type-3">
-						<h4>HTTP Only Site</h4>
-						<table class="alert-types-table">
-							<tr>
-								<th scope="row">Source</th>
-								<td>
-									
-									   <span>raised by an active scanner</span> <span>(<a
-										href="https://www.zaproxy.org/docs/alerts/10106/">HTTP Only Site</a>)
-									</span>   
-								</td>
-							</tr>
-							<tr>
-								<th scope="row">CWE ID</th>
-								<td><a
-									href="https://cwe.mitre.org/data/definitions/311.html">311</a></td>
-							</tr>
-							<tr>
-								<th scope="row">WASC ID</th>
-								<td>4</td>
-							</tr>
-							<tr>
-								<th scope="row">Reference</th>
-								<td>
-									<ol>
-										<li><a
-											href="https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Protection_Cheat_Sheet.html">https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Protection_Cheat_Sheet.html</a></li>
-										<li><a
-											href="https://letsencrypt.org/">https://letsencrypt.org/</a></li>
-									</ol>
-								</td>
-							</tr>
-						</table>
-					</li>
-					<li
-						id="alert-type-4">
-						<h4>Information Disclosure - JWT in Browser localStorage</h4>
-						<table class="alert-types-table">
-							<tr>
-								<th scope="row">Source</th>
-								<td>
-									
-									   <span>raised by a passive scanner</span> <span>(<a
-										href="https://www.zaproxy.org/docs/alerts/120002/">plugin ID: 120002</a>)
-									</span>   
-								</td>
-							</tr>
-							<tr>
-								<th scope="row">CWE ID</th>
-								<td><a
-									href="https://cwe.mitre.org/data/definitions/922.html">922</a></td>
-							</tr>
-							<tr>
-								<th scope="row">WASC ID</th>
-								<td>13</td>
-							</tr>
-							<tr>
-								<th scope="row">Reference</th>
-								<td>
-									<ol>
-										<li><a
-											href="https://www.zaproxy.org/blog/2020-09-03-zap-jwt-scanner/">https://www.zaproxy.org/blog/2020-09-03-zap-jwt-scanner/</a></li>
-									</ol>
-								</td>
-							</tr>
-						</table>
-					</li>
-					<li
-						id="alert-type-5">
-						<h4>Missing Anti-clickjacking Header</h4>
-						<table class="alert-types-table">
-							<tr>
-								<th scope="row">Source</th>
-								<td>
-									
-									   <span>raised by a passive scanner</span> <span>(<a
-										href="https://www.zaproxy.org/docs/alerts/10020/">Anti-clickjacking Header</a>)
-									</span>   
-								</td>
-							</tr>
-							<tr>
-								<th scope="row">CWE ID</th>
-								<td><a
-									href="https://cwe.mitre.org/data/definitions/1021.html">1021</a></td>
-							</tr>
-							<tr>
-								<th scope="row">WASC ID</th>
-								<td>15</td>
-							</tr>
-							<tr>
-								<th scope="row">Reference</th>
-								<td>
-									<ol>
-										<li><a
-											href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options">https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options</a></li>
-									</ol>
-								</td>
-							</tr>
-						</table>
-					</li>
-					<li
-						id="alert-type-6">
-						<h4>Sub Resource Integrity Attribute Missing</h4>
-						<table class="alert-types-table">
-							<tr>
-								<th scope="row">Source</th>
-								<td>
-									
-									   <span>raised by a passive scanner</span> <span>(<a
-										href="https://www.zaproxy.org/docs/alerts/90003/">Sub Resource Integrity Attribute Missing</a>)
-									</span>   
-								</td>
-							</tr>
-							<tr>
-								<th scope="row">CWE ID</th>
-								<td><a
-									href="https://cwe.mitre.org/data/definitions/345.html">345</a></td>
-							</tr>
-							<tr>
-								<th scope="row">WASC ID</th>
-								<td>15</td>
-							</tr>
-							<tr>
-								<th scope="row">Reference</th>
-								<td>
-									<ol>
-										<li><a
-											href="https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity">https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity</a></li>
-									</ol>
-								</td>
-							</tr>
-						</table>
-					</li>
-					<li
-						id="alert-type-7">
-						<h4>Server Leaks Version Information via &quot;Server&quot; HTTP Response Header Field</h4>
-						<table class="alert-types-table">
-							<tr>
-								<th scope="row">Source</th>
-								<td>
-									
-									   <span>raised by a passive scanner</span> <span>(<a
-										href="https://www.zaproxy.org/docs/alerts/10036/">HTTP Server Response Header</a>)
-									</span>   
-								</td>
-							</tr>
-							<tr>
-								<th scope="row">CWE ID</th>
-								<td><a
-									href="https://cwe.mitre.org/data/definitions/497.html">497</a></td>
-							</tr>
-							<tr>
-								<th scope="row">WASC ID</th>
-								<td>13</td>
-							</tr>
-							<tr>
-								<th scope="row">Reference</th>
-								<td>
-									<ol>
-										<li><a
-											href="https://httpd.apache.org/docs/current/mod/core.html#servertokens">https://httpd.apache.org/docs/current/mod/core.html#servertokens</a></li>
-										<li><a
-											href="https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff648552(v=pandp.10)">https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff648552(v=pandp.10)</a></li>
-										<li><a
-											href="https://www.troyhunt.com/shhh-dont-let-your-response-headers/">https://www.troyhunt.com/shhh-dont-let-your-response-headers/</a></li>
-									</ol>
-								</td>
-							</tr>
-						</table>
-					</li>
-					<li
-						id="alert-type-8">
-						<h4>Strict-Transport-Security Header Not Set</h4>
-						<table class="alert-types-table">
-							<tr>
-								<th scope="row">Source</th>
-								<td>
-									
-									   <span>raised by a passive scanner</span> <span>(<a
-										href="https://www.zaproxy.org/docs/alerts/10035/">Strict-Transport-Security Header</a>)
-									</span>   
-								</td>
-							</tr>
-							<tr>
-								<th scope="row">CWE ID</th>
-								<td><a
-									href="https://cwe.mitre.org/data/definitions/319.html">319</a></td>
-							</tr>
-							<tr>
-								<th scope="row">WASC ID</th>
-								<td>15</td>
-							</tr>
-							<tr>
-								<th scope="row">Reference</th>
-								<td>
-									<ol>
-										<li><a
-											href="https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Strict_Transport_Security_Cheat_Sheet.html">https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Strict_Transport_Security_Cheat_Sheet.html</a></li>
-										<li><a
-											href="https://owasp.org/www-community/Security_Headers">https://owasp.org/www-community/Security_Headers</a></li>
-										<li><a
-											href="https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security">https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security</a></li>
-										<li><a
-											href="https://caniuse.com/stricttransportsecurity">https://caniuse.com/stricttransportsecurity</a></li>
-										<li><a
-											href="https://datatracker.ietf.org/doc/html/rfc6797">https://datatracker.ietf.org/doc/html/rfc6797</a></li>
-									</ol>
-								</td>
-							</tr>
-						</table>
-					</li>
-					<li
-						id="alert-type-9">
-						<h4>X-Content-Type-Options Header Missing</h4>
-						<table class="alert-types-table">
-							<tr>
-								<th scope="row">Source</th>
-								<td>
-									
-									   <span>raised by a passive scanner</span> <span>(<a
-										href="https://www.zaproxy.org/docs/alerts/10021/">X-Content-Type-Options Header Missing</a>)
-									</span>   
-								</td>
-							</tr>
-							<tr>
-								<th scope="row">CWE ID</th>
-								<td><a
-									href="https://cwe.mitre.org/data/definitions/693.html">693</a></td>
-							</tr>
-							<tr>
-								<th scope="row">WASC ID</th>
-								<td>15</td>
-							</tr>
-							<tr>
-								<th scope="row">Reference</th>
-								<td>
-									<ol>
-										<li><a
-											href="https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)">https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)</a></li>
-										<li><a
-											href="https://owasp.org/www-community/Security_Headers">https://owasp.org/www-community/Security_Headers</a></li>
-									</ol>
-								</td>
-							</tr>
-						</table>
-					</li>
-					<li
-						id="alert-type-10">
-						<h4>Authentication Request Identified</h4>
-						<table class="alert-types-table">
-							<tr>
-								<th scope="row">Source</th>
-								<td>
-									
-									   <span>raised by a passive scanner</span> <span>(<a
-										href="https://www.zaproxy.org/docs/alerts/10111/">Authentication Request Identified</a>)
-									</span>   
-								</td>
-							</tr>
-							
-							
-							<tr>
-								<th scope="row">Reference</th>
-								<td>
-									<ol>
-										<li><a
-											href="https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/">https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/</a></li>
-									</ol>
-								</td>
-							</tr>
-						</table>
-					</li>
-					<li
-						id="alert-type-11">
-						<h4>Information Disclosure - Information in Browser localStorage</h4>
-						<table class="alert-types-table">
-							<tr>
-								<th scope="row">Source</th>
-								<td>
-									
-									   <span>raised by a passive scanner</span> <span>(<a
-										href="https://www.zaproxy.org/docs/alerts/120000/">plugin ID: 120000</a>)
-									</span>   
-								</td>
-							</tr>
-							<tr>
-								<th scope="row">CWE ID</th>
-								<td><a
-									href="https://cwe.mitre.org/data/definitions/359.html">359</a></td>
-							</tr>
-							<tr>
-								<th scope="row">WASC ID</th>
-								<td>13</td>
-							</tr>
-							
-						</table>
-					</li>
-					<li
-						id="alert-type-12">
-						<h4>Modern Web Application</h4>
-						<table class="alert-types-table">
-							<tr>
-								<th scope="row">Source</th>
-								<td>
-									
-									   <span>raised by a passive scanner</span> <span>(<a
-										href="https://www.zaproxy.org/docs/alerts/10109/">Modern Web Application</a>)
-									</span>   
-								</td>
-							</tr>
-							
-							
-							
-						</table>
-					</li>
-					<li
-						id="alert-type-13">
-						<h4>Retrieved from Cache</h4>
-						<table class="alert-types-table">
-							<tr>
-								<th scope="row">Source</th>
-								<td>
-									
-									   <span>raised by a passive scanner</span> <span>(<a
-										href="https://www.zaproxy.org/docs/alerts/10050/">Retrieved from Cache</a>)
-									</span>   
-								</td>
-							</tr>
-							<tr>
-								<th scope="row">CWE ID</th>
-								<td><a
-									href="https://cwe.mitre.org/data/definitions/525.html">525</a></td>
-							</tr>
-							
-							<tr>
-								<th scope="row">Reference</th>
-								<td>
-									<ol>
-										<li><a
-											href="https://datatracker.ietf.org/doc/html/rfc7234">https://datatracker.ietf.org/doc/html/rfc7234</a></li>
-										<li><a
-											href="https://datatracker.ietf.org/doc/html/rfc7231">https://datatracker.ietf.org/doc/html/rfc7231</a></li>
-										<li><a
-											href="https://www.rfc-editor.org/rfc/rfc9110.html">https://www.rfc-editor.org/rfc/rfc9110.html</a></li>
-									</ol>
-								</td>
-							</tr>
-						</table>
-					</li>
-					<li
-						id="alert-type-14">
-						<h4>Session Management Response Identified</h4>
-						<table class="alert-types-table">
-							<tr>
-								<th scope="row">Source</th>
-								<td>
-									
-									   <span>raised by a passive scanner</span> <span>(<a
-										href="https://www.zaproxy.org/docs/alerts/10112/">Session Management Response Identified</a>)
-									</span>   
-								</td>
-							</tr>
-							
-							
-							<tr>
-								<th scope="row">Reference</th>
-								<td>
-									<ol>
-										<li><a
-											href="https://www.zaproxy.org/docs/desktop/addons/authentication-helper/session-mgmt-id/">https://www.zaproxy.org/docs/desktop/addons/authentication-helper/session-mgmt-id/</a></li>
-									</ol>
-								</td>
-							</tr>
-						</table>
-					</li>
-					<li
-						id="alert-type-15">
-						<h4>User Agent Fuzzer</h4>
-						<table class="alert-types-table">
-							<tr>
-								<th scope="row">Source</th>
-								<td>
-									
-									   <span>raised by an active scanner</span> <span>(<a
-										href="https://www.zaproxy.org/docs/alerts/10104/">User Agent Fuzzer</a>)
-									</span>   
-								</td>
-							</tr>
-							
-							
-							<tr>
-								<th scope="row">Reference</th>
-								<td>
-									<ol>
-										<li><a
-											href="https://owasp.org/wstg">https://owasp.org/wstg</a></li>
-									</ol>
-								</td>
-							</tr>
-						</table>
-					</li>
-				</ol>
-			</section>
-		</section>
-		 
-	</main>
-</body>
-</html>
-
-
-
