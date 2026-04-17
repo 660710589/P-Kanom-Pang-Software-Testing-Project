@@ -2,20 +2,14 @@ import { test, expect } from "@playwright/test";
 
 test.describe("ระบบ Register (positive)", () => {
     const userURL = "http://147.50.253.136/";
-
     test("TC-REG-01: สมัครสมาชิกสำเร็จด้วยข้อมูลที่ถูกต้อง", async ({ page }) => {
     const email = `test${Date.now()}@email.com`;
-
     await page.goto(userURL);
     await page.getByRole('link', { name: 'เข้าสู่ระบบ' }).click();
-
-    // ✅ รอให้ modal/หน้า login โหลดเสร็จก่อน
     await page.waitForLoadState('networkidle');
-
     const registerBtn = page.getByRole('button', { name: 'สมัครสมาชิก' });
-    await registerBtn.waitFor({ state: 'visible' }); // รอให้ปุ่มพร้อม
+    await registerBtn.waitFor({ state: 'visible' });
     await registerBtn.click();
-
     await page.getByRole('textbox', { name: 'ชื่อ' }).fill('name');
     await page.getByRole('textbox', { name: 'นามสกุล' }).fill('surname');
     await page.getByRole('textbox', { name: 'เบอร์โทร' }).fill('0123456789');
@@ -23,7 +17,6 @@ test.describe("ระบบ Register (positive)", () => {
     await page.getByRole('textbox', { name: 'รหัสผ่าน', exact: true }).fill('0123456');
     await page.getByRole('textbox', { name: 'ยืนยันรหัสผ่าน' }).fill('0123456');
     await page.getByRole('button', { name: 'สมัครสมาชิก' }).click();
-
     await expect(page.getByRole('button', { name: 'เข้าสู่ระบบ' })).toBeVisible({ timeout: 30000 });
 });
 });
@@ -59,7 +52,6 @@ test.describe("ระบบ Register (negative)", () => {
         await page.getByRole('textbox', { name: 'รหัสผ่าน', exact: true }).fill('123456');
         await page.getByRole('textbox', { name: 'ยืนยันรหัสผ่าน' }).fill('123456');
         await page.getByRole('button', { name: 'สมัครสมาชิก' }).click();
-        // ปล่อยให้มันสมัครทิ้งไว้ ถ้าสำเร็จหรือซ้ำก็ไม่เป็นไร ขอให้มีข้อมูลในระบบพอ
     });
 
     test("TC-REG-07: สมัครสมาชิกด้วยอีเมลซ้ำไม่สำเร็จ", async ({ page }) => {
@@ -73,12 +65,8 @@ test.describe("ระบบ Register (negative)", () => {
         await page.getByRole('textbox', { name: 'รหัสผ่าน', exact: true }).fill('6543210');
         await page.getByRole('textbox', { name: 'ยืนยันรหัสผ่าน' }).fill('6543210');
         await page.getByRole('button', { name: 'สมัครสมาชิก' }).click();
-
-        // ตรวจสอบข้อความเตือน Error (ระวัง: ต้องสะกดให้ตรงกับที่เว็บแสดงเป๊ะๆ)
         const errorAlert = page.getByText('อีเมลนี้ถูกใช้งานแล้ว');
         await expect(errorAlert).toBeVisible();
-
-        // เช็คว่ายังอยู่ที่หน้าเดิม ไม่ได้เปลี่ยนหน้าไปไหน
         await expect(page.getByRole('button', { name: 'สมัครสมาชิก' })).toBeVisible({ timeout: 30000 });
     });
     test("TC-REG-08: สมัครสมาชิกด้วยรหัสผ่านและการยืนยันรหัสผ่านที่ไม่ตรงกันไม่สำเร็จ", async ({ page }) => {
@@ -90,9 +78,8 @@ test.describe("ระบบ Register (negative)", () => {
         await page.getByRole('textbox', { name: 'เบอร์โทร' }).fill('0123456789');
         await page.getByRole('textbox', { name: 'อีเมล' }).fill(`test${Date.now()}@test.com`);
         await page.getByRole('textbox', { name: 'รหัสผ่าน', exact: true }).fill('123456');
-        await page.getByRole('textbox', { name: 'ยืนยันรหัสผ่าน' }).fill('654321'); // จงใจให้ไม่ตรงกัน
+        await page.getByRole('textbox', { name: 'ยืนยันรหัสผ่าน' }).fill('654321');
         await page.getByRole('button', { name: 'สมัครสมาชิก' }).click();
-        // ตรวจสอบข้อความ Error (เปลี่ยนตามที่ระบบแสดงจริง)
         await expect(page.getByText('รหัสผ่านไม่ตรงกัน')).toBeVisible();
         await expect(page.getByRole('button', { name: 'สมัครสมาชิก' })).toBeVisible({ timeout: 30000 });
     });
@@ -104,8 +91,6 @@ test.describe("ระบบแอดมิน ", () => {
         await page.getByRole('textbox', { name: 'ชื่อผู้ใช้แอดมิน' }).fill('admin');
         await page.getByRole('textbox', { name: 'รหัสผ่าน' }).fill('adminmectel');
         await page.getByRole('button', { name: 'เข้าสู่ระบบ' }).click();
-
-        // ตรวจสอบว่าเข้าสู่หน้า Dashboard ของ Admin สำเร็จ
         await expect(page).toHaveURL(/.*dashboard/);
         await expect(page.getByRole('heading', { name: 'จัดการข้อมูลสินค้า' })).toBeVisible();
     });
@@ -113,31 +98,23 @@ test.describe("ระบบแอดมิน ", () => {
     await page.goto(adminURL);
     await page.getByRole('textbox', { name: 'ชื่อผู้ใช้แอดมิน' }).fill('test');
     await page.getByRole('textbox', { name: 'รหัสผ่าน' }).fill('123456');
-
     let dialogMessage = '';
     page.once('dialog', async dialog => {
         dialogMessage = dialog.message();
         await dialog.accept();
     });
-
     await page.getByRole('button', { name: 'เข้าสู่ระบบ' }).click();
-    await page.waitForTimeout(2000); // รอให้ dialog เด้งและถูก handle
-
+    await page.waitForTimeout(2000);
     expect(dialogMessage).toContain('ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง');
     await expect(page.getByRole('button', { name: 'เข้าสู่ระบบ' })).toBeVisible({ timeout: 30000 });
 });
 
     test("TC-LGT_ADM-25: ออกจากระบบAdminสำเร็จหลังจากเข้าสู่ระบบ", async ({ page }) => {
-        // 1. Login ก่อน
         await page.goto(adminURL);
         await page.getByRole('textbox', { name: 'ชื่อผู้ใช้แอดมิน' }).fill('admin');
         await page.getByRole('textbox', { name: 'รหัสผ่าน' }).fill('adminmectel');
         await page.getByRole('button', { name: 'เข้าสู่ระบบ' }).click();
-
-        // 2. กดปุ่ม Logout
         await page.getByRole('button', { name: 'ออกจากระบบ' }).click();
-
-        // 3. ตรวจสอบว่ากลับมาหน้า Login
         await expect(page.getByRole('button', { name: 'เข้าสู่ระบบ' })).toBeVisible({ timeout: 30000 });
     });
 });
@@ -148,24 +125,19 @@ test.describe("ระบบฝ่ายบัญชี ", () => {
         await page.getByRole('textbox', { name: 'ชื่อผู้ใช้ฝ่ายบัญชี' }).fill('account');
         await page.getByRole('textbox', { name: 'รหัสผ่าน' }).fill('mectelaccount');
         await page.getByRole('button', { name: 'เข้าสู่ระบบ' }).click();
-
-        // ตรวจสอบหน้าของบัญชี
         await expect(page.getByRole('heading', { name: 'ตรวจสอบการชำระเงิน' })).toBeVisible();
     });
     test("TC-LGN_ACC-27: เข้าสู่ระบบในส่วนของฝ่ายบัญชีไม่สำเร็จ", async ({ page }) => {
     await page.goto(accURL);
     await page.getByRole('textbox', { name: 'ชื่อผู้ใช้ฝ่ายบัญชี' }).fill('test');
     await page.getByRole('textbox', { name: 'รหัสผ่าน' }).fill('123456');
-
     let dialogMessage = '';
     page.once('dialog', async dialog => {
         dialogMessage = dialog.message();
         await dialog.accept();
     });
-
     await page.getByRole('button', { name: 'เข้าสู่ระบบ' }).click();
     await page.waitForTimeout(2000);
-
     expect(dialogMessage).toContain('ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง');
     await expect(page.getByRole('button', { name: 'เข้าสู่ระบบ' })).toBeVisible({ timeout: 30000 });
 });
@@ -174,10 +146,7 @@ test.describe("ระบบฝ่ายบัญชี ", () => {
         await page.getByRole('textbox', { name: 'ชื่อผู้ใช้ฝ่ายบัญชี' }).fill('account');
         await page.getByRole('textbox', { name: 'รหัสผ่าน' }).fill('mectelaccount');
         await page.getByRole('button', { name: 'เข้าสู่ระบบ' }).click();
-
-        // 2. Logout
         await page.getByRole('button', { name: 'ออกจากระบบ' }).click();
-        // 3. เช็คว่ากลับมาหน้า Login
         await expect(page.getByRole('button', { name: 'เข้าสู่ระบบ' })).toBeVisible({ timeout: 30000 });
     });
 });
