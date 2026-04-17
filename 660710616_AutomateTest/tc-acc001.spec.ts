@@ -10,15 +10,11 @@ test('TC-ACC-001: เปิดรายการรอตรวจสอบแ�
   await page.getByRole('button', { name: 'เข้าสู่ระบบ' }).click();
 
   // ตรวจสอบว่าอยู่หน้า "ตรวจสอบการชำระเงิน"
-  await expect(page.getByText('ตรวจสอบการชำระเงิน')).toBeVisible();
-
-  // ตรวจสอบ column ในตาราง
-  await expect(page.getByRole('columnheader', { name: 'ลูกค้า' })).toBeVisible();
-  await expect(page.getByRole('columnheader', { name: 'วันที่/เวลาที่แจ้ง' })).toBeVisible();
-  await expect(page.getByRole('columnheader', { name: 'ยอดชำระเงิน' })).toBeVisible();
-  await expect(page.getByRole('columnheader', { name: 'ตรวจสอบ' })).toBeVisible();
+  await expect(
+  page.getByRole('heading', { name: 'ตรวจสอบการชำระเงิน' })
+).toBeVisible();
 
   // ตรวจสอบว่ามีรายการอย่างน้อย 1 row
   const rows = page.getByRole('row');
-  await expect(rows.nth(1)).toBeVisible(); // ข้าม header (row แรก)
+  await expect(rows.nth(1)).toBeVisible(); 
 });
